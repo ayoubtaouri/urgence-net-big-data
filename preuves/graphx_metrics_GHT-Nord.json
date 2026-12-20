@@ -1,0 +1,122 @@
+[
+  {
+    "id": "F-031",
+    "vertex_id": 31,
+    "hospital_group": "GHT-Nord",
+    "inDegree": 21,
+    "outDegree": 25,
+    "degree": 46,
+    "distinct_link_degree": 18,
+    "component": 31,
+    "pagerank_unweighted_graphx": 1.043468452850407,
+    "pagerank_weighted": 0.0949899176279343
+  },
+  {
+    "id": "F-032",
+    "vertex_id": 32,
+    "hospital_group": "GHT-Nord",
+    "inDegree": 21,
+    "outDegree": 16,
+    "degree": 37,
+    "distinct_link_degree": 17,
+    "component": 31,
+    "pagerank_unweighted_graphx": 1.03233378237603,
+    "pagerank_weighted": 0.09093457848931495
+  },
+  {
+    "id": "F-033",
+    "vertex_id": 33,
+    "hospital_group": "GHT-Nord",
+    "inDegree": 26,
+    "outDegree": 22,
+    "degree": 48,
+    "distinct_link_degree": 18,
+    "component": 31,
+    "pagerank_unweighted_graphx": 1.043468452850407,
+    "pagerank_weighted": 0.11273123110020948
+  },
+  {
+    "id": "F-034",
+    "vertex_id": 34,
+    "hospital_group": "GHT-Nord",
+    "inDegree": 25,
+    "outDegree": 22,
+    "degree": 47,
+    "distinct_link_degree": 18,
+    "component": 31,
+    "pagerank_unweighted_graphx": 1.043468452850407,
+    "pagerank_weighted": 0.10464686969813829
+  },
+  {
+    "id": "F-035",
+    "vertex_id": 35,
+    "hospital_group": "GHT-Nord",
+    "inDegree": 26,
+    "outDegree": 29,
+    "degree": 55,
+    "distinct_link_degree": 16,
+    "component": 31,
+    "pagerank_unweighted_graphx": 0.9331910689700769,
+    "pagerank_weighted": 0.11290764207745295
+  },
+  {
+    "id": "F-036",
+    "vertex_id": 36,
+    "hospital_group": "GHT-Nord",
+    "inDegree": 17,
+    "outDegree": 24,
+    "degree": 41,
+    "distinct_link_degree": 17,
+    "component": 31,
+    "pagerank_unweighted_graphx": 1.03233378237603,
+    "pagerank_weighted": 0.07866616630995223
+  },
+  {
+    "id": "F-037",
+    "vertex_id": 37,
+    "hospital_group": "GHT-Nord",
+    "inDegree": 26,
+    "outDegree": 25,
+    "degree": 51,
+    "distinct_link_degree": 17,
+    "component": 31,
+    "pagerank_unweighted_graphx": 0.9528803063520208,
+    "pagerank_weighted": 0.10560459500435293
+  },
+  {
+    "id": "F-038",
+    "vertex_id": 38,
+    "hospital_group": "GHT-Nord",
+    "inDegree": 23,
+    "outDegree": 26,
+    "degree": 49,
+    "distinct_link_degree": 18,
+    "component": 31,
+    "pagerank_unweighted_graphx": 1.043468452850407,
+    "pagerank_weighted": 0.10119994150337565
+  },
+  {
+    "id": "F-039",
+    "vertex_id": 39,
+    "hospital_group": "GHT-Nord",
+    "inDegree": 21,
+    "outDegree": 26,
+    "degree": 47,
+    "distinct_link_degree": 16,
+    "component": 31,
+    "pagerank_unweighted_graphx": 0.8430534661481831,
+    "pagerank_weighted": 0.09019621451691678
+  },
+  {
+    "id": "F-040",
+    "vertex_id": 40,
+    "hospital_group": "GHT-Nord",
+    "inDegree": 27,
+    "outDegree": 18,
+    "degree": 45,
+    "distinct_link_degree": 17,
+    "component": 31,
+    "pagerank_unweighted_graphx": 1.03233378237603,
+    "pagerank_weighted": 0.10812284367235225
+  }
+]

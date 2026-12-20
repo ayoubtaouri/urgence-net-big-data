@@ -1,0 +1,231 @@
+{
+  "reference": "Calcul Python standard indépendant, historique nettoyé",
+  "events": 49000,
+  "patients": 6705,
+  "facilities": 40,
+  "departments": 160,
+  "total_vertices": 6905,
+  "total_edges": 26508,
+  "transfers": 1848,
+  "unknown_destination": 0,
+  "self_transfer": 0,
+  "intergroup": 685,
+  "forbidden": 0,
+  "groups": {
+    "GHT-Atlantique": {
+      "transfer_events": 681,
+      "degrees": {
+        "F-001": {
+          "inDegree": 39,
+          "outDegree": 29,
+          "degree": 68
+        },
+        "F-002": {
+          "inDegree": 32,
+          "outDegree": 41,
+          "degree": 73
+        },
+        "F-003": {
+          "inDegree": 36,
+          "outDegree": 21,
+          "degree": 57
+        },
+        "F-004": {
+          "inDegree": 36,
+          "outDegree": 29,
+          "degree": 65
+        },
+        "F-005": {
+          "inDegree": 36,
+          "outDegree": 34,
+          "degree": 70
+        },
+        "F-006": {
+          "inDegree": 30,
+          "outDegree": 36,
+          "degree": 66
+        },
+        "F-007": {
+          "inDegree": 34,
+          "outDegree": 34,
+          "degree": 68
+        },
+        "F-008": {
+          "inDegree": 34,
+          "outDegree": 38,
+          "degree": 72
+        },
+        "F-009": {
+          "inDegree": 36,
+          "outDegree": 33,
+          "degree": 69
+        },
+        "F-010": {
+          "inDegree": 31,
+          "outDegree": 33,
+          "degree": 64
+        },
+        "F-011": {
+          "inDegree": 35,
+          "outDegree": 32,
+          "degree": 67
+        },
+        "F-012": {
+          "inDegree": 29,
+          "outDegree": 38,
+          "degree": 67
+        },
+        "F-013": {
+          "inDegree": 32,
+          "outDegree": 34,
+          "degree": 66
+        },
+        "F-014": {
+          "inDegree": 33,
+          "outDegree": 29,
+          "degree": 62
+        },
+        "F-015": {
+          "inDegree": 49,
+          "outDegree": 25,
+          "degree": 74
+        },
+        "F-016": {
+          "inDegree": 28,
+          "outDegree": 40,
+          "degree": 68
+        },
+        "F-017": {
+          "inDegree": 29,
+          "outDegree": 39,
+          "degree": 68
+        },
+        "F-018": {
+          "inDegree": 26,
+          "outDegree": 35,
+          "degree": 61
+        },
+        "F-019": {
+          "inDegree": 46,
+          "outDegree": 40,
+          "degree": 86
+        },
+        "F-020": {
+          "inDegree": 30,
+          "outDegree": 41,
+          "degree": 71
+        }
+      }
+    },
+    "GHT-Nord": {
+      "transfer_events": 233,
+      "degrees": {
+        "F-031": {
+          "inDegree": 21,
+          "outDegree": 25,
+          "degree": 46
+        },
+        "F-032": {
+          "inDegree": 21,
+          "outDegree": 16,
+          "degree": 37
+        },
+        "F-033": {
+          "inDegree": 26,
+          "outDegree": 22,
+          "degree": 48
+        },
+        "F-034": {
+          "inDegree": 25,
+          "outDegree": 22,
+          "degree": 47
+        },
+        "F-035": {
+          "inDegree": 26,
+          "outDegree": 29,
+          "degree": 55
+        },
+        "F-036": {
+          "inDegree": 17,
+          "outDegree": 24,
+          "degree": 41
+        },
+        "F-037": {
+          "inDegree": 26,
+          "outDegree": 25,
+          "degree": 51
+        },
+        "F-038": {
+          "inDegree": 23,
+          "outDegree": 26,
+          "degree": 49
+        },
+        "F-039": {
+          "inDegree": 21,
+          "outDegree": 26,
+          "degree": 47
+        },
+        "F-040": {
+          "inDegree": 27,
+          "outDegree": 18,
+          "degree": 45
+        }
+      }
+    },
+    "GHT-Sud": {
+      "transfer_events": 249,
+      "degrees": {
+        "F-021": {
+          "inDegree": 21,
+          "outDegree": 27,
+          "degree": 48
+        },
+        "F-022": {
+          "inDegree": 25,
+          "outDegree": 28,
+          "degree": 53
+        },
+        "F-023": {
+          "inDegree": 22,
+          "outDegree": 19,
+          "degree": 41
+        },
+        "F-024": {
+          "inDegree": 28,
+          "outDegree": 16,
+          "degree": 44
+        },
+        "F-025": {
+          "inDegree": 23,
+          "outDegree": 18,
+          "degree": 41
+        },
+        "F-026": {
+          "inDegree": 25,
+          "outDegree": 33,
+          "degree": 58
+        },
+        "F-027": {
+          "inDegree": 28,
+          "outDegree": 28,
+          "degree": 56
+        },
+        "F-028": {
+          "inDegree": 27,
+          "outDegree": 27,
+          "degree": 54
+        },
+        "F-029": {
+          "inDegree": 24,
+          "outDegree": 23,
+          "degree": 47
+        },
+        "F-030": {
+          "inDegree": 26,
+          "outDegree": 30,
+          "degree": 56
+        }
+      }
+    }
+  }
+}

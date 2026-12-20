@@ -1,0 +1,211 @@
+https://repo.maven.apache.org/maven2 added as a remote repository with the name: repo-1
+:: loading settings :: url = jar:file:/usr/local/lib/python3.11/site-packages/pyspark/jars/ivy-2.5.1.jar!/org/apache/ivy/core/settings/ivysettings.xml
+Ivy Default Cache set to: /root/.ivy2/cache
+The jars for the packages stored in: /root/.ivy2/jars
+org.apache.hadoop#hadoop-aws added as a dependency
+org.apache.spark#spark-sql-kafka-0-10_2.12 added as a dependency
+io.delta#delta-spark_2.12 added as a dependency
+io.graphframes#graphframes-spark3_2.12 added as a dependency
+:: resolving dependencies :: org.apache.spark#spark-submit-parent-cd7153b3-e76b-4d34-86c2-777061f2c984;1.0
+	confs: [default]
+	found org.apache.hadoop#hadoop-aws;3.3.4 in central
+	found com.amazonaws#aws-java-sdk-bundle;1.12.262 in central
+	found org.wildfly.openssl#wildfly-openssl;1.0.7.Final in central
+	found org.apache.spark#spark-sql-kafka-0-10_2.12;3.5.3 in central
+	found org.apache.spark#spark-token-provider-kafka-0-10_2.12;3.5.3 in central
+	found org.apache.kafka#kafka-clients;3.4.1 in central
+	found org.lz4#lz4-java;1.8.0 in central
+	found org.xerial.snappy#snappy-java;1.1.10.5 in central
+	found org.slf4j#slf4j-api;2.0.7 in central
+	found org.apache.hadoop#hadoop-client-runtime;3.3.4 in central
+	found org.apache.hadoop#hadoop-client-api;3.3.4 in central
+	found commons-logging#commons-logging;1.1.3 in central
+	found com.google.code.findbugs#jsr305;3.0.0 in central
+	found org.apache.commons#commons-pool2;2.11.1 in central
+	found io.delta#delta-spark_2.12;3.2.0 in central
+	found io.delta#delta-storage;3.2.0 in central
+	found org.antlr#antlr4-runtime;4.9.3 in central
+	found io.graphframes#graphframes-spark3_2.12;0.9.3 in central
+downloading https://repo1.maven.org/maven2/org/apache/hadoop/hadoop-aws/3.3.4/hadoop-aws-3.3.4.jar ...
+	[SUCCESSFUL ] org.apache.hadoop#hadoop-aws;3.3.4!hadoop-aws.jar (237ms)
+downloading https://repo1.maven.org/maven2/org/apache/spark/spark-sql-kafka-0-10_2.12/3.5.3/spark-sql-kafka-0-10_2.12-3.5.3.jar ...
+	[SUCCESSFUL ] org.apache.spark#spark-sql-kafka-0-10_2.12;3.5.3!spark-sql-kafka-0-10_2.12.jar (157ms)
+downloading https://repo1.maven.org/maven2/io/delta/delta-spark_2.12/3.2.0/delta-spark_2.12-3.2.0.jar ...
+	[SUCCESSFUL ] io.delta#delta-spark_2.12;3.2.0!delta-spark_2.12.jar (1360ms)
+downloading https://repo1.maven.org/maven2/io/graphframes/graphframes-spark3_2.12/0.9.3/graphframes-spark3_2.12-0.9.3.jar ...
+	[SUCCESSFUL ] io.graphframes#graphframes-spark3_2.12;0.9.3!graphframes-spark3_2.12.jar (158ms)
+downloading https://repo1.maven.org/maven2/com/amazonaws/aws-java-sdk-bundle/1.12.262/aws-java-sdk-bundle-1.12.262.jar ...
+	[SUCCESSFUL ] com.amazonaws#aws-java-sdk-bundle;1.12.262!aws-java-sdk-bundle.jar (17970ms)
+downloading https://repo1.maven.org/maven2/org/wildfly/openssl/wildfly-openssl/1.0.7.Final/wildfly-openssl-1.0.7.Final.jar ...
+	[SUCCESSFUL ] org.wildfly.openssl#wildfly-openssl;1.0.7.Final!wildfly-openssl.jar (108ms)
+downloading https://repo1.maven.org/maven2/org/apache/spark/spark-token-provider-kafka-0-10_2.12/3.5.3/spark-token-provider-kafka-0-10_2.12-3.5.3.jar ...
+	[SUCCESSFUL ] org.apache.spark#spark-token-provider-kafka-0-10_2.12;3.5.3!spark-token-provider-kafka-0-10_2.12.jar (101ms)
+downloading https://repo1.maven.org/maven2/org/apache/kafka/kafka-clients/3.4.1/kafka-clients-3.4.1.jar ...
+	[SUCCESSFUL ] org.apache.kafka#kafka-clients;3.4.1!kafka-clients.jar (354ms)
+downloading https://repo1.maven.org/maven2/com/google/code/findbugs/jsr305/3.0.0/jsr305-3.0.0.jar ...
+	[SUCCESSFUL ] com.google.code.findbugs#jsr305;3.0.0!jsr305.jar (102ms)
+downloading https://repo1.maven.org/maven2/org/apache/commons/commons-pool2/2.11.1/commons-pool2-2.11.1.jar ...
+	[SUCCESSFUL ] org.apache.commons#commons-pool2;2.11.1!commons-pool2.jar (108ms)
+downloading https://repo1.maven.org/maven2/org/apache/hadoop/hadoop-client-runtime/3.3.4/hadoop-client-runtime-3.3.4.jar ...
+	[SUCCESSFUL ] org.apache.hadoop#hadoop-client-runtime;3.3.4!hadoop-client-runtime.jar (2397ms)
+downloading https://repo1.maven.org/maven2/org/lz4/lz4-java/1.8.0/lz4-java-1.8.0.jar ...
+	[SUCCESSFUL ] org.lz4#lz4-java;1.8.0!lz4-java.jar (138ms)
+downloading https://repo1.maven.org/maven2/org/xerial/snappy/snappy-java/1.1.10.5/snappy-java-1.1.10.5.jar ...
+	[SUCCESSFUL ] org.xerial.snappy#snappy-java;1.1.10.5!snappy-java.jar(bundle) (210ms)
+downloading https://repo1.maven.org/maven2/org/slf4j/slf4j-api/2.0.7/slf4j-api-2.0.7.jar ...
+	[SUCCESSFUL ] org.slf4j#slf4j-api;2.0.7!slf4j-api.jar (97ms)
+downloading https://repo1.maven.org/maven2/org/apache/hadoop/hadoop-client-api/3.3.4/hadoop-client-api-3.3.4.jar ...
+	[SUCCESSFUL ] org.apache.hadoop#hadoop-client-api;3.3.4!hadoop-client-api.jar (1249ms)
+downloading https://repo1.maven.org/maven2/commons-logging/commons-logging/1.1.3/commons-logging-1.1.3.jar ...
+	[SUCCESSFUL ] commons-logging#commons-logging;1.1.3!commons-logging.jar (115ms)
+downloading https://repo1.maven.org/maven2/io/delta/delta-storage/3.2.0/delta-storage-3.2.0.jar ...
+	[SUCCESSFUL ] io.delta#delta-storage;3.2.0!delta-storage.jar (96ms)
+downloading https://repo1.maven.org/maven2/org/antlr/antlr4-runtime/4.9.3/antlr4-runtime-4.9.3.jar ...
+	[SUCCESSFUL ] org.antlr#antlr4-runtime;4.9.3!antlr4-runtime.jar (108ms)
+:: resolution report :: resolve 14521ms :: artifacts dl 25109ms
+	:: modules in use:
+	com.amazonaws#aws-java-sdk-bundle;1.12.262 from central in [default]
+	com.google.code.findbugs#jsr305;3.0.0 from central in [default]
+	commons-logging#commons-logging;1.1.3 from central in [default]
+	io.delta#delta-spark_2.12;3.2.0 from central in [default]
+	io.delta#delta-storage;3.2.0 from central in [default]
+	io.graphframes#graphframes-spark3_2.12;0.9.3 from central in [default]
+	org.antlr#antlr4-runtime;4.9.3 from central in [default]
+	org.apache.commons#commons-pool2;2.11.1 from central in [default]
+	org.apache.hadoop#hadoop-aws;3.3.4 from central in [default]
+	org.apache.hadoop#hadoop-client-api;3.3.4 from central in [default]
+	org.apache.hadoop#hadoop-client-runtime;3.3.4 from central in [default]
+	org.apache.kafka#kafka-clients;3.4.1 from central in [default]
+	org.apache.spark#spark-sql-kafka-0-10_2.12;3.5.3 from central in [default]
+	org.apache.spark#spark-token-provider-kafka-0-10_2.12;3.5.3 from central in [default]
+	org.lz4#lz4-java;1.8.0 from central in [default]
+	org.slf4j#slf4j-api;2.0.7 from central in [default]
+	org.wildfly.openssl#wildfly-openssl;1.0.7.Final from central in [default]
+	org.xerial.snappy#snappy-java;1.1.10.5 from central in [default]
+	---------------------------------------------------------------------
+	|                  |            modules            ||   artifacts   |
+	|       conf       | number| search|dwnlded|evicted|| number|dwnlded|
+	---------------------------------------------------------------------
+	|      default     |   18  |   18  |   18  |   0   ||   18  |   18  |
+	---------------------------------------------------------------------
+:: retrieving :: org.apache.spark#spark-submit-parent-cd7153b3-e76b-4d34-86c2-777061f2c984
+	confs: [default]
+	18 artifacts copied, 0 already retrieved (339023kB/1092ms)
+26/12/13 18:44:08 WARN NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+Setting default log level to "WARN".
+To adjust logging level use sc.setLogLevel(newLevel). For SparkR, use setLogLevel(newLevel).
+26/12/13 18:44:16 WARN MetricsConfig: Cannot locate configuration: tried hadoop-metrics2-s3a-file-system.properties,hadoop-metrics2.properties
+{"spark": "3.5.3", "scala": "2.12.18", "master": "spark://spark-master:7077", "app": "UrgenceNet-Batch-Validation", "parallelism": 2}
+[Stage 0:>                                                          (0 + 0) / 2][Stage 0:>                                                          (0 + 2) / 2]                                                                                RDD moyennes : [('Casablanca', 40.21822849807445), ('Marrakech', 40.608639587362994), ('Rabat', 40.42737520128824), ('Tanger', 39.87385682749921)]
+Lineage : (2) PythonRDD[11] at RDD at PythonRDD.scala:53 []
+ |  MapPartitionsRDD[10] at mapPartitions at PythonRDD.scala:160 []
+ |  ShuffledRDD[9] at partitionBy at NativeMethodAccessorImpl.java:0 []
+ +-(2) PairwiseRDD[8] at reduceByKey at /workspace/scripts/batch.py:17 []
+    |  PythonRDD[7] at reduceByKey at /workspace/scripts/batch.py:17 []
+    |  s3a://lake/bronze/history/urgences_history.jsonl MapPartitionsRDD[1] at textFile at NativeMethodAccessorImpl.java:0 []
+    |  s3a://lake/bronze/history/urgences_history.jsonl HadoopRDD[0] at textFile at NativeMethodAccessorImpl.java:0 []
+Priorités : [(1, 638), (2, 1830), (3, 4312), (4, 3830), (5, 1879)]
+[Stage 4:>                                                          (0 + 2) / 2]                                                                                Top 5 : [('F-033', 345), ('F-037', 341), ('F-019', 337), ('F-007', 336), ('F-018', 335)]
+root
+ |-- visit_id: string (nullable = true)
+ |-- patient_id: string (nullable = true)
+ |-- facility_id: string (nullable = true)
+ |-- city: string (nullable = true)
+ |-- status: string (nullable = true)
+ |-- priority: integer (nullable = true)
+ |-- wait_minutes: integer (nullable = true)
+ |-- department: string (nullable = true)
+ |-- desk_id: string (nullable = true)
+ |-- transfer_to: string (nullable = true)
+ |-- event_time: timestamp (nullable = true)
+
+[Stage 6:>                                                          (0 + 2) / 2][Stage 6:=============================>                             (1 + 1) / 2]                                                                                [Stage 9:>                                                          (0 + 2) / 2][Stage 9:=============================>                             (1 + 1) / 2]                                                                                
+=== batch_moyennes_sql ===
++----------+----+------------------+
+|city      |n   |moyenne           |
++----------+----+------------------+
+|Casablanca|3116|40.21822849807445 |
+|Marrakech |3102|40.608639587362994|
+|Rabat     |3105|40.42737520128824 |
+|Tanger    |3171|39.87385682749921 |
++----------+----+------------------+
+
+== Parsed Logical Plan ==
+'Project [facility_id#2, visit_id#0, patient_id#1, city#3, status#4, priority#5, wait_minutes#6, department#7, desk_id#8, transfer_to#9, event_time#10, facility_name#123, facility_type#124, hospital_group#92, date#139, CASE WHEN isnull('wait_minutes) THEN cast(null as string) WHEN ('wait_minutes < 15) THEN court WHEN ('wait_minutes <= 45) THEN moyen ELSE long END AS wait_band#155]
++- Project [facility_id#2, visit_id#0, patient_id#1, city#3, status#4, priority#5, wait_minutes#6, department#7, desk_id#8, transfer_to#9, event_time#10, facility_name#123, facility_type#124, hospital_group#92, to_date(event_time#10, None, Some(UTC), false) AS date#139]
+   +- Project [facility_id#2, visit_id#0, patient_id#1, city#3, status#4, priority#5, wait_minutes#6, department#7, desk_id#8, transfer_to#9, event_time#10, name#90 AS facility_name#123, type#93 AS facility_type#124, hospital_group#92]
+      +- Project [facility_id#2, visit_id#0, patient_id#1, city#3, status#4, priority#5, wait_minutes#6, department#7, desk_id#8, transfer_to#9, event_time#10, name#90, city#91, hospital_group#92, type#93, beds#94, latitude#95, longitude#96]
+         +- Join Inner, (facility_id#2 = facility_id#89)
+            :- SubqueryAlias e
+            :  +- Relation [visit_id#0,patient_id#1,facility_id#2,city#3,status#4,priority#5,wait_minutes#6,department#7,desk_id#8,transfer_to#9,event_time#10] json
+            +- SubqueryAlias f
+               +- ResolvedHint (strategy=broadcast)
+                  +- Relation [facility_id#89,name#90,city#91,hospital_group#92,type#93,beds#94,latitude#95,longitude#96] json
+
+== Analyzed Logical Plan ==
+facility_id: string, visit_id: string, patient_id: string, city: string, status: string, priority: int, wait_minutes: int, department: string, desk_id: string, transfer_to: string, event_time: timestamp, facility_name: string, facility_type: string, hospital_group: string, date: date, wait_band: string
+Project [facility_id#2, visit_id#0, patient_id#1, city#3, status#4, priority#5, wait_minutes#6, department#7, desk_id#8, transfer_to#9, event_time#10, facility_name#123, facility_type#124, hospital_group#92, date#139, CASE WHEN isnull(wait_minutes#6) THEN cast(null as string) WHEN (wait_minutes#6 < 15) THEN court WHEN (wait_minutes#6 <= 45) THEN moyen ELSE long END AS wait_band#155]
++- Project [facility_id#2, visit_id#0, patient_id#1, city#3, status#4, priority#5, wait_minutes#6, department#7, desk_id#8, transfer_to#9, event_time#10, facility_name#123, facility_type#124, hospital_group#92, to_date(event_time#10, None, Some(UTC), false) AS date#139]
+   +- Project [facility_id#2, visit_id#0, patient_id#1, city#3, status#4, priority#5, wait_minutes#6, department#7, desk_id#8, transfer_to#9, event_time#10, name#90 AS facility_name#123, type#93 AS facility_type#124, hospital_group#92]
+      +- Project [facility_id#2, visit_id#0, patient_id#1, city#3, status#4, priority#5, wait_minutes#6, department#7, desk_id#8, transfer_to#9, event_time#10, name#90, city#91, hospital_group#92, type#93, beds#94, latitude#95, longitude#96]
+         +- Join Inner, (facility_id#2 = facility_id#89)
+            :- SubqueryAlias e
+            :  +- Relation [visit_id#0,patient_id#1,facility_id#2,city#3,status#4,priority#5,wait_minutes#6,department#7,desk_id#8,transfer_to#9,event_time#10] json
+            +- SubqueryAlias f
+               +- ResolvedHint (strategy=broadcast)
+                  +- Relation [facility_id#89,name#90,city#91,hospital_group#92,type#93,beds#94,latitude#95,longitude#96] json
+
+== Optimized Logical Plan ==
+Project [facility_id#2, visit_id#0, patient_id#1, city#3, status#4, priority#5, wait_minutes#6, department#7, desk_id#8, transfer_to#9, event_time#10, name#90 AS facility_name#123, type#93 AS facility_type#124, hospital_group#92, cast(event_time#10 as date) AS date#139, CASE WHEN isnull(wait_minutes#6) THEN null WHEN (wait_minutes#6 < 15) THEN court WHEN (wait_minutes#6 <= 45) THEN moyen ELSE long END AS wait_band#155]
++- Join Inner, (facility_id#2 = facility_id#89), rightHint=(strategy=broadcast)
+   :- Filter isnotnull(facility_id#2)
+   :  +- Relation [visit_id#0,patient_id#1,facility_id#2,city#3,status#4,priority#5,wait_minutes#6,department#7,desk_id#8,transfer_to#9,event_time#10] json
+   +- Project [facility_id#89, name#90, hospital_group#92, type#93]
+      +- Filter isnotnull(facility_id#89)
+         +- Relation [facility_id#89,name#90,city#91,hospital_group#92,type#93,beds#94,latitude#95,longitude#96] json
+
+== Physical Plan ==
+AdaptiveSparkPlan isFinalPlan=false
++- Project [facility_id#2, visit_id#0, patient_id#1, city#3, status#4, priority#5, wait_minutes#6, department#7, desk_id#8, transfer_to#9, event_time#10, name#90 AS facility_name#123, type#93 AS facility_type#124, hospital_group#92, cast(event_time#10 as date) AS date#139, CASE WHEN isnull(wait_minutes#6) THEN null WHEN (wait_minutes#6 < 15) THEN court WHEN (wait_minutes#6 <= 45) THEN moyen ELSE long END AS wait_band#155]
+   +- BroadcastHashJoin [facility_id#2], [facility_id#89], Inner, BuildRight, false
+      :- Filter isnotnull(facility_id#2)
+      :  +- FileScan json [visit_id#0,patient_id#1,facility_id#2,city#3,status#4,priority#5,wait_minutes#6,department#7,desk_id#8,transfer_to#9,event_time#10] Batched: false, DataFilters: [isnotnull(facility_id#2)], Format: JSON, Location: InMemoryFileIndex(1 paths)[s3a://lake/bronze/history/urgences_history.jsonl], PartitionFilters: [], PushedFilters: [IsNotNull(facility_id)], ReadSchema: struct<visit_id:string,patient_id:string,facility_id:string,city:string,status:string,priority:in...
+      +- BroadcastExchange HashedRelationBroadcastMode(List(input[0, string, false]),false), [plan_id=207]
+         +- Filter isnotnull(facility_id#89)
+            +- FileScan json [facility_id#89,name#90,hospital_group#92,type#93] Batched: false, DataFilters: [isnotnull(facility_id#89)], Format: JSON, Location: InMemoryFileIndex(1 paths)[file:/workspace/data/facilities.json], PartitionFilters: [], PushedFilters: [IsNotNull(facility_id)], ReadSchema: struct<facility_id:string,name:string,hospital_group:string,type:string>
+
+[Stage 16:>                                                         (0 + 2) / 2][Stage 16:=============================>                            (1 + 1) / 2]                                                                                
+=== batch_type_ville ===
++----------+----------------+---+------------------+
+|city      |facility_type   |n  |attente           |
++----------+----------------+---+------------------+
+|Casablanca|CENTRE_SANTE    |603|41.42951907131012 |
+|Casablanca|CHU             |918|41.3235294117647  |
+|Casablanca|CLINIQUE        |628|38.390127388535035|
+|Casablanca|HOPITAL_REGIONAL|967|39.60082730093071 |
+|Marrakech |CENTRE_SANTE    |618|39.967637540453076|
+|Marrakech |CHU             |932|40.61909871244635 |
+|Marrakech |CLINIQUE        |603|40.60364842454395 |
+|Marrakech |HOPITAL_REGIONAL|949|41.01896733403583 |
+|Rabat     |CENTRE_SANTE    |633|41.71563981042654 |
+|Rabat     |CHU             |959|40.1689259645464  |
+|Rabat     |CLINIQUE        |634|39.75236593059937 |
+|Rabat     |HOPITAL_REGIONAL|879|40.26848691695108 |
+|Tanger    |CENTRE_SANTE    |608|40.14309210526316 |
+|Tanger    |CHU             |942|41.609341825902334|
+|Tanger    |CLINIQUE        |686|38.75364431486881 |
+|Tanger    |HOPITAL_REGIONAL|935|38.772192513368985|
++----------+----------------+---+------------------+
+
+[Stage 26:>                                                         (0 + 2) / 2][Stage 26:=============================>                            (1 + 1) / 2]                                                                                [Stage 32:>                                                         (0 + 2) / 2][Stage 32:=============================>                            (1 + 1) / 2][Stage 34:>                                                         (0 + 2) / 2][Stage 34:=============================>                            (1 + 1) / 2]                                                                                [Stage 36:>                                                         (0 + 2) / 2]                                                                                
+=== batch_silver_par_ville ===
++----------+-----+
+|city      |count|
++----------+-----+
+|Casablanca|12176|
+|Marrakech |12164|
+|Rabat     |12200|
+|Tanger    |12460|
++----------+-----+
+
+BATCH TERMINE 50000 49000

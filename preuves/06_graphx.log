@@ -1,0 +1,145 @@
+https://repo.maven.apache.org/maven2 added as a remote repository with the name: repo-1
+:: loading settings :: url = jar:file:/usr/local/lib/python3.11/site-packages/pyspark/jars/ivy-2.5.1.jar!/org/apache/ivy/core/settings/ivysettings.xml
+Ivy Default Cache set to: /root/.ivy2/cache
+The jars for the packages stored in: /root/.ivy2/jars
+org.apache.hadoop#hadoop-aws added as a dependency
+:: resolving dependencies :: org.apache.spark#spark-submit-parent-c72eb429-3920-4ffd-8e28-dbb74a9d6ec0;1.0
+	confs: [default]
+	found org.apache.hadoop#hadoop-aws;3.3.4 in central
+	found com.amazonaws#aws-java-sdk-bundle;1.12.262 in central
+	found org.wildfly.openssl#wildfly-openssl;1.0.7.Final in central
+:: resolution report :: resolve 363ms :: artifacts dl 15ms
+	:: modules in use:
+	com.amazonaws#aws-java-sdk-bundle;1.12.262 from central in [default]
+	org.apache.hadoop#hadoop-aws;3.3.4 from central in [default]
+	org.wildfly.openssl#wildfly-openssl;1.0.7.Final from central in [default]
+	---------------------------------------------------------------------
+	|                  |            modules            ||   artifacts   |
+	|       conf       | number| search|dwnlded|evicted|| number|dwnlded|
+	---------------------------------------------------------------------
+	|      default     |   3   |   0   |   0   |   0   ||   3   |   0   |
+	---------------------------------------------------------------------
+:: retrieving :: org.apache.spark#spark-submit-parent-c72eb429-3920-4ffd-8e28-dbb74a9d6ec0
+	confs: [default]
+	0 artifacts copied, 3 already retrieved (0kB/10ms)
+26/12/13 19:06:52 WARN NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+Setting default log level to "WARN".
+To adjust logging level use sc.setLogLevel(newLevel). For SparkR, use setLogLevel(newLevel).
+Spark context Web UI available at http://jupyter:4040
+Spark context available as 'sc' (master = spark://spark-master:7077, app id = app-20261213190703-0016).
+Spark session available as 'spark'.
+26/12/13 19:07:17 WARN MetricsConfig: Cannot locate configuration: tried hadoop-metrics2-s3a-file-system.properties,hadoop-metrics2.properties
+[Stage 0:>                                                          (0 + 1) / 1]                                                                                [Stage 2:>                                                          (0 + 1) / 1]                                                                                [Stage 3:>                                                          (0 + 1) / 1][Stage 3:>                  (0 + 1) / 1][Stage 4:>                  (0 + 1) / 1]                                                                                [Stage 8:>                                                          (0 + 1) / 1][Stage 9:>                                                          (0 + 2) / 2][Stage 9:=============================>                             (1 + 1) / 2]                                                                                [Stage 4513:>                                                       (0 + 1) / 1]                                                                                [Stage 4546:>                                                       (0 + 2) / 2][Stage 4546:============================>                           (1 + 1) / 2]                                                                                === GRAPHX GHT-Atlantique ===
++-----+---------+--------------+--------+---------+------+--------------------+---------+--------------------------+--------------------+
+|id   |vertex_id|hospital_group|inDegree|outDegree|degree|distinct_link_degree|component|pagerank_unweighted_graphx|pagerank_weighted   |
++-----+---------+--------------+--------+---------+------+--------------------+---------+--------------------------+--------------------+
+|F-019|19       |GHT-Atlantique|46      |40       |86    |36                  |1        |1.1723483543958078        |0.0661856694374201  |
+|F-015|15       |GHT-Atlantique|49      |25       |74    |33                  |1        |1.0742910811992596        |0.0647437279194082  |
+|F-009|9        |GHT-Atlantique|36      |33       |69    |35                  |1        |1.1688696583764135        |0.054765165419645566|
+|F-005|5        |GHT-Atlantique|36      |34       |70    |34                  |1        |1.0085874834783763        |0.05430222527934579 |
+|F-001|1        |GHT-Atlantique|39      |29       |68    |29                  |1        |0.9537455149703209        |0.053257577981180707|
+|F-014|14       |GHT-Atlantique|33      |29       |62    |30                  |1        |0.958228968845233         |0.052195661592684565|
+|F-004|4        |GHT-Atlantique|36      |29       |65    |31                  |1        |1.0031473655778749        |0.05133515294655995 |
+|F-008|8        |GHT-Atlantique|34      |38       |72    |29                  |1        |0.9416217650425888        |0.05121596614191724 |
+|F-003|3        |GHT-Atlantique|36      |21       |57    |26                  |1        |0.8957878277782758        |0.05054638722168832 |
+|F-007|7        |GHT-Atlantique|34      |34       |68    |32                  |1        |1.0181307955741679        |0.05050452752029749 |
+|F-011|11       |GHT-Atlantique|35      |32       |67    |34                  |1        |1.0822078165692552        |0.05035967145344627 |
+|F-013|13       |GHT-Atlantique|32      |34       |66    |33                  |1        |1.0543475052236353        |0.049098387869265604|
+|F-020|20       |GHT-Atlantique|30      |41       |71    |33                  |1        |1.0171366448366401        |0.04569257283005679 |
+|F-016|16       |GHT-Atlantique|28      |40       |68    |31                  |1        |0.9063348631085504        |0.04567715205852066 |
+|F-002|2        |GHT-Atlantique|32      |41       |73    |30                  |1        |0.9904818701202276        |0.0454498708289778  |
+|F-006|6        |GHT-Atlantique|30      |36       |66    |32                  |1        |1.0601211769963836        |0.045356277985450076|
+|F-010|10       |GHT-Atlantique|31      |33       |64    |34                  |1        |1.0574853575732885        |0.04483833165805031 |
+|F-017|17       |GHT-Atlantique|29      |39       |68    |30                  |1        |0.8902984997924183        |0.04352902554000698 |
+|F-012|12       |GHT-Atlantique|29      |38       |67    |32                  |1        |0.952831031779667         |0.04324381944777557 |
+|F-018|18       |GHT-Atlantique|26      |35       |61    |30                  |1        |0.7939964187616163        |0.037702828868301896|
++-----+---------+--------------+--------+---------+------+--------------------+---------+--------------------------+--------------------+
+
+[Stage 4553:>                                                       (0 + 2) / 2][Stage 4553:============================>                           (1 + 1) / 2]                                                                                +-----+------+---------+-----+
+|id   |degree|gf_degree|equal|
++-----+------+---------+-----+
+|F-001|68    |68       |true |
+|F-004|65    |65       |true |
+|F-005|70    |70       |true |
+|F-009|69    |69       |true |
+|F-013|66    |66       |true |
+|F-018|61    |61       |true |
+|F-019|86    |86       |true |
+|F-003|57    |57       |true |
+|F-007|68    |68       |true |
+|F-010|64    |64       |true |
+|F-011|67    |67       |true |
+|F-020|71    |71       |true |
+|F-006|66    |66       |true |
+|F-012|67    |67       |true |
+|F-014|62    |62       |true |
+|F-016|68    |68       |true |
+|F-002|73    |73       |true |
+|F-008|72    |72       |true |
+|F-015|74    |74       |true |
+|F-017|68    |68       |true |
++-----+------+---------+-----+
+
+[Stage 8848:>                                                       (0 + 1) / 1]                                                                                [Stage 8904:>                                                       (0 + 1) / 1]                                                                                [Stage 8964:>                                                       (0 + 1) / 1]                                                                                === GRAPHX GHT-Nord ===
++-----+---------+--------------+--------+---------+------+--------------------+---------+--------------------------+-------------------+
+|id   |vertex_id|hospital_group|inDegree|outDegree|degree|distinct_link_degree|component|pagerank_unweighted_graphx|pagerank_weighted  |
++-----+---------+--------------+--------+---------+------+--------------------+---------+--------------------------+-------------------+
+|F-035|35       |GHT-Nord      |26      |29       |55    |16                  |31       |0.9331910689700769        |0.11290764207745295|
+|F-033|33       |GHT-Nord      |26      |22       |48    |18                  |31       |1.043468452850407         |0.11273123110020948|
+|F-040|40       |GHT-Nord      |27      |18       |45    |17                  |31       |1.03233378237603          |0.10812284367235225|
+|F-037|37       |GHT-Nord      |26      |25       |51    |17                  |31       |0.9528803063520208        |0.10560459500435293|
+|F-034|34       |GHT-Nord      |25      |22       |47    |18                  |31       |1.043468452850407         |0.10464686969813829|
+|F-038|38       |GHT-Nord      |23      |26       |49    |18                  |31       |1.043468452850407         |0.10119994150337565|
+|F-031|31       |GHT-Nord      |21      |25       |46    |18                  |31       |1.043468452850407         |0.0949899176279343 |
+|F-032|32       |GHT-Nord      |21      |16       |37    |17                  |31       |1.03233378237603          |0.09093457848931495|
+|F-039|39       |GHT-Nord      |21      |26       |47    |16                  |31       |0.8430534661481831        |0.09019621451691678|
+|F-036|36       |GHT-Nord      |17      |24       |41    |17                  |31       |1.03233378237603          |0.07866616630995223|
++-----+---------+--------------+--------+---------+------+--------------------+---------+--------------------------+-------------------+
+
++-----+------+---------+-----+
+|id   |degree|gf_degree|equal|
++-----+------+---------+-----+
+|F-031|46    |46       |true |
+|F-033|48    |48       |true |
+|F-037|51    |51       |true |
+|F-040|45    |45       |true |
+|F-032|37    |37       |true |
+|F-039|47    |47       |true |
+|F-035|55    |55       |true |
+|F-036|41    |41       |true |
+|F-038|49    |49       |true |
+|F-034|47    |47       |true |
++-----+------+---------+-----+
+
+[Stage 13456:>                                                      (0 + 1) / 1]                                                                                [Stage 13512:>                                                      (0 + 1) / 1]                                                                                [Stage 13572:>                                                      (0 + 1) / 1]                                                                                [Stage 13636:>                                                      (0 + 1) / 1]                                                                                === GRAPHX GHT-Sud ===
++-----+---------+--------------+--------+---------+------+--------------------+---------+--------------------------+-------------------+
+|id   |vertex_id|hospital_group|inDegree|outDegree|degree|distinct_link_degree|component|pagerank_unweighted_graphx|pagerank_weighted  |
++-----+---------+--------------+--------+---------+------+--------------------+---------+--------------------------+-------------------+
+|F-030|30       |GHT-Sud       |26      |30       |56    |17                  |21       |1.0419055612137624        |0.10824095022448682|
+|F-028|28       |GHT-Sud       |27      |27       |54    |17                  |21       |0.9608872550354999        |0.10700562399060992|
+|F-024|24       |GHT-Sud       |28      |16       |44    |16                  |21       |0.9418484491325491        |0.10624912198857907|
+|F-027|27       |GHT-Sud       |28      |28       |56    |17                  |21       |0.9520066321357048        |0.10498470480371772|
+|F-022|22       |GHT-Sud       |25      |28       |53    |18                  |21       |1.053144041660872         |0.10462301737623667|
+|F-026|26       |GHT-Sud       |25      |33       |58    |18                  |21       |1.053144041660872         |0.10254184787402651|
+|F-029|29       |GHT-Sud       |24      |23       |47    |16                  |21       |0.9514686025188672        |0.09598436797877095|
+|F-021|21       |GHT-Sud       |21      |27       |48    |18                  |21       |1.053144041660872         |0.09238122628166097|
+|F-025|25       |GHT-Sud       |23      |18       |41    |17                  |21       |1.0419055612137624        |0.09219014068358422|
+|F-023|23       |GHT-Sud       |22      |19       |41    |16                  |21       |0.9505458137672399        |0.08579899879832706|
++-----+---------+--------------+--------+---------+------+--------------------+---------+--------------------------+-------------------+
+
++-----+------+---------+-----+
+|id   |degree|gf_degree|equal|
++-----+------+---------+-----+
+|F-021|48    |48       |true |
+|F-023|41    |41       |true |
+|F-024|44    |44       |true |
+|F-027|56    |56       |true |
+|F-022|53    |53       |true |
+|F-028|54    |54       |true |
+|F-029|47    |47       |true |
+|F-025|41    |41       |true |
+|F-030|56    |56       |true |
+|F-026|58    |58       |true |
++-----+------+---------+-----+
+
+GRAPHX TERMINE : comparaisons de degrés validées.

@@ -1,0 +1,166 @@
+https://repo.maven.apache.org/maven2 added as a remote repository with the name: repo-1
+:: loading settings :: url = jar:file:/usr/local/lib/python3.11/site-packages/pyspark/jars/ivy-2.5.1.jar!/org/apache/ivy/core/settings/ivysettings.xml
+Ivy Default Cache set to: /root/.ivy2/cache
+The jars for the packages stored in: /root/.ivy2/jars
+org.apache.hadoop#hadoop-aws added as a dependency
+org.apache.spark#spark-sql-kafka-0-10_2.12 added as a dependency
+io.delta#delta-spark_2.12 added as a dependency
+io.graphframes#graphframes-spark3_2.12 added as a dependency
+:: resolving dependencies :: org.apache.spark#spark-submit-parent-f8000d4d-2e19-44dc-97fd-e1d593b13b1b;1.0
+	confs: [default]
+	found org.apache.hadoop#hadoop-aws;3.3.4 in central
+	found com.amazonaws#aws-java-sdk-bundle;1.12.262 in central
+	found org.wildfly.openssl#wildfly-openssl;1.0.7.Final in central
+	found org.apache.spark#spark-sql-kafka-0-10_2.12;3.5.3 in central
+	found org.apache.spark#spark-token-provider-kafka-0-10_2.12;3.5.3 in central
+	found org.apache.kafka#kafka-clients;3.4.1 in central
+	found org.lz4#lz4-java;1.8.0 in central
+	found org.xerial.snappy#snappy-java;1.1.10.5 in central
+	found org.slf4j#slf4j-api;2.0.7 in central
+	found org.apache.hadoop#hadoop-client-runtime;3.3.4 in central
+	found org.apache.hadoop#hadoop-client-api;3.3.4 in central
+	found commons-logging#commons-logging;1.1.3 in central
+	found com.google.code.findbugs#jsr305;3.0.0 in central
+	found org.apache.commons#commons-pool2;2.11.1 in central
+	found io.delta#delta-spark_2.12;3.2.0 in central
+	found io.delta#delta-storage;3.2.0 in central
+	found org.antlr#antlr4-runtime;4.9.3 in central
+	found io.graphframes#graphframes-spark3_2.12;0.9.3 in central
+:: resolution report :: resolve 1621ms :: artifacts dl 61ms
+	:: modules in use:
+	com.amazonaws#aws-java-sdk-bundle;1.12.262 from central in [default]
+	com.google.code.findbugs#jsr305;3.0.0 from central in [default]
+	commons-logging#commons-logging;1.1.3 from central in [default]
+	io.delta#delta-spark_2.12;3.2.0 from central in [default]
+	io.delta#delta-storage;3.2.0 from central in [default]
+	io.graphframes#graphframes-spark3_2.12;0.9.3 from central in [default]
+	org.antlr#antlr4-runtime;4.9.3 from central in [default]
+	org.apache.commons#commons-pool2;2.11.1 from central in [default]
+	org.apache.hadoop#hadoop-aws;3.3.4 from central in [default]
+	org.apache.hadoop#hadoop-client-api;3.3.4 from central in [default]
+	org.apache.hadoop#hadoop-client-runtime;3.3.4 from central in [default]
+	org.apache.kafka#kafka-clients;3.4.1 from central in [default]
+	org.apache.spark#spark-sql-kafka-0-10_2.12;3.5.3 from central in [default]
+	org.apache.spark#spark-token-provider-kafka-0-10_2.12;3.5.3 from central in [default]
+	org.lz4#lz4-java;1.8.0 from central in [default]
+	org.slf4j#slf4j-api;2.0.7 from central in [default]
+	org.wildfly.openssl#wildfly-openssl;1.0.7.Final from central in [default]
+	org.xerial.snappy#snappy-java;1.1.10.5 from central in [default]
+	---------------------------------------------------------------------
+	|                  |            modules            ||   artifacts   |
+	|       conf       | number| search|dwnlded|evicted|| number|dwnlded|
+	---------------------------------------------------------------------
+	|      default     |   18  |   0   |   0   |   0   ||   18  |   0   |
+	---------------------------------------------------------------------
+:: retrieving :: org.apache.spark#spark-submit-parent-f8000d4d-2e19-44dc-97fd-e1d593b13b1b
+	confs: [default]
+	0 artifacts copied, 18 already retrieved (0kB/28ms)
+26/12/13 18:53:32 WARN NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+Setting default log level to "WARN".
+To adjust logging level use sc.setLogLevel(newLevel). For SparkR, use setLogLevel(newLevel).
+26/12/13 18:53:37 WARN MetricsConfig: Cannot locate configuration: tried hadoop-metrics2-s3a-file-system.properties,hadoop-metrics2.properties
+{"spark": "3.5.3", "scala": "2.12.18", "master": "spark://spark-master:7077", "app": "UrgenceNet-silver", "parallelism": 2}
+26/12/13 18:53:44 WARN ResolveWriteToStream: spark.sql.adaptive.enabled is not supported in streaming DataFrames/Datasets and will be disabled.
+26/12/13 18:53:45 WARN AdminClientConfig: These configurations '[key.deserializer, value.deserializer, enable.auto.commit, max.poll.records, auto.offset.reset]' were supplied but are not used yet.
+[Stage 0:>                                                          (0 + 0) / 1][Stage 0:>                                                          (0 + 1) / 1]                                                                                [Stage 1:>                                                          (0 + 2) / 3][Stage 1:===================>                                       (1 + 1) / 3][Stage 1:=======================================>                   (2 + 1) / 3][Stage 2:>                                                          (0 + 2) / 4][Stage 2:=============================>                             (2 + 2) / 4]                                                                                26/12/13 18:54:10 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 10000 milliseconds, but spent 25853 milliseconds
+PROGRESS {"query": "silver_clean", "id": "ed5f95fe-0e94-4d57-982b-8fa57bc46f91", "runId": "43efef93-1c8b-4e4c-8bad-1a7a420444ca", "name": "silver_clean", "timestamp": "2026-12-13T18:53:44.646Z", "batchId": 5, "numInputRows": 1999, "inputRowsPerSecond": 0.0, "processedRowsPerSecond": 77.42660159578588, "durationMs": {"addBatch": 21598, "commitOffsets": 192, "getBatch": 4, "latestOffset": 1155, "queryPlanning": 1807, "triggerExecution": 25817, "walCommit": 779}, "eventTime": {"avg": "2026-12-14T02:16:07.546Z", "max": "2026-12-14T03:58:06.274Z", "min": "2026-12-14T00:36:06.274Z", "watermark": "2026-12-14T00:28:18.274Z"}, "stateOperators": [{"operatorName": "dedupe", "numRowsTotal": 5017, "numRowsUpdated": 1953, "allUpdatesTimeMs": 1293, "numRowsRemoved": 0, "allRemovalsTimeMs": 2, "commitTimeMs": 1088, "memoryUsedBytes": 1543816, "numRowsDroppedByWatermark": 0, "numShufflePartitions": 4, "numStateStoreInstances": 4, "customMetrics": {"loadedMapCacheHitCount": 0, "loadedMapCacheMissCount": 4, "numDroppedDuplicateRows": 46, "stateOnCurrentVersionSizeBytes": 915880}}], "sources": [{"description": "KafkaV2[Subscribe[urgences]]", "startOffset": {"urgences": {"2": 1014, "1": 1042, "0": 1064}}, "endOffset": {"urgences": {"2": 1700, "1": 1726, "0": 1693}}, "latestOffset": {"urgences": {"2": 2669, "1": 2692, "0": 2581}}, "numInputRows": 1999, "inputRowsPerSecond": 0.0, "processedRowsPerSecond": 77.42660159578588, "metrics": {"avgOffsetsBehindLatest": "941.0", "maxOffsetsBehindLatest": "969", "minOffsetsBehindLatest": "888"}}], "sink": {"description": "FileSink[s3a://lake/silver/urgences_clean/]", "numOutputRows": -1}}
+[Stage 5:>                                                          (0 + 2) / 4][Stage 5:=============================>                             (2 + 2) / 4]                                                                                PROGRESS {"query": "silver_clean", "id": "ed5f95fe-0e94-4d57-982b-8fa57bc46f91", "runId": "43efef93-1c8b-4e4c-8bad-1a7a420444ca", "name": "silver_clean", "timestamp": "2026-12-13T18:54:10.499Z", "batchId": 6, "numInputRows": 1998, "inputRowsPerSecond": 77.28310060727962, "processedRowsPerSecond": 515.8791634391944, "durationMs": {"addBatch": 3341, "commitOffsets": 217, "getBatch": 1, "latestOffset": 10, "queryPlanning": 116, "triggerExecution": 3872, "walCommit": 178}, "eventTime": {"avg": "2026-12-14T05:30:09.222Z", "max": "2026-12-14T07:16:18.274Z", "min": "2026-12-14T03:39:06.274Z", "watermark": "2026-12-14T03:48:06.274Z"}, "stateOperators": [{"operatorName": "dedupe", "numRowsTotal": 6978, "numRowsUpdated": 1961, "allUpdatesTimeMs": 364, "numRowsRemoved": 0, "allRemovalsTimeMs": 0, "commitTimeMs": 716, "memoryUsedBytes": 1542872, "numRowsDroppedByWatermark": 0, "numShufflePartitions": 4, "numStateStoreInstances": 4, "customMetrics": {"loadedMapCacheHitCount": 4, "loadedMapCacheMissCount": 4, "numDroppedDuplicateRows": 37, "stateOnCurrentVersionSizeBytes": 1423272}}], "sources": [{"description": "KafkaV2[Subscribe[urgences]]", "startOffset": {"urgences": {"2": 1700, "1": 1726, "0": 1693}}, "endOffset": {"urgences": {"2": 2373, "1": 2415, "0": 2329}}, "latestOffset": {"urgences": {"2": 2822, "1": 2874, "0": 2753}}, "numInputRows": 1998, "inputRowsPerSecond": 77.28310060727962, "processedRowsPerSecond": 515.8791634391944, "metrics": {"avgOffsetsBehindLatest": "444.0", "maxOffsetsBehindLatest": "459", "minOffsetsBehindLatest": "424"}}], "sink": {"description": "FileSink[s3a://lake/silver/urgences_clean/]", "numOutputRows": -1}}
+[Stage 7:=======================================>                   (2 + 1) / 3][Stage 8:>                                                          (0 + 2) / 4][Stage 8:=============================>                             (2 + 2) / 4]                                                                                PROGRESS {"query": "silver_clean", "id": "ed5f95fe-0e94-4d57-982b-8fa57bc46f91", "runId": "43efef93-1c8b-4e4c-8bad-1a7a420444ca", "name": "silver_clean", "timestamp": "2026-12-13T18:54:20.000Z", "batchId": 7, "numInputRows": 1528, "inputRowsPerSecond": 160.82517629723188, "processedRowsPerSecond": 538.597109622841, "durationMs": {"addBatch": 2479, "commitOffsets": 140, "getBatch": 0, "latestOffset": 7, "queryPlanning": 75, "triggerExecution": 2837, "walCommit": 128}, "eventTime": {"avg": "2026-12-14T08:23:52.114Z", "max": "2026-12-14T09:38:06.274Z", "min": "2026-12-14T07:02:30.274Z", "watermark": "2026-12-14T07:06:18.274Z"}, "stateOperators": [{"operatorName": "dedupe", "numRowsTotal": 8477, "numRowsUpdated": 1499, "allUpdatesTimeMs": 273, "numRowsRemoved": 0, "allRemovalsTimeMs": 0, "commitTimeMs": 532, "memoryUsedBytes": 2985256, "numRowsDroppedByWatermark": 0, "numShufflePartitions": 4, "numStateStoreInstances": 4, "customMetrics": {"loadedMapCacheHitCount": 8, "loadedMapCacheMissCount": 4, "numDroppedDuplicateRows": 29, "stateOnCurrentVersionSizeBytes": 1562776}}], "sources": [{"description": "KafkaV2[Subscribe[urgences]]", "startOffset": {"urgences": {"2": 2373, "1": 2415, "0": 2329}}, "endOffset": {"urgences": {"2": 2889, "1": 2932, "0": 2824}}, "latestOffset": {"urgences": {"2": 2889, "1": 2932, "0": 2824}}, "numInputRows": 1528, "inputRowsPerSecond": 160.82517629723188, "processedRowsPerSecond": 538.597109622841, "metrics": {"avgOffsetsBehindLatest": "0.0", "maxOffsetsBehindLatest": "0", "minOffsetsBehindLatest": "0"}}], "sink": {"description": "FileSink[s3a://lake/silver/urgences_clean/]", "numOutputRows": -1}}
+[Stage 10:======================================>                   (2 + 1) / 3][Stage 11:>                                                         (0 + 2) / 4][Stage 11:=============================>                            (2 + 2) / 4]                                                                                PROGRESS {"query": "silver_clean", "id": "ed5f95fe-0e94-4d57-982b-8fa57bc46f91", "runId": "43efef93-1c8b-4e4c-8bad-1a7a420444ca", "name": "silver_clean", "timestamp": "2026-12-13T18:54:30.000Z", "batchId": 8, "numInputRows": 186, "inputRowsPerSecond": 18.6, "processedRowsPerSecond": 70.05649717514125, "durationMs": {"addBatch": 2318, "commitOffsets": 138, "getBatch": 1, "latestOffset": 6, "queryPlanning": 67, "triggerExecution": 2655, "walCommit": 122}, "eventTime": {"avg": "2026-12-14T09:48:18.854Z", "max": "2026-12-14T09:58:18.274Z", "min": "2026-12-14T09:34:06.274Z", "watermark": "2026-12-14T09:28:06.274Z"}, "stateOperators": [{"operatorName": "dedupe", "numRowsTotal": 8662, "numRowsUpdated": 185, "allUpdatesTimeMs": 215, "numRowsRemoved": 0, "allRemovalsTimeMs": 0, "commitTimeMs": 532, "memoryUsedBytes": 1903632, "numRowsDroppedByWatermark": 0, "numShufflePartitions": 4, "numStateStoreInstances": 4, "customMetrics": {"loadedMapCacheHitCount": 12, "loadedMapCacheMissCount": 4, "numDroppedDuplicateRows": 1, "stateOnCurrentVersionSizeBytes": 1562992}}], "sources": [{"description": "KafkaV2[Subscribe[urgences]]", "startOffset": {"urgences": {"2": 2889, "1": 2932, "0": 2824}}, "endOffset": {"urgences": {"2": 2942, "1": 3004, "0": 2885}}, "latestOffset": {"urgences": {"2": 2942, "1": 3004, "0": 2885}}, "numInputRows": 186, "inputRowsPerSecond": 18.6, "processedRowsPerSecond": 70.05649717514125, "metrics": {"avgOffsetsBehindLatest": "0.0", "maxOffsetsBehindLatest": "0", "minOffsetsBehindLatest": "0"}}], "sink": {"description": "FileSink[s3a://lake/silver/urgences_clean/]", "numOutputRows": -1}}
+[Stage 13:======================================>                   (2 + 1) / 3][Stage 14:>                                                         (0 + 2) / 4][Stage 14:=============================>                            (2 + 2) / 4]                                                                                PROGRESS {"query": "silver_clean", "id": "ed5f95fe-0e94-4d57-982b-8fa57bc46f91", "runId": "43efef93-1c8b-4e4c-8bad-1a7a420444ca", "name": "silver_clean", "timestamp": "2026-12-13T18:54:40.000Z", "batchId": 9, "numInputRows": 194, "inputRowsPerSecond": 19.4, "processedRowsPerSecond": 64.94810847003683, "durationMs": {"addBatch": 2627, "commitOffsets": 143, "getBatch": 1, "latestOffset": 7, "queryPlanning": 74, "triggerExecution": 2987, "walCommit": 128}, "eventTime": {"avg": "2026-12-14T10:07:49.572Z", "max": "2026-12-14T10:18:06.274Z", "min": "2026-12-14T09:49:18.274Z", "watermark": "2026-12-14T09:48:18.274Z"}, "stateOperators": [{"operatorName": "dedupe", "numRowsTotal": 8853, "numRowsUpdated": 191, "allUpdatesTimeMs": 206, "numRowsRemoved": 0, "allRemovalsTimeMs": 0, "commitTimeMs": 516, "memoryUsedBytes": 1954688, "numRowsDroppedByWatermark": 0, "numShufflePartitions": 4, "numStateStoreInstances": 4, "customMetrics": {"loadedMapCacheHitCount": 16, "loadedMapCacheMissCount": 4, "numDroppedDuplicateRows": 3, "stateOnCurrentVersionSizeBytes": 1615912}}], "sources": [{"description": "KafkaV2[Subscribe[urgences]]", "startOffset": {"urgences": {"2": 2942, "1": 3004, "0": 2885}}, "endOffset": {"urgences": {"2": 3005, "1": 3075, "0": 2945}}, "latestOffset": {"urgences": {"2": 3005, "1": 3075, "0": 2945}}, "numInputRows": 194, "inputRowsPerSecond": 19.4, "processedRowsPerSecond": 64.94810847003683, "metrics": {"avgOffsetsBehindLatest": "0.0", "maxOffsetsBehindLatest": "0", "minOffsetsBehindLatest": "0"}}], "sink": {"description": "FileSink[s3a://lake/silver/urgences_clean/]", "numOutputRows": -1}}
+26/12/13 18:54:50 ERROR TorrentBroadcast: Store broadcast broadcast_33 fail, remove all pieces of the broadcast
+26/12/13 18:54:50 ERROR FileFormatWriter: Aborting job 049e7774-fdb6-47c2-97da-de6efac9f87e.
+java.lang.InterruptedException
+	at java.base/java.util.concurrent.locks.AbstractQueuedSynchronizer.tryAcquireSharedNanos(AbstractQueuedSynchronizer.java:1081)
+	at scala.concurrent.impl.Promise$DefaultPromise.tryAwait(Promise.scala:248)
+	at scala.concurrent.impl.Promise$DefaultPromise.ready(Promise.scala:258)
+	at scala.concurrent.impl.Promise$DefaultPromise.result(Promise.scala:263)
+	at org.apache.spark.util.SparkThreadUtils$.awaitResult(SparkThreadUtils.scala:48)
+	at org.apache.spark.util.ThreadUtils$.awaitResult(ThreadUtils.scala:310)
+	at org.apache.spark.rpc.RpcTimeout.awaitResult(RpcTimeout.scala:75)
+	at org.apache.spark.rpc.RpcEndpointRef.askSync(RpcEndpointRef.scala:101)
+	at org.apache.spark.rpc.RpcEndpointRef.askSync(RpcEndpointRef.scala:85)
+	at org.apache.spark.storage.BlockManagerMaster.updateBlockInfo(BlockManagerMaster.scala:105)
+	at org.apache.spark.storage.BlockManager.tryToReportBlockStatus(BlockManager.scala:870)
+	at org.apache.spark.storage.BlockManager.reportBlockStatus(BlockManager.scala:849)
+	at org.apache.spark.storage.BlockManager$BlockStoreUpdater.$anonfun$save$1(BlockManager.scala:416)
+	at org.apache.spark.storage.BlockManager.org$apache$spark$storage$BlockManager$$doPut(BlockManager.scala:1524)
+	at org.apache.spark.storage.BlockManager$BlockStoreUpdater.save(BlockManager.scala:380)
+	at org.apache.spark.storage.BlockManager.putBytes(BlockManager.scala:1468)
+	at org.apache.spark.broadcast.TorrentBroadcast.$anonfun$writeBlocks$1(TorrentBroadcast.scala:171)
+	at org.apache.spark.broadcast.TorrentBroadcast.$anonfun$writeBlocks$1$adapted(TorrentBroadcast.scala:165)
+	at scala.collection.IndexedSeqOptimized.foreach(IndexedSeqOptimized.scala:36)
+	at scala.collection.IndexedSeqOptimized.foreach$(IndexedSeqOptimized.scala:33)
+	at scala.collection.mutable.ArrayOps$ofRef.foreach(ArrayOps.scala:198)
+	at org.apache.spark.broadcast.TorrentBroadcast.writeBlocks(TorrentBroadcast.scala:165)
+	at org.apache.spark.broadcast.TorrentBroadcast.<init>(TorrentBroadcast.scala:99)
+	at org.apache.spark.broadcast.TorrentBroadcastFactory.newBroadcast(TorrentBroadcastFactory.scala:38)
+	at org.apache.spark.broadcast.BroadcastManager.newBroadcast(BroadcastManager.scala:78)
+	at org.apache.spark.SparkContext.broadcastInternal(SparkContext.scala:1657)
+	at org.apache.spark.SparkContext.broadcast(SparkContext.scala:1639)
+	at org.apache.spark.sql.execution.streaming.state.BaseStateStoreRDD.<init>(StateStoreRDD.scala:42)
+	at org.apache.spark.sql.execution.streaming.state.StateStoreRDD.<init>(StateStoreRDD.scala:115)
+	at org.apache.spark.sql.execution.streaming.state.package$StateStoreOps.mapPartitionsWithStateStore(package.scala:71)
+	at org.apache.spark.sql.execution.streaming.BaseStreamingDeduplicateExec.doExecute(statefulOperators.scala:917)
+	at org.apache.spark.sql.execution.SparkPlan.$anonfun$execute$1(SparkPlan.scala:195)
+	at org.apache.spark.sql.execution.SparkPlan.$anonfun$executeQuery$1(SparkPlan.scala:246)
+	at org.apache.spark.rdd.RDDOperationScope$.withScope(RDDOperationScope.scala:151)
+	at org.apache.spark.sql.execution.SparkPlan.executeQuery(SparkPlan.scala:243)
+	at org.apache.spark.sql.execution.SparkPlan.execute(SparkPlan.scala:191)
+	at org.apache.spark.sql.execution.InputAdapter.inputRDD(WholeStageCodegenExec.scala:527)
+	at org.apache.spark.sql.execution.InputRDDCodegen.inputRDDs(WholeStageCodegenExec.scala:455)
+	at org.apache.spark.sql.execution.InputRDDCodegen.inputRDDs$(WholeStageCodegenExec.scala:454)
+	at org.apache.spark.sql.execution.InputAdapter.inputRDDs(WholeStageCodegenExec.scala:498)
+	at org.apache.spark.sql.execution.FilterExec.inputRDDs(basicPhysicalOperators.scala:242)
+	at org.apache.spark.sql.execution.joins.BroadcastHashJoinExec.inputRDDs(BroadcastHashJoinExec.scala:161)
+	at org.apache.spark.sql.execution.ProjectExec.inputRDDs(basicPhysicalOperators.scala:51)
+	at org.apache.spark.sql.execution.WholeStageCodegenExec.doExecute(WholeStageCodegenExec.scala:751)
+	at org.apache.spark.sql.execution.SparkPlan.$anonfun$execute$1(SparkPlan.scala:195)
+	at org.apache.spark.sql.execution.SparkPlan.$anonfun$executeQuery$1(SparkPlan.scala:246)
+	at org.apache.spark.rdd.RDDOperationScope$.withScope(RDDOperationScope.scala:151)
+	at org.apache.spark.sql.execution.SparkPlan.executeQuery(SparkPlan.scala:243)
+	at org.apache.spark.sql.execution.SparkPlan.execute(SparkPlan.scala:191)
+	at org.apache.spark.sql.execution.ProjectExec.doExecute(basicPhysicalOperators.scala:98)
+	at org.apache.spark.sql.execution.SparkPlan.$anonfun$execute$1(SparkPlan.scala:195)
+	at org.apache.spark.sql.execution.SparkPlan.$anonfun$executeQuery$1(SparkPlan.scala:246)
+	at org.apache.spark.rdd.RDDOperationScope$.withScope(RDDOperationScope.scala:151)
+	at org.apache.spark.sql.execution.SparkPlan.executeQuery(SparkPlan.scala:243)
+	at org.apache.spark.sql.execution.SparkPlan.execute(SparkPlan.scala:191)
+	at org.apache.spark.sql.execution.SortExec.doExecute(SortExec.scala:112)
+	at org.apache.spark.sql.execution.SparkPlan.$anonfun$execute$1(SparkPlan.scala:195)
+	at org.apache.spark.sql.execution.SparkPlan.$anonfun$executeQuery$1(SparkPlan.scala:246)
+	at org.apache.spark.rdd.RDDOperationScope$.withScope(RDDOperationScope.scala:151)
+	at org.apache.spark.sql.execution.SparkPlan.executeQuery(SparkPlan.scala:243)
+	at org.apache.spark.sql.execution.SparkPlan.execute(SparkPlan.scala:191)
+	at org.apache.spark.sql.execution.datasources.FileFormatWriter$.$anonfun$executeWrite$1(FileFormatWriter.scala:229)
+	at org.apache.spark.sql.execution.datasources.FileFormatWriter$.writeAndCommit(FileFormatWriter.scala:271)
+	at org.apache.spark.sql.execution.datasources.FileFormatWriter$.executeWrite(FileFormatWriter.scala:212)
+	at org.apache.spark.sql.execution.datasources.FileFormatWriter$.write(FileFormatWriter.scala:193)
+	at org.apache.spark.sql.execution.streaming.FileStreamSink.addBatch(FileStreamSink.scala:171)
+	at org.apache.spark.sql.execution.streaming.MicroBatchExecution.$anonfun$runBatch$17(MicroBatchExecution.scala:732)
+	at org.apache.spark.sql.execution.SQLExecution$.$anonfun$withNewExecutionId$6(SQLExecution.scala:125)
+	at org.apache.spark.sql.execution.SQLExecution$.withSQLConfPropagated(SQLExecution.scala:201)
+	at org.apache.spark.sql.execution.SQLExecution$.$anonfun$withNewExecutionId$1(SQLExecution.scala:108)
+	at org.apache.spark.sql.SparkSession.withActive(SparkSession.scala:900)
+	at org.apache.spark.sql.execution.SQLExecution$.withNewExecutionId(SQLExecution.scala:66)
+	at org.apache.spark.sql.execution.streaming.MicroBatchExecution.$anonfun$runBatch$16(MicroBatchExecution.scala:729)
+	at org.apache.spark.sql.execution.streaming.ProgressReporter.reportTimeTaken(ProgressReporter.scala:427)
+	at org.apache.spark.sql.execution.streaming.ProgressReporter.reportTimeTaken$(ProgressReporter.scala:425)
+	at org.apache.spark.sql.execution.streaming.StreamExecution.reportTimeTaken(StreamExecution.scala:67)
+	at org.apache.spark.sql.execution.streaming.MicroBatchExecution.runBatch(MicroBatchExecution.scala:729)
+	at org.apache.spark.sql.execution.streaming.MicroBatchExecution.$anonfun$runActivatedStream$2(MicroBatchExecution.scala:286)
+	at scala.runtime.java8.JFunction0$mcV$sp.apply(JFunction0$mcV$sp.java:23)
+	at org.apache.spark.sql.execution.streaming.ProgressReporter.reportTimeTaken(ProgressReporter.scala:427)
+	at org.apache.spark.sql.execution.streaming.ProgressReporter.reportTimeTaken$(ProgressReporter.scala:425)
+	at org.apache.spark.sql.execution.streaming.StreamExecution.reportTimeTaken(StreamExecution.scala:67)
+	at org.apache.spark.sql.execution.streaming.MicroBatchExecution.$anonfun$runActivatedStream$1(MicroBatchExecution.scala:249)
+	at org.apache.spark.sql.execution.streaming.ProcessingTimeExecutor.execute(TriggerExecutor.scala:67)
+	at org.apache.spark.sql.execution.streaming.MicroBatchExecution.runActivatedStream(MicroBatchExecution.scala:239)
+	at org.apache.spark.sql.execution.streaming.StreamExecution.$anonfun$runStream$1(StreamExecution.scala:311)
+	at scala.runtime.java8.JFunction0$mcV$sp.apply(JFunction0$mcV$sp.java:23)
+	at org.apache.spark.sql.SparkSession.withActive(SparkSession.scala:900)
+	at org.apache.spark.sql.execution.streaming.StreamExecution.org$apache$spark$sql$execution$streaming$StreamExecution$$runStream(StreamExecution.scala:289)
+	at org.apache.spark.sql.execution.streaming.StreamExecution$$anon$1.$anonfun$run$1(StreamExecution.scala:211)
+	at scala.runtime.java8.JFunction0$mcV$sp.apply(JFunction0$mcV$sp.java:23)
+	at org.apache.spark.JobArtifactSet$.withActiveJobArtifactState(JobArtifactSet.scala:94)
+	at org.apache.spark.sql.execution.streaming.StreamExecution$$anon$1.run(StreamExecution.scala:211)

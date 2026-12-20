@@ -1,0 +1,17 @@
+{
+  "GHT-Atlantique": {
+    "graphframes_degrees_seconds": 2.2490217490001214,
+    "vertices": 20,
+    "transfer_events": 681
+  },
+  "GHT-Nord": {
+    "graphframes_degrees_seconds": 1.4655440050000834,
+    "vertices": 10,
+    "transfer_events": 233
+  },
+  "GHT-Sud": {
+    "graphframes_degrees_seconds": 1.3159719140001016,
+    "vertices": 10,
+    "transfer_events": 249
+  }
+}

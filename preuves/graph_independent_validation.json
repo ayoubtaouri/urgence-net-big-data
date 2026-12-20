@@ -1,0 +1,23 @@
+[
+  {
+    "hospital_group": "GHT-Atlantique",
+    "vertices": 20,
+    "degree_mismatches": 0,
+    "weighted_pagerank_max_error_vs_linear_system": 7.815921521103775e-12,
+    "weighted_pagerank_sum": 0.9999999999999998
+  },
+  {
+    "hospital_group": "GHT-Nord",
+    "vertices": 10,
+    "degree_mismatches": 0,
+    "weighted_pagerank_max_error_vs_linear_system": 1.8509013766099258e-11,
+    "weighted_pagerank_sum": 0.9999999999999998
+  },
+  {
+    "hospital_group": "GHT-Sud",
+    "vertices": 10,
+    "degree_mismatches": 0,
+    "weighted_pagerank_max_error_vs_linear_system": 1.384932446502063e-11,
+    "weighted_pagerank_sum": 1.0
+  }
+]

@@ -1,0 +1,127 @@
+[
+  {
+    "query": "gold_tumbling",
+    "id": "352bc0b4-419a-4b88-a660-9cbf1d982f56",
+    "runId": "8db85def-8a4c-49b8-b2e5-0e2a0d8668a1",
+    "name": "gold_tumbling",
+    "timestamp": "2026-12-13T18:59:47.199Z",
+    "batchId": 0,
+    "numInputRows": 9082,
+    "inputRowsPerSecond": 0.0,
+    "processedRowsPerSecond": 316.6666666666667,
+    "durationMs": {
+      "addBatch": 17940,
+      "commitOffsets": 131,
+      "getBatch": 9398,
+      "latestOffset": 240,
+      "queryPlanning": 672,
+      "triggerExecution": 28678,
+      "walCommit": 227
+    },
+    "eventTime": {
+      "avg": "2026-12-14T03:02:47.148Z",
+      "max": "2026-12-14T10:41:06.274Z",
+      "min": "2026-12-13T18:46:54.274Z",
+      "watermark": "1970-01-01T00:00:00.000Z"
+    },
+    "stateOperators": [
+      {
+        "operatorName": "stateStoreSave",
+        "numRowsTotal": 3209,
+        "numRowsUpdated": 3209,
+        "allUpdatesTimeMs": 620,
+        "numRowsRemoved": 0,
+        "allRemovalsTimeMs": 2440,
+        "commitTimeMs": 596,
+        "memoryUsedBytes": 819368,
+        "numRowsDroppedByWatermark": 0,
+        "numShufflePartitions": 4,
+        "numStateStoreInstances": 4,
+        "customMetrics": {
+          "loadedMapCacheHitCount": 0,
+          "loadedMapCacheMissCount": 0,
+          "stateOnCurrentVersionSizeBytes": 818792
+        }
+      }
+    ],
+    "sources": [
+      {
+        "description": "FileStreamSource[s3a://lake/silver/urgences_clean]",
+        "startOffset": null,
+        "endOffset": {
+          "logOffset": 0
+        },
+        "latestOffset": null,
+        "numInputRows": 9082,
+        "inputRowsPerSecond": 0.0,
+        "processedRowsPerSecond": 316.6666666666667
+      }
+    ],
+    "sink": {
+      "description": "DeltaSink[s3a://lake/gold/kpi_facility_10min]",
+      "numOutputRows": -1
+    }
+  },
+  {
+    "query": "gold_tumbling",
+    "id": "352bc0b4-419a-4b88-a660-9cbf1d982f56",
+    "runId": "8db85def-8a4c-49b8-b2e5-0e2a0d8668a1",
+    "name": "gold_tumbling",
+    "timestamp": "2026-12-13T19:00:15.910Z",
+    "batchId": 1,
+    "numInputRows": 0,
+    "inputRowsPerSecond": 0.0,
+    "processedRowsPerSecond": 0.0,
+    "durationMs": {
+      "addBatch": 15236,
+      "commitOffsets": 156,
+      "getBatch": 0,
+      "latestOffset": 0,
+      "queryPlanning": 83,
+      "triggerExecution": 15633,
+      "walCommit": 144
+    },
+    "eventTime": {
+      "watermark": "2026-12-14T10:31:06.274Z"
+    },
+    "stateOperators": [
+      {
+        "operatorName": "stateStoreSave",
+        "numRowsTotal": 48,
+        "numRowsUpdated": 0,
+        "allUpdatesTimeMs": 30,
+        "numRowsRemoved": 3161,
+        "allRemovalsTimeMs": 403,
+        "commitTimeMs": 600,
+        "memoryUsedBytes": 896768,
+        "numRowsDroppedByWatermark": 0,
+        "numShufflePartitions": 4,
+        "numStateStoreInstances": 4,
+        "customMetrics": {
+          "loadedMapCacheHitCount": 8,
+          "loadedMapCacheMissCount": 0,
+          "stateOnCurrentVersionSizeBytes": 77144
+        }
+      }
+    ],
+    "sources": [
+      {
+        "description": "FileStreamSource[s3a://lake/silver/urgences_clean]",
+        "startOffset": {
+          "logOffset": 0
+        },
+        "endOffset": {
+          "logOffset": 0
+        },
+        "latestOffset": null,
+        "numInputRows": 0,
+        "inputRowsPerSecond": 0.0,
+        "processedRowsPerSecond": 0.0
+      }
+    ],
+    "sink": {
+      "description": "DeltaSink[s3a://lake/gold/kpi_facility_10min]",
+      "numOutputRows": -1
+    }
+  }
+]

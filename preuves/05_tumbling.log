@@ -1,0 +1,66 @@
+https://repo.maven.apache.org/maven2 added as a remote repository with the name: repo-1
+:: loading settings :: url = jar:file:/usr/local/lib/python3.11/site-packages/pyspark/jars/ivy-2.5.1.jar!/org/apache/ivy/core/settings/ivysettings.xml
+Ivy Default Cache set to: /root/.ivy2/cache
+The jars for the packages stored in: /root/.ivy2/jars
+org.apache.hadoop#hadoop-aws added as a dependency
+org.apache.spark#spark-sql-kafka-0-10_2.12 added as a dependency
+io.delta#delta-spark_2.12 added as a dependency
+io.graphframes#graphframes-spark3_2.12 added as a dependency
+:: resolving dependencies :: org.apache.spark#spark-submit-parent-8e3c84fa-5561-400c-8d56-e898ad1d651e;1.0
+	confs: [default]
+	found org.apache.hadoop#hadoop-aws;3.3.4 in central
+	found com.amazonaws#aws-java-sdk-bundle;1.12.262 in central
+	found org.wildfly.openssl#wildfly-openssl;1.0.7.Final in central
+	found org.apache.spark#spark-sql-kafka-0-10_2.12;3.5.3 in central
+	found org.apache.spark#spark-token-provider-kafka-0-10_2.12;3.5.3 in central
+	found org.apache.kafka#kafka-clients;3.4.1 in central
+	found org.lz4#lz4-java;1.8.0 in central
+	found org.xerial.snappy#snappy-java;1.1.10.5 in central
+	found org.slf4j#slf4j-api;2.0.7 in central
+	found org.apache.hadoop#hadoop-client-runtime;3.3.4 in central
+	found org.apache.hadoop#hadoop-client-api;3.3.4 in central
+	found commons-logging#commons-logging;1.1.3 in central
+	found com.google.code.findbugs#jsr305;3.0.0 in central
+	found org.apache.commons#commons-pool2;2.11.1 in central
+	found io.delta#delta-spark_2.12;3.2.0 in central
+	found io.delta#delta-storage;3.2.0 in central
+	found org.antlr#antlr4-runtime;4.9.3 in central
+	found io.graphframes#graphframes-spark3_2.12;0.9.3 in central
+:: resolution report :: resolve 1039ms :: artifacts dl 62ms
+	:: modules in use:
+	com.amazonaws#aws-java-sdk-bundle;1.12.262 from central in [default]
+	com.google.code.findbugs#jsr305;3.0.0 from central in [default]
+	commons-logging#commons-logging;1.1.3 from central in [default]
+	io.delta#delta-spark_2.12;3.2.0 from central in [default]
+	io.delta#delta-storage;3.2.0 from central in [default]
+	io.graphframes#graphframes-spark3_2.12;0.9.3 from central in [default]
+	org.antlr#antlr4-runtime;4.9.3 from central in [default]
+	org.apache.commons#commons-pool2;2.11.1 from central in [default]
+	org.apache.hadoop#hadoop-aws;3.3.4 from central in [default]
+	org.apache.hadoop#hadoop-client-api;3.3.4 from central in [default]
+	org.apache.hadoop#hadoop-client-runtime;3.3.4 from central in [default]
+	org.apache.kafka#kafka-clients;3.4.1 from central in [default]
+	org.apache.spark#spark-sql-kafka-0-10_2.12;3.5.3 from central in [default]
+	org.apache.spark#spark-token-provider-kafka-0-10_2.12;3.5.3 from central in [default]
+	org.lz4#lz4-java;1.8.0 from central in [default]
+	org.slf4j#slf4j-api;2.0.7 from central in [default]
+	org.wildfly.openssl#wildfly-openssl;1.0.7.Final from central in [default]
+	org.xerial.snappy#snappy-java;1.1.10.5 from central in [default]
+	---------------------------------------------------------------------
+	|                  |            modules            ||   artifacts   |
+	|       conf       | number| search|dwnlded|evicted|| number|dwnlded|
+	---------------------------------------------------------------------
+	|      default     |   18  |   0   |   0   |   0   ||   18  |   0   |
+	---------------------------------------------------------------------
+:: retrieving :: org.apache.spark#spark-submit-parent-8e3c84fa-5561-400c-8d56-e898ad1d651e
+	confs: [default]
+	0 artifacts copied, 18 already retrieved (0kB/23ms)
+26/12/13 18:59:20 WARN NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+Setting default log level to "WARN".
+To adjust logging level use sc.setLogLevel(newLevel). For SparkR, use setLogLevel(newLevel).
+26/12/13 18:59:25 WARN MetricsConfig: Cannot locate configuration: tried hadoop-metrics2-s3a-file-system.properties,hadoop-metrics2.properties
+{"spark": "3.5.3", "scala": "2.12.18", "master": "spark://spark-master:7077", "app": "UrgenceNet-tumbling", "parallelism": 2}
+[Stage 0:>                                                          (0 + 0) / 1][Stage 0:>                                                          (0 + 1) / 1]                                                                                26/12/13 18:59:46 WARN ResolveWriteToStream: spark.sql.adaptive.enabled is not supported in streaming DataFrames/Datasets and will be disabled.
+[Stage 1:>                                                        (1 + 2) / 199][Stage 1:>                                                        (2 + 2) / 199][Stage 1:=>                                                       (5 + 2) / 199][Stage 1:=>                                                       (6 + 3) / 199][Stage 1:==>                                                      (9 + 2) / 199][Stage 1:===>                                                    (11 + 2) / 199][Stage 1:===>                                                    (13 + 2) / 199][Stage 1:====>                                                   (16 + 2) / 199][Stage 1:=====>                                                  (19 + 2) / 199][Stage 1:=====>                                                  (21 + 2) / 199][Stage 1:======>                                                 (23 + 3) / 199][Stage 1:=======>                                                (26 + 2) / 199][Stage 1:========>                                               (29 + 2) / 199][Stage 1:=========>                                              (32 + 2) / 199][Stage 1:=========>                                              (34 + 2) / 199][Stage 1:==========>                                             (37 + 2) / 199][Stage 1:===========>                                            (40 + 2) / 199][Stage 1:============>                                           (44 + 2) / 199][Stage 1:=============>                                          (49 + 2) / 199][Stage 1:==============>                                         (52 + 2) / 199][Stage 1:================>                                       (57 + 2) / 199][Stage 1:=================>                                      (61 + 2) / 199][Stage 1:==================>                                     (66 + 2) / 199][Stage 1:===================>                                    (71 + 3) / 199][Stage 1:=====================>                                  (76 + 2) / 199][Stage 1:======================>                                 (81 + 2) / 199][Stage 1:========================>                               (87 + 2) / 199][Stage 1:=========================>                              (92 + 2) / 199][Stage 1:===========================>                            (98 + 2) / 199][Stage 1:============================>                          (104 + 2) / 199][Stage 1:==============================>                        (111 + 2) / 199][Stage 1:================================>                      (116 + 2) / 199][Stage 1:=================================>                     (123 + 2) / 199][Stage 1:====================================>                  (131 + 2) / 199][Stage 1:======================================>                (139 + 2) / 199][Stage 1:========================================>              (147 + 2) / 199][Stage 1:==========================================>            (153 + 2) / 199][Stage 1:============================================>          (161 + 2) / 199][Stage 1:==============================================>        (168 + 2) / 199][Stage 1:================================================>      (176 + 2) / 199][Stage 1:==================================================>    (183 + 2) / 199][Stage 1:====================================================>  (191 + 2) / 199]                                                                                [Stage 2:>                                                          (0 + 2) / 7][Stage 2:========>                                                  (1 + 2) / 7][Stage 2:================>                                          (2 + 2) / 7][Stage 2:=========================>                                 (3 + 2) / 7][Stage 2:=================================>                         (4 + 2) / 7][Stage 2:==========================================>                (5 + 2) / 7][Stage 2:==================================================>        (6 + 1) / 7][Stage 3:>                                                          (0 + 2) / 4][Stage 3:==============>                                            (1 + 2) / 4][Stage 3:=============================>                             (2 + 2) / 4][Stage 3:============================================>              (3 + 1) / 4]                                                                                PROGRESS {"query": "gold_tumbling", "id": "352bc0b4-419a-4b88-a660-9cbf1d982f56", "runId": "8db85def-8a4c-49b8-b2e5-0e2a0d8668a1", "name": "gold_tumbling", "timestamp": "2026-12-13T18:59:47.199Z", "batchId": 0, "numInputRows": 9082, "inputRowsPerSecond": 0.0, "processedRowsPerSecond": 316.6666666666667, "durationMs": {"addBatch": 17940, "commitOffsets": 131, "getBatch": 9398, "latestOffset": 240, "queryPlanning": 672, "triggerExecution": 28678, "walCommit": 227}, "eventTime": {"avg": "2026-12-14T03:02:47.148Z", "max": "2026-12-14T10:41:06.274Z", "min": "2026-12-13T18:46:54.274Z", "watermark": "1970-01-01T00:00:00.000Z"}, "stateOperators": [{"operatorName": "stateStoreSave", "numRowsTotal": 3209, "numRowsUpdated": 3209, "allUpdatesTimeMs": 620, "numRowsRemoved": 0, "allRemovalsTimeMs": 2440, "commitTimeMs": 596, "memoryUsedBytes": 819368, "numRowsDroppedByWatermark": 0, "numShufflePartitions": 4, "numStateStoreInstances": 4, "customMetrics": {"loadedMapCacheHitCount": 0, "loadedMapCacheMissCount": 0, "stateOnCurrentVersionSizeBytes": 818792}}], "sources": [{"description": "FileStreamSource[s3a://lake/silver/urgences_clean]", "startOffset": null, "endOffset": {"logOffset": 0}, "latestOffset": null, "numInputRows": 9082, "inputRowsPerSecond": 0.0, "processedRowsPerSecond": 316.6666666666667}], "sink": {"description": "DeltaSink[s3a://lake/gold/kpi_facility_10min]", "numOutputRows": -1}}
+26/12/13 19:00:17 WARN SparkStringUtils: Truncated the string representation of a plan since it was too large. This behavior can be adjusted by setting 'spark.sql.debug.maxToStringFields'.
+[Stage 7:>                                                         (0 + 2) / 50][Stage 7:=>                                                        (1 + 2) / 50][Stage 7:==>                                                       (2 + 2) / 50][Stage 7:===>                                                      (3 + 2) / 50][Stage 7:====>                                                     (4 + 2) / 50][Stage 7:=====>                                                    (5 + 2) / 50][Stage 7:======>                                                   (6 + 2) / 50][Stage 7:========>                                                 (7 + 2) / 50][Stage 7:==========>                                               (9 + 2) / 50][Stage 7:============>                                            (11 + 2) / 50][Stage 7:=================>                                       (15 + 2) / 50][Stage 7:===================>                                     (17 + 2) / 50][Stage 7:=====================>                                   (19 + 2) / 50][Stage 7:=========================>                               (22 + 2) / 50][Stage 7:============================>                            (25 + 2) / 50][Stage 7:==============================>                          (27 + 2) / 50][Stage 7:==================================>                      (30 + 2) / 50][Stage 7:====================================>                    (32 + 2) / 50][Stage 7:=======================================>                 (35 + 2) / 50][Stage 7:===========================================>             (38 + 2) / 50][Stage 7:==============================================>          (41 + 2) / 50][Stage 7:==================================================>      (44 + 2) / 50][Stage 7:====================================================>    (46 + 2) / 50]                                                                                [Stage 10:>                                                         (0 + 2) / 4][Stage 10:==============>                                           (1 + 1) / 4][Stage 10:=============================>                            (2 + 1) / 4][Stage 10:===========================================>              (3 + 1) / 4]                                                                                

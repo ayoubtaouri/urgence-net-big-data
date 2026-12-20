@@ -1,0 +1,301 @@
+[ {
+  "id" : "app-20261213191119-0019",
+  "name" : "UrgenceNet-Audit-final",
+  "attempts" : [ {
+    "startTime" : "2026-12-13T19:11:17.033GMT",
+    "endTime" : "2026-12-13T19:12:06.789GMT",
+    "lastUpdated" : "2026-12-13T19:12:06.000GMT",
+    "duration" : 49756,
+    "sparkUser" : "root",
+    "completed" : true,
+    "appSparkVersion" : "3.5.3",
+    "startTimeEpoch" : 1797189077033,
+    "endTimeEpoch" : 1797189126789,
+    "lastUpdatedEpoch" : 1797189126000
+  } ]
+}, {
+  "id" : "app-20261213191012-0018",
+  "name" : "UrgenceNet-Graph-Final-Validation",
+  "attempts" : [ {
+    "startTime" : "2026-12-13T19:10:09.931GMT",
+    "endTime" : "2026-12-13T19:10:53.549GMT",
+    "lastUpdated" : "2026-12-13T19:10:53.000GMT",
+    "duration" : 43618,
+    "sparkUser" : "root",
+    "completed" : true,
+    "appSparkVersion" : "3.5.3",
+    "startTimeEpoch" : 1797189009931,
+    "endTimeEpoch" : 1797189053549,
+    "lastUpdatedEpoch" : 1797189053000
+  } ]
+}, {
+  "id" : "app-20261213190908-0017",
+  "name" : "UrgenceNet-Graph-Final-Validation",
+  "attempts" : [ {
+    "startTime" : "2026-12-13T19:09:05.939GMT",
+    "endTime" : "2026-12-13T19:09:44.573GMT",
+    "lastUpdated" : "2026-12-13T19:09:44.000GMT",
+    "duration" : 38634,
+    "sparkUser" : "root",
+    "completed" : true,
+    "appSparkVersion" : "3.5.3",
+    "startTimeEpoch" : 1797188945939,
+    "endTimeEpoch" : 1797188984573,
+    "lastUpdatedEpoch" : 1797188984000
+  } ]
+}, {
+  "id" : "app-20261213190703-0016",
+  "name" : "UrgenceNet-GraphX",
+  "attempts" : [ {
+    "startTime" : "2026-12-13T19:07:02.101GMT",
+    "endTime" : "2026-12-13T19:09:00.502GMT",
+    "lastUpdated" : "2026-12-13T19:09:00.000GMT",
+    "duration" : 118401,
+    "sparkUser" : "root",
+    "completed" : true,
+    "appSparkVersion" : "3.5.3",
+    "startTimeEpoch" : 1797188822101,
+    "endTimeEpoch" : 1797188940502,
+    "lastUpdatedEpoch" : 1797188940000
+  } ]
+}, {
+  "id" : "app-20261213190456-0015",
+  "name" : "UrgenceNet-GraphFrames",
+  "attempts" : [ {
+    "startTime" : "2026-12-13T19:04:55.060GMT",
+    "endTime" : "2026-12-13T19:06:48.096GMT",
+    "lastUpdated" : "2026-12-13T19:06:48.000GMT",
+    "duration" : 113036,
+    "sparkUser" : "root",
+    "completed" : true,
+    "appSparkVersion" : "3.5.3",
+    "startTimeEpoch" : 1797188695060,
+    "endTimeEpoch" : 1797188808096,
+    "lastUpdatedEpoch" : 1797188808000
+  } ]
+}, {
+  "id" : "app-20261213190345-0014",
+  "name" : "UrgenceNet-Gold-Validation",
+  "attempts" : [ {
+    "startTime" : "2026-12-13T19:03:43.626GMT",
+    "endTime" : "2026-12-13T19:04:49.360GMT",
+    "lastUpdated" : "2026-12-13T19:04:49.000GMT",
+    "duration" : 65734,
+    "sparkUser" : "root",
+    "completed" : true,
+    "appSparkVersion" : "3.5.3",
+    "startTimeEpoch" : 1797188623626,
+    "endTimeEpoch" : 1797188689360,
+    "lastUpdatedEpoch" : 1797188689000
+  } ]
+}, {
+  "id" : "app-20261213190251-0013",
+  "name" : "UrgenceNet-inspect",
+  "attempts" : [ {
+    "startTime" : "2026-12-13T19:02:48.152GMT",
+    "endTime" : "2026-12-13T19:03:37.222GMT",
+    "lastUpdated" : "2026-12-13T19:03:37.000GMT",
+    "duration" : 49070,
+    "sparkUser" : "root",
+    "completed" : true,
+    "appSparkVersion" : "3.5.3",
+    "startTimeEpoch" : 1797188568152,
+    "endTimeEpoch" : 1797188617222,
+    "lastUpdatedEpoch" : 1797188617000
+  } ]
+}, {
+  "id" : "app-20261213190144-0012",
+  "name" : "UrgenceNet-sessions",
+  "attempts" : [ {
+    "startTime" : "2026-12-13T19:01:41.830GMT",
+    "endTime" : "2026-12-13T19:02:36.017GMT",
+    "lastUpdated" : "2026-12-13T19:02:36.000GMT",
+    "duration" : 54187,
+    "sparkUser" : "root",
+    "completed" : true,
+    "appSparkVersion" : "3.5.3",
+    "startTimeEpoch" : 1797188501830,
+    "endTimeEpoch" : 1797188556017,
+    "lastUpdatedEpoch" : 1797188556000
+  } ]
+}, {
+  "id" : "app-20261213190043-0011",
+  "name" : "UrgenceNet-sliding",
+  "attempts" : [ {
+    "startTime" : "2026-12-13T19:00:41.347GMT",
+    "endTime" : "2026-12-13T19:01:32.116GMT",
+    "lastUpdated" : "2026-12-13T19:01:32.000GMT",
+    "duration" : 50769,
+    "sparkUser" : "root",
+    "completed" : true,
+    "appSparkVersion" : "3.5.3",
+    "startTimeEpoch" : 1797188441347,
+    "endTimeEpoch" : 1797188492116,
+    "lastUpdatedEpoch" : 1797188492000
+  } ]
+}, {
+  "id" : "app-20261213185923-0010",
+  "name" : "UrgenceNet-tumbling",
+  "attempts" : [ {
+    "startTime" : "2026-12-13T18:59:21.171GMT",
+    "endTime" : "2026-12-13T19:00:32.437GMT",
+    "lastUpdated" : "2026-12-13T19:00:32.000GMT",
+    "duration" : 71266,
+    "sparkUser" : "root",
+    "completed" : true,
+    "appSparkVersion" : "3.5.3",
+    "startTimeEpoch" : 1797188361171,
+    "endTimeEpoch" : 1797188432437,
+    "lastUpdatedEpoch" : 1797188432000
+  } ]
+}, {
+  "id" : "app-20261213185817-0009",
+  "name" : "UrgenceNet-Audit-reprise",
+  "attempts" : [ {
+    "startTime" : "2026-12-13T18:58:15.217GMT",
+    "endTime" : "2026-12-13T18:59:12.980GMT",
+    "lastUpdated" : "2026-12-13T18:59:13.000GMT",
+    "duration" : 57763,
+    "sparkUser" : "root",
+    "completed" : true,
+    "appSparkVersion" : "3.5.3",
+    "startTimeEpoch" : 1797188295217,
+    "endTimeEpoch" : 1797188352980,
+    "lastUpdatedEpoch" : 1797188353000
+  } ]
+}, {
+  "id" : "app-20261213185636-0008",
+  "name" : "UrgenceNet-Audit-reprise",
+  "attempts" : [ {
+    "startTime" : "2026-12-13T18:56:34.142GMT",
+    "endTime" : "2026-12-13T18:57:28.476GMT",
+    "lastUpdated" : "2026-12-13T18:57:28.000GMT",
+    "duration" : 54334,
+    "sparkUser" : "root",
+    "completed" : true,
+    "appSparkVersion" : "3.5.3",
+    "startTimeEpoch" : 1797188194142,
+    "endTimeEpoch" : 1797188248476,
+    "lastUpdatedEpoch" : 1797188248000
+  } ]
+}, {
+  "id" : "app-20261213185549-0007",
+  "name" : "UrgenceNet-silver",
+  "attempts" : [ {
+    "startTime" : "2026-12-13T18:55:47.414GMT",
+    "endTime" : "2026-12-13T18:56:28.035GMT",
+    "lastUpdated" : "2026-12-13T18:56:28.000GMT",
+    "duration" : 40621,
+    "sparkUser" : "root",
+    "completed" : true,
+    "appSparkVersion" : "3.5.3",
+    "startTimeEpoch" : 1797188147414,
+    "endTimeEpoch" : 1797188188035,
+    "lastUpdatedEpoch" : 1797188188000
+  } ]
+}, {
+  "id" : "app-20261213185501-0006",
+  "name" : "UrgenceNet-bronze",
+  "attempts" : [ {
+    "startTime" : "2026-12-13T18:54:59.936GMT",
+    "endTime" : "2026-12-13T18:55:41.688GMT",
+    "lastUpdated" : "2026-12-13T18:55:41.000GMT",
+    "duration" : 41752,
+    "sparkUser" : "root",
+    "completed" : true,
+    "appSparkVersion" : "3.5.3",
+    "startTimeEpoch" : 1797188099936,
+    "endTimeEpoch" : 1797188141688,
+    "lastUpdatedEpoch" : 1797188141000
+  } ]
+}, {
+  "id" : "app-20261213185335-0005",
+  "name" : "UrgenceNet-silver",
+  "attempts" : [ {
+    "startTime" : "2026-12-13T18:53:33.620GMT",
+    "endTime" : "2026-12-13T18:54:50.608GMT",
+    "lastUpdated" : "2026-12-13T18:54:50.000GMT",
+    "duration" : 76988,
+    "sparkUser" : "root",
+    "completed" : true,
+    "appSparkVersion" : "3.5.3",
+    "startTimeEpoch" : 1797188013620,
+    "endTimeEpoch" : 1797188090608,
+    "lastUpdatedEpoch" : 1797188090000
+  } ]
+}, {
+  "id" : "app-20261213185207-0004",
+  "name" : "UrgenceNet-bronze",
+  "attempts" : [ {
+    "startTime" : "2026-12-13T18:52:04.658GMT",
+    "endTime" : "2026-12-13T18:53:23.890GMT",
+    "lastUpdated" : "2026-12-13T18:53:24.000GMT",
+    "duration" : 79232,
+    "sparkUser" : "root",
+    "completed" : true,
+    "appSparkVersion" : "3.5.3",
+    "startTimeEpoch" : 1797187924658,
+    "endTimeEpoch" : 1797188003890,
+    "lastUpdatedEpoch" : 1797188004000
+  } ]
+}, {
+  "id" : "app-20261213184829-0003",
+  "name" : "UrgenceNet-silver",
+  "attempts" : [ {
+    "startTime" : "2026-12-13T18:48:26.632GMT",
+    "endTime" : "2026-12-13T18:49:58.370GMT",
+    "lastUpdated" : "2026-12-13T18:49:58.000GMT",
+    "duration" : 91738,
+    "sparkUser" : "root",
+    "completed" : true,
+    "appSparkVersion" : "3.5.3",
+    "startTimeEpoch" : 1797187706632,
+    "endTimeEpoch" : 1797187798370,
+    "lastUpdatedEpoch" : 1797187798000
+  } ]
+}, {
+  "id" : "app-20261213184700-0002",
+  "name" : "UrgenceNet-bronze",
+  "attempts" : [ {
+    "startTime" : "2026-12-13T18:46:58.895GMT",
+    "endTime" : "2026-12-13T18:48:20.071GMT",
+    "lastUpdated" : "2026-12-13T18:48:20.000GMT",
+    "duration" : 81176,
+    "sparkUser" : "root",
+    "completed" : true,
+    "appSparkVersion" : "3.5.3",
+    "startTimeEpoch" : 1797187618895,
+    "endTimeEpoch" : 1797187700071,
+    "lastUpdatedEpoch" : 1797187700000
+  } ]
+}, {
+  "id" : "app-20261213184547-0001",
+  "name" : "UrgenceNet-Watermark-Experiment",
+  "attempts" : [ {
+    "startTime" : "2026-12-13T18:45:44.893GMT",
+    "endTime" : "2026-12-13T18:46:52.896GMT",
+    "lastUpdated" : "2026-12-13T18:46:53.000GMT",
+    "duration" : 68003,
+    "sparkUser" : "root",
+    "completed" : true,
+    "appSparkVersion" : "3.5.3",
+    "startTimeEpoch" : 1797187544893,
+    "endTimeEpoch" : 1797187612896,
+    "lastUpdatedEpoch" : 1797187613000
+  } ]
+}, {
+  "id" : "app-20261213184415-0000",
+  "name" : "UrgenceNet-Batch-Validation",
+  "attempts" : [ {
+    "startTime" : "2026-12-13T18:44:09.565GMT",
+    "endTime" : "2026-12-13T18:45:37.786GMT",
+    "lastUpdated" : "2026-12-13T18:45:37.000GMT",
+    "duration" : 88221,
+    "sparkUser" : "root",
+    "completed" : true,
+    "appSparkVersion" : "3.5.3",
+    "startTimeEpoch" : 1797187449565,
+    "endTimeEpoch" : 1797187537786,
+    "lastUpdatedEpoch" : 1797187537000
+  } ]
+} ]

@@ -1,0 +1,1802 @@
+[
+  {
+    "session": {
+      "start": "2026-12-13 18:48:18.274933",
+      "end": "2026-12-13 18:53:18.274933"
+    },
+    "desk_id": "T-MAR-03",
+    "triages": 1,
+    "duree_minutes": 5.0
+  },
+  {
+    "session": {
+      "start": "2026-12-13 18:49:30.274933",
+      "end": "2026-12-13 18:54:30.274933"
+    },
+    "desk_id": "T-CAS-03",
+    "triages": 1,
+    "duree_minutes": 5.0
+  },
+  {
+    "session": {
+      "start": "2026-12-13 18:49:54.274933",
+      "end": "2026-12-13 18:54:54.274933"
+    },
+    "desk_id": "T-CAS-01",
+    "triages": 1,
+    "duree_minutes": 5.0
+  },
+  {
+    "session": {
+      "start": "2026-12-13 18:51:06.274933",
+      "end": "2026-12-13 18:56:06.274933"
+    },
+    "desk_id": "T-MAR-04",
+    "triages": 1,
+    "duree_minutes": 5.0
+  },
+  {
+    "session": {
+      "start": "2026-12-13 18:51:42.274933",
+      "end": "2026-12-13 18:56:42.274933"
+    },
+    "desk_id": "T-RAB-05",
+    "triages": 1,
+    "duree_minutes": 5.0
+  },
+  {
+    "session": {
+      "start": "2026-12-13 18:51:42.274933",
+      "end": "2026-12-13 19:01:54.274933"
+    },
+    "desk_id": "T-MAR-02",
+    "triages": 3,
+    "duree_minutes": 10.2
+  },
+  {
+    "session": {
+      "start": "2026-12-13 18:51:54.274933",
+      "end": "2026-12-13 19:00:42.274933"
+    },
+    "desk_id": "T-CAS-05",
+    "triages": 2,
+    "duree_minutes": 8.8
+  },
+  {
+    "session": {
+      "start": "2026-12-13 18:53:06.274933",
+      "end": "2026-12-13 19:00:18.274933"
+    },
+    "desk_id": "T-MAR-05",
+    "triages": 2,
+    "duree_minutes": 7.2
+  },
+  {
+    "session": {
+      "start": "2026-12-13 18:53:54.274933",
+      "end": "2026-12-13 18:58:54.274933"
+    },
+    "desk_id": "T-TAN-01",
+    "triages": 1,
+    "duree_minutes": 5.0
+  },
+  {
+    "session": {
+      "start": "2026-12-13 18:54:18.274933",
+      "end": "2026-12-13 18:59:18.274933"
+    },
+    "desk_id": "T-TAN-03",
+    "triages": 1,
+    "duree_minutes": 5.0
+  },
+  {
+    "session": {
+      "start": "2026-12-13 18:55:18.274933",
+      "end": "2026-12-13 19:07:54.274933"
+    },
+    "desk_id": "T-MAR-01",
+    "triages": 5,
+    "duree_minutes": 12.6
+  },
+  {
+    "session": {
+      "start": "2026-12-13 18:55:54.274933",
+      "end": "2026-12-13 19:00:54.274933"
+    },
+    "desk_id": "T-RAB-01",
+    "triages": 1,
+    "duree_minutes": 5.0
+  },
+  {
+    "session": {
+      "start": "2026-12-13 18:56:06.274933",
+      "end": "2026-12-13 19:01:42.274933"
+    },
+    "desk_id": "T-CAS-02",
+    "triages": 3,
+    "duree_minutes": 5.6
+  },
+  {
+    "session": {
+      "start": "2026-12-13 18:57:30.274933",
+      "end": "2026-12-13 19:02:30.274933"
+    },
+    "desk_id": "T-TAN-02",
+    "triages": 1,
+    "duree_minutes": 5.0
+  },
+  {
+    "session": {
+      "start": "2026-12-13 18:58:18.274933",
+      "end": "2026-12-13 19:12:30.274933"
+    },
+    "desk_id": "T-RAB-05",
+    "triages": 6,
+    "duree_minutes": 14.2
+  },
+  {
+    "session": {
+      "start": "2026-12-13 18:59:06.274933",
+      "end": "2026-12-13 19:04:06.274933"
+    },
+    "desk_id": "T-MAR-03",
+    "triages": 1,
+    "duree_minutes": 5.0
+  },
+  {
+    "session": {
+      "start": "2026-12-13 18:59:42.274933",
+      "end": "2026-12-13 19:07:06.274933"
+    },
+    "desk_id": "T-CAS-03",
+    "triages": 2,
+    "duree_minutes": 7.4
+  },
+  {
+    "session": {
+      "start": "2026-12-13 18:59:54.274933",
+      "end": "2026-12-13 19:12:06.274933"
+    },
+    "desk_id": "T-RAB-03",
+    "triages": 4,
+    "duree_minutes": 12.2
+  },
+  {
+    "session": {
+      "start": "2026-12-13 19:01:42.274933",
+      "end": "2026-12-13 19:10:30.274933"
+    },
+    "desk_id": "T-CAS-05",
+    "triages": 2,
+    "duree_minutes": 8.8
+  },
+  {
+    "session": {
+      "start": "2026-12-13 19:03:18.274933",
+      "end": "2026-12-13 19:09:54.274933"
+    },
+    "desk_id": "T-TAN-01",
+    "triages": 2,
+    "duree_minutes": 6.6
+  },
+  {
+    "session": {
+      "start": "2026-12-13 19:03:42.274933",
+      "end": "2026-12-13 19:08:42.274933"
+    },
+    "desk_id": "T-MAR-02",
+    "triages": 1,
+    "duree_minutes": 5.0
+  },
+  {
+    "session": {
+      "start": "2026-12-13 19:04:54.274933",
+      "end": "2026-12-13 19:09:54.274933"
+    },
+    "desk_id": "T-MAR-05",
+    "triages": 1,
+    "duree_minutes": 5.0
+  },
+  {
+    "session": {
+      "start": "2026-12-13 19:05:18.274933",
+      "end": "2026-12-13 19:10:18.274933"
+    },
+    "desk_id": "T-MAR-03",
+    "triages": 1,
+    "duree_minutes": 5.0
+  },
+  {
+    "session": {
+      "start": "2026-12-13 19:06:06.274933",
+      "end": "2026-12-13 19:11:06.274933"
+    },
+    "desk_id": "T-TAN-02",
+    "triages": 1,
+    "duree_minutes": 5.0
+  },
+  {
+    "session": {
+      "start": "2026-12-13 19:06:54.274933",
+      "end": "2026-12-13 19:14:30.274933"
+    },
+    "desk_id": "T-RAB-04",
+    "triages": 2,
+    "duree_minutes": 7.6
+  },
+  {
+    "session": {
+      "start": "2026-12-13 19:08:18.274933",
+      "end": "2026-12-13 19:13:18.274933"
+    },
+    "desk_id": "T-MAR-01",
+    "triages": 1,
+    "duree_minutes": 5.0
+  },
+  {
+    "session": {
+      "start": "2026-12-13 19:09:06.274933",
+      "end": "2026-12-13 19:23:42.274933"
+    },
+    "desk_id": "T-RAB-02",
+    "triages": 3,
+    "duree_minutes": 14.6
+  },
+  {
+    "session": {
+      "start": "2026-12-13 19:10:42.274933",
+      "end": "2026-12-13 19:16:30.274933"
+    },
+    "desk_id": "T-MAR-03",
+    "triages": 2,
+    "duree_minutes": 5.8
+  },
+  {
+    "session": {
+      "start": "2026-12-13 19:10:42.274933",
+      "end": "2026-12-13 19:23:54.274933"
+    },
+    "desk_id": "T-CAS-04",
+    "triages": 4,
+    "duree_minutes": 13.2
+  },
+  {
+    "session": {
+      "start": "2026-12-13 19:10:54.274933",
+      "end": "2026-12-13 19:18:18.274933"
+    },
+    "desk_id": "T-CAS-02",
+    "triages": 2,
+    "duree_minutes": 7.4
+  },
+  {
+    "session": {
+      "start": "2026-12-13 19:11:06.274933",
+      "end": "2026-12-13 19:16:06.274933"
+    },
+    "desk_id": "T-RAB-01",
+    "triages": 1,
+    "duree_minutes": 5.0
+  },
+  {
+    "session": {
+      "start": "2026-12-13 19:11:18.274933",
+      "end": "2026-12-13 19:16:18.274933"
+    },
+    "desk_id": "T-TAN-05",
+    "triages": 1,
+    "duree_minutes": 5.0
+  },
+  {
+    "session": {
+      "start": "2026-12-13 19:12:54.274933",
+      "end": "2026-12-13 19:17:54.274933"
+    },
+    "desk_id": "T-TAN-04",
+    "triages": 1,
+    "duree_minutes": 5.0
+  },
+  {
+    "session": {
+      "start": "2026-12-13 19:13:18.274933",
+      "end": "2026-12-13 19:26:54.274933"
+    },
+    "desk_id": "T-TAN-03",
+    "triages": 4,
+    "duree_minutes": 13.6
+  },
+  {
+    "session": {
+      "start": "2026-12-13 19:13:30.274933",
+      "end": "2026-12-13 19:18:30.274933"
+    },
+    "desk_id": "T-RAB-03",
+    "triages": 1,
+    "duree_minutes": 5.0
+  },
+  {
+    "session": {
+      "start": "2026-12-13 19:13:54.274933",
+      "end": "2026-12-13 19:18:54.274933"
+    },
+    "desk_id": "T-TAN-01",
+    "triages": 1,
+    "duree_minutes": 5.0
+  },
+  {
+    "session": {
+      "start": "2026-12-13 19:14:06.274933",
+      "end": "2026-12-13 19:19:06.274933"
+    },
+    "desk_id": "T-TAN-02",
+    "triages": 1,
+    "duree_minutes": 5.0
+  },
+  {
+    "session": {
+      "start": "2026-12-13 19:14:42.274933",
+      "end": "2026-12-13 19:24:18.274933"
+    },
+    "desk_id": "T-MAR-05",
+    "triages": 4,
+    "duree_minutes": 9.6
+  },
+  {
+    "session": {
+      "start": "2026-12-13 19:15:30.274933",
+      "end": "2026-12-13 19:21:42.274933"
+    },
+    "desk_id": "T-MAR-01",
+    "triages": 2,
+    "duree_minutes": 6.2
+  },
+  {
+    "session": {
+      "start": "2026-12-13 19:17:06.274933",
+      "end": "2026-12-13 19:22:06.274933"
+    },
+    "desk_id": "T-CAS-03",
+    "triages": 1,
+    "duree_minutes": 5.0
+  },
+  {
+    "session": {
+      "start": "2026-12-13 19:19:30.274933",
+      "end": "2026-12-13 19:28:54.274933"
+    },
+    "desk_id": "T-MAR-03",
+    "triages": 2,
+    "duree_minutes": 9.4
+  },
+  {
+    "session": {
+      "start": "2026-12-13 19:19:54.274933",
+      "end": "2026-12-13 19:27:18.274933"
+    },
+    "desk_id": "T-CAS-05",
+    "triages": 3,
+    "duree_minutes": 7.4
+  },
+  {
+    "session": {
+      "start": "2026-12-13 19:20:18.274933",
+      "end": "2026-12-13 19:25:18.274933"
+    },
+    "desk_id": "T-TAN-01",
+    "triages": 1,
+    "duree_minutes": 5.0
+  },
+  {
+    "session": {
+      "start": "2026-12-13 19:20:42.274933",
+      "end": "2026-12-13 19:25:42.274933"
+    },
+    "desk_id": "T-RAB-04",
+    "triages": 1,
+    "duree_minutes": 5.0
+  },
+  {
+    "session": {
+      "start": "2026-12-13 19:22:42.274933",
+      "end": "2026-12-13 19:29:06.274933"
+    },
+    "desk_id": "T-TAN-02",
+    "triages": 3,
+    "duree_minutes": 6.4
+  },
+  {
+    "session": {
+      "start": "2026-12-13 19:22:42.274933",
+      "end": "2026-12-13 19:32:30.274933"
+    },
+    "desk_id": "T-CAS-02",
+    "triages": 3,
+    "duree_minutes": 9.8
+  },
+  {
+    "session": {
+      "start": "2026-12-13 19:23:18.274933",
+      "end": "2026-12-13 19:28:18.274933"
+    },
+    "desk_id": "T-CAS-03",
+    "triages": 1,
+    "duree_minutes": 5.0
+  },
+  {
+    "session": {
+      "start": "2026-12-13 19:25:30.274933",
+      "end": "2026-12-13 19:44:18.274933"
+    },
+    "desk_id": "T-TAN-04",
+    "triages": 6,
+    "duree_minutes": 18.8
+  },
+  {
+    "session": {
+      "start": "2026-12-13 19:26:42.274933",
+      "end": "2026-12-13 19:31:42.274933"
+    },
+    "desk_id": "T-CAS-01",
+    "triages": 1,
+    "duree_minutes": 5.0
+  },
+  {
+    "session": {
+      "start": "2026-12-13 19:26:54.274933",
+      "end": "2026-12-13 19:31:54.274933"
+    },
+    "desk_id": "T-RAB-04",
+    "triages": 1,
+    "duree_minutes": 5.0
+  },
+  {
+    "session": {
+      "start": "2026-12-13 19:27:06.274933",
+      "end": "2026-12-13 19:38:54.274933"
+    },
+    "desk_id": "T-TAN-03",
+    "triages": 3,
+    "duree_minutes": 11.8
+  },
+  {
+    "session": {
+      "start": "2026-12-13 19:27:18.274933",
+      "end": "2026-12-13 19:36:06.274933"
+    },
+    "desk_id": "T-MAR-01",
+    "triages": 3,
+    "duree_minutes": 8.8
+  },
+  {
+    "session": {
+      "start": "2026-12-13 19:27:30.274933",
+      "end": "2026-12-13 19:32:30.274933"
+    },
+    "desk_id": "T-TAN-01",
+    "triages": 1,
+    "duree_minutes": 5.0
+  },
+  {
+    "session": {
+      "start": "2026-12-13 19:28:06.274933",
+      "end": "2026-12-13 19:33:06.274933"
+    },
+    "desk_id": "T-CAS-04",
+    "triages": 1,
+    "duree_minutes": 5.0
+  },
+  {
+    "session": {
+      "start": "2026-12-13 19:28:42.274933",
+      "end": "2026-12-13 19:33:42.274933"
+    },
+    "desk_id": "T-MAR-05",
+    "triages": 1,
+    "duree_minutes": 5.0
+  },
+  {
+    "session": {
+      "start": "2026-12-13 19:29:18.274933",
+      "end": "2026-12-13 19:34:18.274933"
+    },
+    "desk_id": "T-CAS-03",
+    "triages": 1,
+    "duree_minutes": 5.0
+  },
+  {
+    "session": {
+      "start": "2026-12-13 19:30:42.274933",
+      "end": "2026-12-13 19:37:06.274933"
+    },
+    "desk_id": "T-MAR-04",
+    "triages": 2,
+    "duree_minutes": 6.4
+  },
+  {
+    "session": {
+      "start": "2026-12-13 19:30:42.274933",
+      "end": "2026-12-13 19:40:30.274933"
+    },
+    "desk_id": "T-CAS-05",
+    "triages": 2,
+    "duree_minutes": 9.8
+  },
+  {
+    "session": {
+      "start": "2026-12-13 19:31:54.274933",
+      "end": "2026-12-13 19:36:54.274933"
+    },
+    "desk_id": "T-TAN-05",
+    "triages": 1,
+    "duree_minutes": 5.0
+  },
+  {
+    "session": {
+      "start": "2026-12-13 19:32:06.274933",
+      "end": "2026-12-13 19:37:06.274933"
+    },
+    "desk_id": "T-RAB-02",
+    "triages": 1,
+    "duree_minutes": 5.0
+  },
+  {
+    "session": {
+      "start": "2026-12-13 19:33:30.274933",
+      "end": "2026-12-13 19:42:30.274933"
+    },
+    "desk_id": "T-RAB-03",
+    "triages": 2,
+    "duree_minutes": 9.0
+  },
+  {
+    "session": {
+      "start": "2026-12-13 19:33:54.274933",
+      "end": "2026-12-13 19:38:54.274933"
+    },
+    "desk_id": "T-MAR-05",
+    "triages": 1,
+    "duree_minutes": 5.0
+  },
+  {
+    "session": {
+      "start": "2026-12-13 19:34:18.274933",
+      "end": "2026-12-13 19:39:18.274933"
+    },
+    "desk_id": "T-MAR-03",
+    "triages": 1,
+    "duree_minutes": 5.0
+  },
+  {
+    "session": {
+      "start": "2026-12-13 19:35:42.274933",
+      "end": "2026-12-13 19:43:18.274933"
+    },
+    "desk_id": "T-CAS-03",
+    "triages": 2,
+    "duree_minutes": 7.6
+  },
+  {
+    "session": {
+      "start": "2026-12-13 19:36:06.274933",
+      "end": "2026-12-13 19:42:06.274933"
+    },
+    "desk_id": "T-RAB-01",
+    "triages": 2,
+    "duree_minutes": 6.0
+  },
+  {
+    "session": {
+      "start": "2026-12-13 19:36:42.274933",
+      "end": "2026-12-13 19:44:42.274933"
+    },
+    "desk_id": "T-RAB-04",
+    "triages": 2,
+    "duree_minutes": 8.0
+  },
+  {
+    "session": {
+      "start": "2026-12-13 19:38:06.274933",
+      "end": "2026-12-13 19:43:06.274933"
+    },
+    "desk_id": "T-MAR-01",
+    "triages": 1,
+    "duree_minutes": 5.0
+  },
+  {
+    "session": {
+      "start": "2026-12-13 19:38:54.274933",
+      "end": "2026-12-13 19:44:30.274933"
+    },
+    "desk_id": "T-TAN-05",
+    "triages": 2,
+    "duree_minutes": 5.6
+  },
+  {
+    "session": {
+      "start": "2026-12-13 19:40:18.274933",
+      "end": "2026-12-13 19:51:18.274933"
+    },
+    "desk_id": "T-TAN-02",
+    "triages": 4,
+    "duree_minutes": 11.0
+  },
+  {
+    "session": {
+      "start": "2026-12-13 19:41:30.274933",
+      "end": "2026-12-13 19:46:30.274933"
+    },
+    "desk_id": "T-MAR-05",
+    "triages": 1,
+    "duree_minutes": 5.0
+  },
+  {
+    "session": {
+      "start": "2026-12-13 19:42:30.274933",
+      "end": "2026-12-13 19:47:30.274933"
+    },
+    "desk_id": "T-CAS-02",
+    "triages": 1,
+    "duree_minutes": 5.0
+  },
+  {
+    "session": {
+      "start": "2026-12-13 19:42:42.274933",
+      "end": "2026-12-13 19:52:06.274933"
+    },
+    "desk_id": "T-RAB-03",
+    "triages": 2,
+    "duree_minutes": 9.4
+  },
+  {
+    "session": {
+      "start": "2026-12-13 19:43:06.274933",
+      "end": "2026-12-13 19:48:06.274933"
+    },
+    "desk_id": "T-TAN-03",
+    "triages": 1,
+    "duree_minutes": 5.0
+  },
+  {
+    "session": {
+      "start": "2026-12-13 19:43:06.274933",
+      "end": "2026-12-13 19:48:18.274933"
+    },
+    "desk_id": "T-TAN-01",
+    "triages": 2,
+    "duree_minutes": 5.2
+  },
+  {
+    "session": {
+      "start": "2026-12-13 19:44:42.274933",
+      "end": "2026-12-13 19:49:42.274933"
+    },
+    "desk_id": "T-TAN-04",
+    "triages": 1,
+    "duree_minutes": 5.0
+  },
+  {
+    "session": {
+      "start": "2026-12-13 19:45:06.274933",
+      "end": "2026-12-13 19:50:06.274933"
+    },
+    "desk_id": "T-CAS-01",
+    "triages": 1,
+    "duree_minutes": 5.0
+  },
+  {
+    "session": {
+      "start": "2026-12-13 19:45:42.274933",
+      "end": "2026-12-13 19:56:42.274933"
+    },
+    "desk_id": "T-RAB-04",
+    "triages": 4,
+    "duree_minutes": 11.0
+  },
+  {
+    "session": {
+      "start": "2026-12-13 19:45:54.274933",
+      "end": "2026-12-13 19:52:18.274933"
+    },
+    "desk_id": "T-CAS-04",
+    "triages": 2,
+    "duree_minutes": 6.4
+  },
+  {
+    "session": {
+      "start": "2026-12-13 19:46:42.274933",
+      "end": "2026-12-13 19:51:42.274933"
+    },
+    "desk_id": "T-TAN-05",
+    "triages": 1,
+    "duree_minutes": 5.0
+  },
+  {
+    "session": {
+      "start": "2026-12-13 19:48:30.274933",
+      "end": "2026-12-13 19:58:42.274933"
+    },
+    "desk_id": "T-MAR-03",
+    "triages": 3,
+    "duree_minutes": 10.2
+  },
+  {
+    "session": {
+      "start": "2026-12-13 19:48:54.274933",
+      "end": "2026-12-13 19:53:54.274933"
+    },
+    "desk_id": "T-MAR-05",
+    "triages": 1,
+    "duree_minutes": 5.0
+  },
+  {
+    "session": {
+      "start": "2026-12-13 19:49:06.274933",
+      "end": "2026-12-13 19:58:06.274933"
+    },
+    "desk_id": "T-RAB-02",
+    "triages": 3,
+    "duree_minutes": 9.0
+  },
+  {
+    "session": {
+      "start": "2026-12-13 19:50:30.274933",
+      "end": "2026-12-13 19:55:30.274933"
+    },
+    "desk_id": "T-TAN-03",
+    "triages": 2,
+    "duree_minutes": 5.0
+  },
+  {
+    "session": {
+      "start": "2026-12-13 19:51:18.274933",
+      "end": "2026-12-13 20:00:30.274933"
+    },
+    "desk_id": "T-MAR-04",
+    "triages": 3,
+    "duree_minutes": 9.2
+  },
+  {
+    "session": {
+      "start": "2026-12-13 19:51:54.274933",
+      "end": "2026-12-13 19:56:54.274933"
+    },
+    "desk_id": "T-MAR-02",
+    "triages": 1,
+    "duree_minutes": 5.0
+  },
+  {
+    "session": {
+      "start": "2026-12-13 19:52:06.274933",
+      "end": "2026-12-13 19:57:06.274933"
+    },
+    "desk_id": "T-CAS-03",
+    "triages": 1,
+    "duree_minutes": 5.0
+  },
+  {
+    "session": {
+      "start": "2026-12-13 19:52:18.274933",
+      "end": "2026-12-13 19:57:18.274933"
+    },
+    "desk_id": "T-CAS-01",
+    "triages": 1,
+    "duree_minutes": 5.0
+  },
+  {
+    "session": {
+      "start": "2026-12-13 19:52:42.274933",
+      "end": "2026-12-13 20:00:18.274933"
+    },
+    "desk_id": "T-RAB-03",
+    "triages": 2,
+    "duree_minutes": 7.6
+  },
+  {
+    "session": {
+      "start": "2026-12-13 19:52:54.274933",
+      "end": "2026-12-13 20:02:54.274933"
+    },
+    "desk_id": "T-CAS-02",
+    "triages": 3,
+    "duree_minutes": 10.0
+  },
+  {
+    "session": {
+      "start": "2026-12-13 19:53:18.274933",
+      "end": "2026-12-13 20:01:18.274933"
+    },
+    "desk_id": "T-TAN-02",
+    "triages": 2,
+    "duree_minutes": 8.0
+  },
+  {
+    "session": {
+      "start": "2026-12-13 19:53:30.274933",
+      "end": "2026-12-13 19:58:30.274933"
+    },
+    "desk_id": "T-CAS-05",
+    "triages": 1,
+    "duree_minutes": 5.0
+  },
+  {
+    "session": {
+      "start": "2026-12-13 19:55:06.274933",
+      "end": "2026-12-13 20:00:06.274933"
+    },
+    "desk_id": "T-TAN-01",
+    "triages": 1,
+    "duree_minutes": 5.0
+  },
+  {
+    "session": {
+      "start": "2026-12-13 19:58:42.274933",
+      "end": "2026-12-13 20:09:06.274933"
+    },
+    "desk_id": "T-RAB-02",
+    "triages": 5,
+    "duree_minutes": 10.4
+  },
+  {
+    "session": {
+      "start": "2026-12-13 20:00:06.274933",
+      "end": "2026-12-13 20:05:06.274933"
+    },
+    "desk_id": "T-CAS-01",
+    "triages": 1,
+    "duree_minutes": 5.0
+  },
+  {
+    "session": {
+      "start": "2026-12-13 20:00:06.274933",
+      "end": "2026-12-13 20:05:06.274933"
+    },
+    "desk_id": "T-MAR-05",
+    "triages": 1,
+    "duree_minutes": 5.0
+  },
+  {
+    "session": {
+      "start": "2026-12-13 20:00:18.274933",
+      "end": "2026-12-13 20:05:18.274933"
+    },
+    "desk_id": "T-CAS-03",
+    "triages": 1,
+    "duree_minutes": 5.0
+  },
+  {
+    "session": {
+      "start": "2026-12-13 20:00:42.274933",
+      "end": "2026-12-13 20:05:42.274933"
+    },
+    "desk_id": "T-RAB-04",
+    "triages": 1,
+    "duree_minutes": 5.0
+  },
+  {
+    "session": {
+      "start": "2026-12-13 20:01:30.274933",
+      "end": "2026-12-13 20:10:18.274933"
+    },
+    "desk_id": "T-TAN-01",
+    "triages": 3,
+    "duree_minutes": 8.8
+  },
+  {
+    "session": {
+      "start": "2026-12-13 20:02:42.274933",
+      "end": "2026-12-13 20:10:54.274933"
+    },
+    "desk_id": "T-RAB-01",
+    "triages": 2,
+    "duree_minutes": 8.2
+  },
+  {
+    "session": {
+      "start": "2026-12-13 20:02:42.274933",
+      "end": "2026-12-13 20:12:18.274933"
+    },
+    "desk_id": "T-CAS-05",
+    "triages": 2,
+    "duree_minutes": 9.6
+  },
+  {
+    "session": {
+      "start": "2026-12-13 20:03:54.274933",
+      "end": "2026-12-13 20:10:30.274933"
+    },
+    "desk_id": "T-MAR-01",
+    "triages": 3,
+    "duree_minutes": 6.6
+  },
+  {
+    "session": {
+      "start": "2026-12-13 20:04:54.274933",
+      "end": "2026-12-13 20:14:42.274933"
+    },
+    "desk_id": "T-RAB-05",
+    "triages": 2,
+    "duree_minutes": 9.8
+  },
+  {
+    "session": {
+      "start": "2026-12-13 20:05:06.274933",
+      "end": "2026-12-13 20:10:06.274933"
+    },
+    "desk_id": "T-TAN-05",
+    "triages": 1,
+    "duree_minutes": 5.0
+  },
+  {
+    "session": {
+      "start": "2026-12-13 20:05:42.274933",
+      "end": "2026-12-13 20:10:42.274933"
+    },
+    "desk_id": "T-MAR-03",
+    "triages": 1,
+    "duree_minutes": 5.0
+  },
+  {
+    "session": {
+      "start": "2026-12-13 20:06:06.274933",
+      "end": "2026-12-13 20:18:54.274933"
+    },
+    "desk_id": "T-CAS-03",
+    "triages": 7,
+    "duree_minutes": 12.8
+  },
+  {
+    "session": {
+      "start": "2026-12-13 20:07:18.274933",
+      "end": "2026-12-13 20:15:30.274933"
+    },
+    "desk_id": "T-TAN-02",
+    "triages": 3,
+    "duree_minutes": 8.2
+  },
+  {
+    "session": {
+      "start": "2026-12-13 20:09:42.274933",
+      "end": "2026-12-13 20:17:18.274933"
+    },
+    "desk_id": "T-RAB-04",
+    "triages": 2,
+    "duree_minutes": 7.6
+  },
+  {
+    "session": {
+      "start": "2026-12-13 20:10:54.274933",
+      "end": "2026-12-13 20:21:30.274933"
+    },
+    "desk_id": "T-MAR-02",
+    "triages": 3,
+    "duree_minutes": 10.6
+  },
+  {
+    "session": {
+      "start": "2026-12-13 20:11:06.274933",
+      "end": "2026-12-13 20:18:30.274933"
+    },
+    "desk_id": "T-RAB-03",
+    "triages": 2,
+    "duree_minutes": 7.4
+  },
+  {
+    "session": {
+      "start": "2026-12-13 20:11:30.274933",
+      "end": "2026-12-13 20:16:30.274933"
+    },
+    "desk_id": "T-TAN-04",
+    "triages": 1,
+    "duree_minutes": 5.0
+  },
+  {
+    "session": {
+      "start": "2026-12-13 20:13:18.274933",
+      "end": "2026-12-13 20:18:18.274933"
+    },
+    "desk_id": "T-MAR-05",
+    "triages": 1,
+    "duree_minutes": 5.0
+  },
+  {
+    "session": {
+      "start": "2026-12-13 20:14:06.274933",
+      "end": "2026-12-13 20:19:06.274933"
+    },
+    "desk_id": "T-CAS-01",
+    "triages": 1,
+    "duree_minutes": 5.0
+  },
+  {
+    "session": {
+      "start": "2026-12-13 20:14:42.274933",
+      "end": "2026-12-13 20:28:18.274933"
+    },
+    "desk_id": "T-CAS-05",
+    "triages": 3,
+    "duree_minutes": 13.6
+  },
+  {
+    "session": {
+      "start": "2026-12-13 20:15:18.274933",
+      "end": "2026-12-13 20:20:18.274933"
+    },
+    "desk_id": "T-RAB-01",
+    "triages": 1,
+    "duree_minutes": 5.0
+  },
+  {
+    "session": {
+      "start": "2026-12-13 20:15:42.274933",
+      "end": "2026-12-13 20:23:18.274933"
+    },
+    "desk_id": "T-MAR-01",
+    "triages": 2,
+    "duree_minutes": 7.6
+  },
+  {
+    "session": {
+      "start": "2026-12-13 20:16:18.274933",
+      "end": "2026-12-13 20:24:54.274933"
+    },
+    "desk_id": "T-CAS-02",
+    "triages": 2,
+    "duree_minutes": 8.6
+  },
+  {
+    "session": {
+      "start": "2026-12-13 20:16:54.274933",
+      "end": "2026-12-13 20:21:54.274933"
+    },
+    "desk_id": "T-TAN-03",
+    "triages": 1,
+    "duree_minutes": 5.0
+  },
+  {
+    "session": {
+      "start": "2026-12-13 20:17:06.274933",
+      "end": "2026-12-13 20:25:30.274933"
+    },
+    "desk_id": "T-TAN-02",
+    "triages": 3,
+    "duree_minutes": 8.4
+  },
+  {
+    "session": {
+      "start": "2026-12-13 20:17:42.274933",
+      "end": "2026-12-13 20:22:42.274933"
+    },
+    "desk_id": "T-TAN-05",
+    "triages": 1,
+    "duree_minutes": 5.0
+  },
+  {
+    "session": {
+      "start": "2026-12-13 20:18:18.274933",
+      "end": "2026-12-13 20:30:06.274933"
+    },
+    "desk_id": "T-MAR-03",
+    "triages": 5,
+    "duree_minutes": 11.8
+  },
+  {
+    "session": {
+      "start": "2026-12-13 20:18:42.274933",
+      "end": "2026-12-13 20:25:18.274933"
+    },
+    "desk_id": "T-RAB-02",
+    "triages": 2,
+    "duree_minutes": 6.6
+  },
+  {
+    "session": {
+      "start": "2026-12-13 20:20:30.274933",
+      "end": "2026-12-13 20:25:30.274933"
+    },
+    "desk_id": "T-MAR-04",
+    "triages": 1,
+    "duree_minutes": 5.0
+  },
+  {
+    "session": {
+      "start": "2026-12-13 20:20:54.274933",
+      "end": "2026-12-13 20:35:06.274933"
+    },
+    "desk_id": "T-TAN-01",
+    "triages": 3,
+    "duree_minutes": 14.2
+  },
+  {
+    "session": {
+      "start": "2026-12-13 20:23:06.274933",
+      "end": "2026-12-13 20:28:06.274933"
+    },
+    "desk_id": "T-MAR-02",
+    "triages": 1,
+    "duree_minutes": 5.0
+  },
+  {
+    "session": {
+      "start": "2026-12-13 20:24:06.274933",
+      "end": "2026-12-13 20:32:42.274933"
+    },
+    "desk_id": "T-MAR-05",
+    "triages": 2,
+    "duree_minutes": 8.6
+  },
+  {
+    "session": {
+      "start": "2026-12-13 20:24:42.274933",
+      "end": "2026-12-13 20:36:42.274933"
+    },
+    "desk_id": "T-TAN-04",
+    "triages": 4,
+    "duree_minutes": 12.0
+  },
+  {
+    "session": {
+      "start": "2026-12-13 20:25:18.274933",
+      "end": "2026-12-13 20:32:30.274933"
+    },
+    "desk_id": "T-CAS-04",
+    "triages": 2,
+    "duree_minutes": 7.2
+  },
+  {
+    "session": {
+      "start": "2026-12-13 20:25:54.274933",
+      "end": "2026-12-13 20:30:54.274933"
+    },
+    "desk_id": "T-CAS-01",
+    "triages": 1,
+    "duree_minutes": 5.0
+  },
+  {
+    "session": {
+      "start": "2026-12-13 20:26:06.274933",
+      "end": "2026-12-13 20:31:06.274933"
+    },
+    "desk_id": "T-RAB-01",
+    "triages": 1,
+    "duree_minutes": 5.0
+  },
+  {
+    "session": {
+      "start": "2026-12-13 20:27:42.274933",
+      "end": "2026-12-13 20:34:54.274933"
+    },
+    "desk_id": "T-TAN-05",
+    "triages": 2,
+    "duree_minutes": 7.2
+  },
+  {
+    "session": {
+      "start": "2026-12-13 20:29:30.274933",
+      "end": "2026-12-13 20:34:30.274933"
+    },
+    "desk_id": "T-RAB-02",
+    "triages": 1,
+    "duree_minutes": 5.0
+  },
+  {
+    "session": {
+      "start": "2026-12-13 20:30:06.274933",
+      "end": "2026-12-13 20:35:06.274933"
+    },
+    "desk_id": "T-TAN-02",
+    "triages": 1,
+    "duree_minutes": 5.0
+  },
+  {
+    "session": {
+      "start": "2026-12-13 20:30:54.274933",
+      "end": "2026-12-13 20:35:54.274933"
+    },
+    "desk_id": "T-MAR-03",
+    "triages": 1,
+    "duree_minutes": 5.0
+  },
+  {
+    "session": {
+      "start": "2026-12-13 20:31:42.274933",
+      "end": "2026-12-13 20:36:42.274933"
+    },
+    "desk_id": "T-CAS-02",
+    "triages": 1,
+    "duree_minutes": 5.0
+  },
+  {
+    "session": {
+      "start": "2026-12-13 20:31:54.274933",
+      "end": "2026-12-13 20:36:54.274933"
+    },
+    "desk_id": "T-MAR-02",
+    "triages": 1,
+    "duree_minutes": 5.0
+  },
+  {
+    "session": {
+      "start": "2026-12-13 20:32:18.274933",
+      "end": "2026-12-13 20:39:18.274933"
+    },
+    "desk_id": "T-RAB-01",
+    "triages": 4,
+    "duree_minutes": 7.0
+  },
+  {
+    "session": {
+      "start": "2026-12-13 20:32:18.274933",
+      "end": "2026-12-13 20:43:06.274933"
+    },
+    "desk_id": "T-CAS-03",
+    "triages": 4,
+    "duree_minutes": 10.8
+  },
+  {
+    "session": {
+      "start": "2026-12-13 20:32:42.274933",
+      "end": "2026-12-13 20:40:06.274933"
+    },
+    "desk_id": "T-CAS-05",
+    "triages": 3,
+    "duree_minutes": 7.4
+  },
+  {
+    "session": {
+      "start": "2026-12-13 20:35:30.274933",
+      "end": "2026-12-13 20:44:54.274933"
+    },
+    "desk_id": "T-CAS-04",
+    "triages": 2,
+    "duree_minutes": 9.4
+  },
+  {
+    "session": {
+      "start": "2026-12-13 20:35:30.274933",
+      "end": "2026-12-13 20:45:18.274933"
+    },
+    "desk_id": "T-RAB-05",
+    "triages": 2,
+    "duree_minutes": 9.8
+  },
+  {
+    "session": {
+      "start": "2026-12-13 20:35:42.274933",
+      "end": "2026-12-13 20:40:42.274933"
+    },
+    "desk_id": "T-MAR-01",
+    "triages": 1,
+    "duree_minutes": 5.0
+  },
+  {
+    "session": {
+      "start": "2026-12-13 20:36:06.274933",
+      "end": "2026-12-13 20:41:06.274933"
+    },
+    "desk_id": "T-RAB-03",
+    "triages": 1,
+    "duree_minutes": 5.0
+  },
+  {
+    "session": {
+      "start": "2026-12-13 20:36:30.274933",
+      "end": "2026-12-13 20:41:30.274933"
+    },
+    "desk_id": "T-TAN-02",
+    "triages": 1,
+    "duree_minutes": 5.0
+  },
+  {
+    "session": {
+      "start": "2026-12-13 20:37:30.274933",
+      "end": "2026-12-13 20:47:06.274933"
+    },
+    "desk_id": "T-MAR-03",
+    "triages": 2,
+    "duree_minutes": 9.6
+  },
+  {
+    "session": {
+      "start": "2026-12-13 20:38:54.274933",
+      "end": "2026-12-13 20:44:18.274933"
+    },
+    "desk_id": "T-TAN-01",
+    "triages": 2,
+    "duree_minutes": 5.4
+  },
+  {
+    "session": {
+      "start": "2026-12-13 20:39:18.274933",
+      "end": "2026-12-13 20:44:30.274933"
+    },
+    "desk_id": "T-TAN-03",
+    "triages": 2,
+    "duree_minutes": 5.2
+  },
+  {
+    "session": {
+      "start": "2026-12-13 20:39:54.274933",
+      "end": "2026-12-13 20:47:54.274933"
+    },
+    "desk_id": "T-RAB-02",
+    "triages": 2,
+    "duree_minutes": 8.0
+  },
+  {
+    "session": {
+      "start": "2026-12-13 20:40:42.274933",
+      "end": "2026-12-13 20:45:42.274933"
+    },
+    "desk_id": "T-TAN-04",
+    "triages": 1,
+    "duree_minutes": 5.0
+  },
+  {
+    "session": {
+      "start": "2026-12-13 20:41:42.274933",
+      "end": "2026-12-13 20:46:42.274933"
+    },
+    "desk_id": "T-CAS-05",
+    "triages": 1,
+    "duree_minutes": 5.0
+  },
+  {
+    "session": {
+      "start": "2026-12-13 20:43:06.274933",
+      "end": "2026-12-13 20:58:30.274933"
+    },
+    "desk_id": "T-MAR-05",
+    "triages": 5,
+    "duree_minutes": 15.4
+  },
+  {
+    "session": {
+      "start": "2026-12-13 20:44:06.274933",
+      "end": "2026-12-13 20:49:06.274933"
+    },
+    "desk_id": "T-MAR-01",
+    "triages": 1,
+    "duree_minutes": 5.0
+  },
+  {
+    "session": {
+      "start": "2026-12-13 20:44:18.274933",
+      "end": "2026-12-13 20:49:18.274933"
+    },
+    "desk_id": "T-TAN-05",
+    "triages": 1,
+    "duree_minutes": 5.0
+  },
+  {
+    "session": {
+      "start": "2026-12-13 20:44:42.274933",
+      "end": "2026-12-13 20:53:42.274933"
+    },
+    "desk_id": "T-CAS-01",
+    "triages": 3,
+    "duree_minutes": 9.0
+  },
+  {
+    "session": {
+      "start": "2026-12-13 20:45:30.274933",
+      "end": "2026-12-13 20:50:30.274933"
+    },
+    "desk_id": "T-CAS-04",
+    "triages": 1,
+    "duree_minutes": 5.0
+  },
+  {
+    "session": {
+      "start": "2026-12-13 20:45:30.274933",
+      "end": "2026-12-13 20:50:30.274933"
+    },
+    "desk_id": "T-MAR-04",
+    "triages": 1,
+    "duree_minutes": 5.0
+  },
+  {
+    "session": {
+      "start": "2026-12-13 20:45:54.274933",
+      "end": "2026-12-13 20:53:06.274933"
+    },
+    "desk_id": "T-TAN-04",
+    "triages": 2,
+    "duree_minutes": 7.2
+  },
+  {
+    "session": {
+      "start": "2026-12-13 20:46:30.274933",
+      "end": "2026-12-13 20:51:30.274933"
+    },
+    "desk_id": "T-TAN-03",
+    "triages": 1,
+    "duree_minutes": 5.0
+  },
+  {
+    "session": {
+      "start": "2026-12-13 20:49:06.274933",
+      "end": "2026-12-13 20:54:06.274933"
+    },
+    "desk_id": "T-MAR-02",
+    "triages": 1,
+    "duree_minutes": 5.0
+  },
+  {
+    "session": {
+      "start": "2026-12-13 20:49:30.274933",
+      "end": "2026-12-13 20:54:30.274933"
+    },
+    "desk_id": "T-TAN-01",
+    "triages": 1,
+    "duree_minutes": 5.0
+  },
+  {
+    "session": {
+      "start": "2026-12-13 20:50:18.274933",
+      "end": "2026-12-13 20:55:18.274933"
+    },
+    "desk_id": "T-RAB-02",
+    "triages": 1,
+    "duree_minutes": 5.0
+  },
+  {
+    "session": {
+      "start": "2026-12-13 20:50:42.274933",
+      "end": "2026-12-13 20:55:42.274933"
+    },
+    "desk_id": "T-RAB-05",
+    "triages": 1,
+    "duree_minutes": 5.0
+  },
+  {
+    "session": {
+      "start": "2026-12-13 20:50:54.274933",
+      "end": "2026-12-13 21:02:06.274933"
+    },
+    "desk_id": "T-RAB-04",
+    "triages": 3,
+    "duree_minutes": 11.2
+  },
+  {
+    "session": {
+      "start": "2026-12-13 20:51:18.274933",
+      "end": "2026-12-13 20:56:18.274933"
+    },
+    "desk_id": "T-CAS-04",
+    "triages": 1,
+    "duree_minutes": 5.0
+  },
+  {
+    "session": {
+      "start": "2026-12-13 20:51:42.274933",
+      "end": "2026-12-13 21:01:18.274933"
+    },
+    "desk_id": "T-RAB-01",
+    "triages": 2,
+    "duree_minutes": 9.6
+  },
+  {
+    "session": {
+      "start": "2026-12-13 20:53:18.274933",
+      "end": "2026-12-13 21:02:42.274933"
+    },
+    "desk_id": "T-TAN-02",
+    "triages": 3,
+    "duree_minutes": 9.4
+  },
+  {
+    "session": {
+      "start": "2026-12-13 20:53:54.274933",
+      "end": "2026-12-13 20:58:54.274933"
+    },
+    "desk_id": "T-TAN-04",
+    "triages": 1,
+    "duree_minutes": 5.0
+  },
+  {
+    "session": {
+      "start": "2026-12-13 20:54:06.274933",
+      "end": "2026-12-13 20:59:06.274933"
+    },
+    "desk_id": "T-RAB-03",
+    "triages": 1,
+    "duree_minutes": 5.0
+  },
+  {
+    "session": {
+      "start": "2026-12-13 20:54:30.274933",
+      "end": "2026-12-13 21:01:18.274933"
+    },
+    "desk_id": "T-TAN-03",
+    "triages": 2,
+    "duree_minutes": 6.8
+  },
+  {
+    "session": {
+      "start": "2026-12-13 20:54:42.274933",
+      "end": "2026-12-13 21:03:18.274933"
+    },
+    "desk_id": "T-MAR-01",
+    "triages": 2,
+    "duree_minutes": 8.6
+  },
+  {
+    "session": {
+      "start": "2026-12-13 20:55:06.274933",
+      "end": "2026-12-13 21:00:30.274933"
+    },
+    "desk_id": "T-MAR-02",
+    "triages": 2,
+    "duree_minutes": 5.4
+  },
+  {
+    "session": {
+      "start": "2026-12-13 20:55:42.274933",
+      "end": "2026-12-13 21:00:42.274933"
+    },
+    "desk_id": "T-CAS-01",
+    "triages": 1,
+    "duree_minutes": 5.0
+  },
+  {
+    "session": {
+      "start": "2026-12-13 20:56:54.274933",
+      "end": "2026-12-13 21:01:54.274933"
+    },
+    "desk_id": "T-MAR-03",
+    "triages": 1,
+    "duree_minutes": 5.0
+  },
+  {
+    "session": {
+      "start": "2026-12-13 20:56:54.274933",
+      "end": "2026-12-13 21:01:54.274933"
+    },
+    "desk_id": "T-TAN-01",
+    "triages": 1,
+    "duree_minutes": 5.0
+  },
+  {
+    "session": {
+      "start": "2026-12-13 20:57:30.274933",
+      "end": "2026-12-13 21:02:30.274933"
+    },
+    "desk_id": "T-MAR-04",
+    "triages": 1,
+    "duree_minutes": 5.0
+  },
+  {
+    "session": {
+      "start": "2026-12-13 20:58:42.274933",
+      "end": "2026-12-13 21:07:42.274933"
+    },
+    "desk_id": "T-CAS-04",
+    "triages": 2,
+    "duree_minutes": 9.0
+  },
+  {
+    "session": {
+      "start": "2026-12-13 20:59:54.274933",
+      "end": "2026-12-13 21:07:30.274933"
+    },
+    "desk_id": "T-MAR-05",
+    "triages": 2,
+    "duree_minutes": 7.6
+  },
+  {
+    "session": {
+      "start": "2026-12-13 20:59:54.274933",
+      "end": "2026-12-13 21:09:18.274933"
+    },
+    "desk_id": "T-TAN-05",
+    "triages": 3,
+    "duree_minutes": 9.4
+  },
+  {
+    "session": {
+      "start": "2026-12-13 21:01:18.274933",
+      "end": "2026-12-13 21:12:54.274933"
+    },
+    "desk_id": "T-MAR-02",
+    "triages": 4,
+    "duree_minutes": 11.6
+  },
+  {
+    "session": {
+      "start": "2026-12-13 21:02:18.274933",
+      "end": "2026-12-13 21:13:18.274933"
+    },
+    "desk_id": "T-CAS-01",
+    "triages": 3,
+    "duree_minutes": 11.0
+  },
+  {
+    "session": {
+      "start": "2026-12-13 21:02:42.274933",
+      "end": "2026-12-13 21:12:42.274933"
+    },
+    "desk_id": "T-RAB-02",
+    "triages": 2,
+    "duree_minutes": 10.0
+  },
+  {
+    "session": {
+      "start": "2026-12-13 21:03:54.274933",
+      "end": "2026-12-13 21:08:54.274933"
+    },
+    "desk_id": "T-RAB-05",
+    "triages": 1,
+    "duree_minutes": 5.0
+  },
+  {
+    "session": {
+      "start": "2026-12-13 21:04:30.274933",
+      "end": "2026-12-13 21:09:30.274933"
+    },
+    "desk_id": "T-TAN-03",
+    "triages": 1,
+    "duree_minutes": 5.0
+  },
+  {
+    "session": {
+      "start": "2026-12-13 21:05:54.274933",
+      "end": "2026-12-13 21:13:30.274933"
+    },
+    "desk_id": "T-MAR-01",
+    "triages": 3,
+    "duree_minutes": 7.6
+  },
+  {
+    "session": {
+      "start": "2026-12-13 21:06:30.274933",
+      "end": "2026-12-13 21:11:30.274933"
+    },
+    "desk_id": "T-CAS-05",
+    "triages": 1,
+    "duree_minutes": 5.0
+  },
+  {
+    "session": {
+      "start": "2026-12-13 21:08:06.274933",
+      "end": "2026-12-13 21:16:06.274933"
+    },
+    "desk_id": "T-TAN-01",
+    "triages": 3,
+    "duree_minutes": 8.0
+  },
+  {
+    "session": {
+      "start": "2026-12-13 21:08:18.274933",
+      "end": "2026-12-13 21:13:18.274933"
+    },
+    "desk_id": "T-CAS-04",
+    "triages": 1,
+    "duree_minutes": 5.0
+  },
+  {
+    "session": {
+      "start": "2026-12-13 21:09:42.274933",
+      "end": "2026-12-13 21:15:42.274933"
+    },
+    "desk_id": "T-RAB-04",
+    "triages": 2,
+    "duree_minutes": 6.0
+  },
+  {
+    "session": {
+      "start": "2026-12-13 21:09:54.274933",
+      "end": "2026-12-13 21:14:54.274933"
+    },
+    "desk_id": "T-MAR-04",
+    "triages": 1,
+    "duree_minutes": 5.0
+  },
+  {
+    "session": {
+      "start": "2026-12-13 21:11:06.274933",
+      "end": "2026-12-13 21:16:06.274933"
+    },
+    "desk_id": "T-MAR-05",
+    "triages": 1,
+    "duree_minutes": 5.0
+  },
+  {
+    "session": {
+      "start": "2026-12-13 21:12:18.274933",
+      "end": "2026-12-13 21:27:42.274933"
+    },
+    "desk_id": "T-RAB-05",
+    "triages": 6,
+    "duree_minutes": 15.4
+  },
+  {
+    "session": {
+      "start": "2026-12-13 21:12:42.274933",
+      "end": "2026-12-13 21:21:30.274933"
+    },
+    "desk_id": "T-CAS-05",
+    "triages": 3,
+    "duree_minutes": 8.8
+  },
+  {
+    "session": {
+      "start": "2026-12-13 21:12:54.274933",
+      "end": "2026-12-13 21:18:30.274933"
+    },
+    "desk_id": "T-TAN-04",
+    "triages": 2,
+    "duree_minutes": 5.6
+  },
+  {
+    "session": {
+      "start": "2026-12-13 21:13:06.274933",
+      "end": "2026-12-13 21:18:06.274933"
+    },
+    "desk_id": "T-TAN-03",
+    "triages": 1,
+    "duree_minutes": 5.0
+  },
+  {
+    "session": {
+      "start": "2026-12-13 21:15:06.274933",
+      "end": "2026-12-13 21:20:06.274933"
+    },
+    "desk_id": "T-RAB-03",
+    "triages": 1,
+    "duree_minutes": 5.0
+  },
+  {
+    "session": {
+      "start": "2026-12-13 21:15:30.274933",
+      "end": "2026-12-13 21:36:30.274933"
+    },
+    "desk_id": "T-CAS-01",
+    "triages": 7,
+    "duree_minutes": 21.0
+  },
+  {
+    "session": {
+      "start": "2026-12-13 21:15:54.274933",
+      "end": "2026-12-13 21:20:54.274933"
+    },
+    "desk_id": "T-RAB-04",
+    "triages": 1,
+    "duree_minutes": 5.0
+  },
+  {
+    "session": {
+      "start": "2026-12-13 21:17:42.274933",
+      "end": "2026-12-13 21:37:18.274933"
+    },
+    "desk_id": "T-MAR-05",
+    "triages": 6,
+    "duree_minutes": 19.6
+  },
+  {
+    "session": {
+      "start": "2026-12-13 21:17:54.274933",
+      "end": "2026-12-13 21:22:54.274933"
+    },
+    "desk_id": "T-TAN-05",
+    "triages": 1,
+    "duree_minutes": 5.0
+  },
+  {
+    "session": {
+      "start": "2026-12-13 21:18:18.274933",
+      "end": "2026-12-13 21:23:18.274933"
+    },
+    "desk_id": "T-CAS-03",
+    "triages": 1,
+    "duree_minutes": 5.0
+  },
+  {
+    "session": {
+      "start": "2026-12-13 21:18:18.274933",
+      "end": "2026-12-13 21:23:18.274933"
+    },
+    "desk_id": "T-TAN-01",
+    "triages": 1,
+    "duree_minutes": 5.0
+  }
+]

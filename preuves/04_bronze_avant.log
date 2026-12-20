@@ -1,0 +1,369 @@
+https://repo.maven.apache.org/maven2 added as a remote repository with the name: repo-1
+:: loading settings :: url = jar:file:/usr/local/lib/python3.11/site-packages/pyspark/jars/ivy-2.5.1.jar!/org/apache/ivy/core/settings/ivysettings.xml
+Ivy Default Cache set to: /root/.ivy2/cache
+The jars for the packages stored in: /root/.ivy2/jars
+org.apache.hadoop#hadoop-aws added as a dependency
+org.apache.spark#spark-sql-kafka-0-10_2.12 added as a dependency
+io.delta#delta-spark_2.12 added as a dependency
+io.graphframes#graphframes-spark3_2.12 added as a dependency
+:: resolving dependencies :: org.apache.spark#spark-submit-parent-37ba9a50-6867-42cb-b290-ad2798abcfca;1.0
+	confs: [default]
+	found org.apache.hadoop#hadoop-aws;3.3.4 in central
+	found com.amazonaws#aws-java-sdk-bundle;1.12.262 in central
+	found org.wildfly.openssl#wildfly-openssl;1.0.7.Final in central
+	found org.apache.spark#spark-sql-kafka-0-10_2.12;3.5.3 in central
+	found org.apache.spark#spark-token-provider-kafka-0-10_2.12;3.5.3 in central
+	found org.apache.kafka#kafka-clients;3.4.1 in central
+	found org.lz4#lz4-java;1.8.0 in central
+	found org.xerial.snappy#snappy-java;1.1.10.5 in central
+	found org.slf4j#slf4j-api;2.0.7 in central
+	found org.apache.hadoop#hadoop-client-runtime;3.3.4 in central
+	found org.apache.hadoop#hadoop-client-api;3.3.4 in central
+	found commons-logging#commons-logging;1.1.3 in central
+	found com.google.code.findbugs#jsr305;3.0.0 in central
+	found org.apache.commons#commons-pool2;2.11.1 in central
+	found io.delta#delta-spark_2.12;3.2.0 in central
+	found io.delta#delta-storage;3.2.0 in central
+	found org.antlr#antlr4-runtime;4.9.3 in central
+	found io.graphframes#graphframes-spark3_2.12;0.9.3 in central
+:: resolution report :: resolve 1001ms :: artifacts dl 32ms
+	:: modules in use:
+	com.amazonaws#aws-java-sdk-bundle;1.12.262 from central in [default]
+	com.google.code.findbugs#jsr305;3.0.0 from central in [default]
+	commons-logging#commons-logging;1.1.3 from central in [default]
+	io.delta#delta-spark_2.12;3.2.0 from central in [default]
+	io.delta#delta-storage;3.2.0 from central in [default]
+	io.graphframes#graphframes-spark3_2.12;0.9.3 from central in [default]
+	org.antlr#antlr4-runtime;4.9.3 from central in [default]
+	org.apache.commons#commons-pool2;2.11.1 from central in [default]
+	org.apache.hadoop#hadoop-aws;3.3.4 from central in [default]
+	org.apache.hadoop#hadoop-client-api;3.3.4 from central in [default]
+	org.apache.hadoop#hadoop-client-runtime;3.3.4 from central in [default]
+	org.apache.kafka#kafka-clients;3.4.1 from central in [default]
+	org.apache.spark#spark-sql-kafka-0-10_2.12;3.5.3 from central in [default]
+	org.apache.spark#spark-token-provider-kafka-0-10_2.12;3.5.3 from central in [default]
+	org.lz4#lz4-java;1.8.0 from central in [default]
+	org.slf4j#slf4j-api;2.0.7 from central in [default]
+	org.wildfly.openssl#wildfly-openssl;1.0.7.Final from central in [default]
+	org.xerial.snappy#snappy-java;1.1.10.5 from central in [default]
+	---------------------------------------------------------------------
+	|                  |            modules            ||   artifacts   |
+	|       conf       | number| search|dwnlded|evicted|| number|dwnlded|
+	---------------------------------------------------------------------
+	|      default     |   18  |   0   |   0   |   0   ||   18  |   0   |
+	---------------------------------------------------------------------
+:: retrieving :: org.apache.spark#spark-submit-parent-37ba9a50-6867-42cb-b290-ad2798abcfca
+	confs: [default]
+	0 artifacts copied, 18 already retrieved (0kB/15ms)
+26/12/13 18:46:58 WARN NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+Setting default log level to "WARN".
+To adjust logging level use sc.setLogLevel(newLevel). For SparkR, use setLogLevel(newLevel).
+26/12/13 18:47:02 WARN MetricsConfig: Cannot locate configuration: tried hadoop-metrics2-s3a-file-system.properties,hadoop-metrics2.properties
+{"spark": "3.5.3", "scala": "2.12.18", "master": "spark://spark-master:7077", "app": "UrgenceNet-bronze", "parallelism": 2}
+26/12/13 18:47:09 WARN ResolveWriteToStream: spark.sql.adaptive.enabled is not supported in streaming DataFrames/Datasets and will be disabled.
+26/12/13 18:47:10 WARN ResolveWriteToStream: spark.sql.adaptive.enabled is not supported in streaming DataFrames/Datasets and will be disabled.
+26/12/13 18:47:11 WARN AdminClientConfig: These configurations '[key.deserializer, value.deserializer, enable.auto.commit, max.poll.records, auto.offset.reset]' were supplied but are not used yet.
+26/12/13 18:47:13 WARN AdminClientConfig: These configurations '[key.deserializer, value.deserializer, enable.auto.commit, max.poll.records, auto.offset.reset]' were supplied but are not used yet.
+26/12/13 18:47:13 WARN ResolveWriteToStream: spark.sql.adaptive.enabled is not supported in streaming DataFrames/Datasets and will be disabled.
+26/12/13 18:47:15 WARN AdminClientConfig: These configurations '[key.deserializer, value.deserializer, enable.auto.commit, max.poll.records, auto.offset.reset]' were supplied but are not used yet.
+[Stage 0:>                                                          (0 + 0) / 3][Stage 0:>                  (0 + 0) / 3][Stage 1:>                  (0 + 0) / 3][Stage 0:>    (0 + 0) / 3][Stage 1:>    (0 + 0) / 3][Stage 2:>    (0 + 0) / 3][Stage 0:>    (0 + 1) / 3][Stage 1:>    (0 + 0) / 3][Stage 2:>    (0 + 0) / 3][Stage 0:=>   (1 + 0) / 3][Stage 1:>    (0 + 1) / 3][Stage 2:>    (0 + 0) / 3][Stage 0:=>   (1 + 1) / 3][Stage 1:>    (0 + 1) / 3][Stage 2:>    (0 + 0) / 3][Stage 0:===> (2 + 1) / 3][Stage 1:>    (0 + 1) / 3][Stage 2:>    (0 + 0) / 3]                                                                                -------------------------------------------
+Batch: 0
+-------------------------------------------
+[Stage 1:======>            (1 + 1) / 3][Stage 2:>                  (0 + 1) / 3][Stage 1:======>            (1 + 1) / 3][Stage 2:======>            (1 + 0) / 3]+------------------+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+--------+---------+------+-----------------------+
+|key               |value                                                                                                                                                                                                                                                                                      |topic   |partition|offset|kafka_timestamp        |
++------------------+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+--------+---------+------+-----------------------+
+|V-74c88944-0000003|{"visit_id": "V-74c88944-0000003", "patient_id": "P-05926", "facility_id": "F-030", "city": "Marrakech", "department": "Cardiologie", "status": "ARRIVED", "priority": null, "wait_minutes": null, "desk_id": null, "transfer_to": null, "event_time": "2026-12-13T18:47:42.274933Z"}      |urgences|1        |0     |2026-12-13 18:46:54.691|
+|V-74c88944-0000003|{"visit_id": "V-74c88944-0000003", "patient_id": "P-05926", "facility_id": "F-030", "city": "Marrakech", "department": "Cardiologie", "status": "TRIAGED", "priority": 3, "wait_minutes": null, "desk_id": "T-MAR-02", "transfer_to": null, "event_time": "2026-12-13T18:51:42.274933Z"}   |urgences|1        |1     |2026-12-13 18:46:56.689|
+|V-74c88944-0000015|{"visit_id": "V-74c88944-0000015", "patient_id": "P-03854", "facility_id": "F-034", "city": "Tanger", "department": "Médecine générale", "status": "ARRIVED", "priority": null, "wait_minutes": null, "desk_id": null, "transfer_to": null, "event_time": "2026-12-13T18:52:30.274933Z"}   |urgences|1        |2     |2026-12-13 18:46:57.089|
+|V-74c88944-0000017|{"visit_id": "V-74c88944-0000017", "patient_id": "P-08901", "facility_id": "F-023", "city": "Marrakech", "department": "Pédiatrie", "status": "ARRIVED", "priority": null, "wait_minutes": null, "desk_id": null, "transfer_to": null, "event_time": "2026-12-13T18:53:18.274933Z"}        |urgences|1        |3     |2026-12-13 18:46:57.486|
+|V-74c88944-0000021|{"visit_id": "V-74c88944-0000021", "patient_id": "P-01772", "facility_id": "F-027", "city": "Marrakech", "department": "Médecine générale", "status": "ARRIVED", "priority": null, "wait_minutes": null, "desk_id": null, "transfer_to": null, "event_time": "2026-12-13T18:54:54.274933Z"}|urgences|1        |4     |2026-12-13 18:46:58.278|
+|V-74c88944-0000022|{"visit_id": "V-74c88944-0000022", "patient_id": "P-04574", "facility_id": "F-013", "city": "Rabat", "department": "Pédiatrie", "status": "ARRIVED", "priority": null, "wait_minutes": null, "desk_id": null, "transfer_to": null, "event_time": "2026-12-13T18:55:18.274933Z"}            |urgences|1        |5     |2026-12-13 18:46:58.487|
+|V-74c88944-0000023|{"visit_id": "V-74c88944-0000023", "patient_id": "P-08380", "facility_id": "F-003", "city": "Casablanca", "department": "Traumatologie", "status": "ARRIVED", "priority": null, "wait_minutes": null, "desk_id": null, "transfer_to": null, "event_time": "2026-12-13T18:55:42.274933Z"}   |urgences|1        |6     |2026-12-13 18:46:58.679|
+|V-74c88944-0000024|{"visit_id": "V-74c88944-0000024", "patient_id": "P-02042", "facility_id": "F-024", "city": "Marrakech", "department": "Pédiatrie", "status": "ARRIVED", "priority": null, "wait_minutes": null, "desk_id": null, "transfer_to": null, "event_time": "2026-12-13T18:56:06.274933Z"}        |urgences|1        |7     |2026-12-13 18:46:58.889|
++------------------+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+--------+---------+------+-----------------------+
+only showing top 8 rows
+
+26/12/13 18:47:33 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 10000 milliseconds, but spent 21054 milliseconds
+PROGRESS {"query": "console_raw", "id": "00354de5-3faf-4783-8dec-f5bc89b4ce7d", "runId": "5ac6531f-fde7-4fbd-8715-589c6e7cb9a8", "name": "console_raw", "timestamp": "2026-12-13T18:47:12.765Z", "batchId": 0, "numInputRows": 214, "inputRowsPerSecond": 0.0, "processedRowsPerSecond": 10.174971472042602, "durationMs": {"addBatch": 18985, "commitOffsets": 139, "getBatch": 47, "latestOffset": 1040, "queryPlanning": 93, "triggerExecution": 21032, "walCommit": 689}, "stateOperators": [], "sources": [{"description": "KafkaV2[Subscribe[urgences]]", "startOffset": null, "endOffset": {"urgences": {"2": 66, "1": 84, "0": 64}}, "latestOffset": {"urgences": {"2": 66, "1": 84, "0": 64}}, "numInputRows": 214, "inputRowsPerSecond": 0.0, "processedRowsPerSecond": 10.174971472042602, "metrics": {"avgOffsetsBehindLatest": "0.0", "maxOffsetsBehindLatest": "0", "minOffsetsBehindLatest": "0"}}], "sink": {"description": "org.apache.spark.sql.execution.streaming.ConsoleTable$@78e11086", "numOutputRows": 214}}
+[Stage 1:===> (2 + 1) / 3][Stage 2:=>   (1 + 0) / 3][Stage 4:=>   (1 + 0) / 3]                                                                                26/12/13 18:47:35 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 10000 milliseconds, but spent 24471 milliseconds
+PROGRESS {"query": "bronze_raw", "id": "1b43c739-6ace-4e4e-8737-eb87ac9b3e06", "runId": "6c2bfe56-75f3-4945-ad4f-35d42cf1e8e2", "name": "bronze_raw", "timestamp": "2026-12-13T18:47:10.778Z", "batchId": 0, "numInputRows": 204, "inputRowsPerSecond": 0.0, "processedRowsPerSecond": 8.33707957006825, "durationMs": {"addBatch": 20571, "commitOffsets": 144, "getBatch": 106, "latestOffset": 2235, "queryPlanning": 672, "triggerExecution": 24468, "walCommit": 641}, "stateOperators": [], "sources": [{"description": "KafkaV2[Subscribe[urgences]]", "startOffset": null, "endOffset": {"urgences": {"2": 62, "1": 81, "0": 61}}, "latestOffset": {"urgences": {"2": 62, "1": 81, "0": 61}}, "numInputRows": 204, "inputRowsPerSecond": 0.0, "processedRowsPerSecond": 8.33707957006825, "metrics": {"avgOffsetsBehindLatest": "0.0", "maxOffsetsBehindLatest": "0", "minOffsetsBehindLatest": "0"}}], "sink": {"description": "FileSink[s3a://lake/bronze/urgences_raw/]", "numOutputRows": -1}}
+[Stage 2:======>            (1 + 1) / 3][Stage 4:======>            (1 + 0) / 3][Stage 2:============>      (2 + 1) / 3][Stage 4:======>            (1 + 0) / 3][Stage 4:======>            (1 + 1) / 3][Stage 5:======>            (1 + 0) / 3][Stage 4:============>      (2 + 0) / 3][Stage 5:======>            (1 + 0) / 3][Stage 3:>    (0 + 2) / 4][Stage 4:===> (2 + 0) / 3][Stage 5:=>   (1 + 0) / 3][Stage 3:=>   (1 + 2) / 4][Stage 4:===> (2 + 0) / 3][Stage 5:=>   (1 + 0) / 3][Stage 3:==>  (2 + 2) / 4][Stage 4:===> (2 + 0) / 3][Stage 5:=>   (1 + 0) / 3][Stage 3:===> (3 + 1) / 4][Stage 4:===> (2 + 1) / 3][Stage 5:=>   (1 + 0) / 3]                                                                                -------------------------------------------
+Batch: 0
+-------------------------------------------
+-------------------------------------------
+Batch: 1
+-------------------------------------------
++----------+--------+-----+
+|city      |priority|count|
++----------+--------+-----+
+|Casablanca|5       |2    |
+|Rabat     |4       |11   |
+|Tanger    |5       |5    |
+|Tanger    |3       |12   |
+|Tanger    |2       |2    |
+|Rabat     |5       |2    |
+|Rabat     |2       |5    |
+|Marrakech |5       |6    |
++----------+--------+-----+
+only showing top 8 rows
+
++------------------+--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+--------+---------+------+-----------------------+
+|key               |value                                                                                                                                                                                                                                                                                       |topic   |partition|offset|kafka_timestamp        |
++------------------+--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+--------+---------+------+-----------------------+
+|V-74c88944-0000096|{"visit_id": "V-74c88944-0000096", "patient_id": "P-08048", "facility_id": "F-017", "city": "Rabat", "department": "Cardiologie", "status": "TRIAGED", "priority": 4, "wait_minutes": null, "desk_id": "T-RAB-04", "transfer_to": null, "event_time": "2026-12-13T19:26:54.274933Z"}        |urgences|1        |84    |2026-12-13 18:47:14.284|
+|V-74c88944-0000102|{"visit_id": "V-74c88944-0000102", "patient_id": "P-03343", "facility_id": "F-005", "city": "Casablanca", "department": "Pédiatrie", "status": "ARRIVED", "priority": null, "wait_minutes": null, "desk_id": null, "transfer_to": null, "event_time": "2026-12-13T19:27:18.274933Z"}        |urgences|1        |85    |2026-12-13 18:47:14.5  |
+|V-74c88944-0000095|{"visit_id": "V-74c88944-0000095", "patient_id": "P-02256", "facility_id": "F-010", "city": "Casablanca", "department": "Pédiatrie", "status": "TRIAGED", "priority": 4, "wait_minutes": null, "desk_id": "T-CAS-02", "transfer_to": null, "event_time": "2026-12-13T19:27:30.274933Z"}     |urgences|1        |86    |2026-12-13 18:47:14.588|
+|V-74c88944-0000105|{"visit_id": "V-74c88944-0000105", "patient_id": "P-04334", "facility_id": "F-031", "city": "Tanger", "department": "Pédiatrie", "status": "ARRIVED", "priority": null, "wait_minutes": null, "desk_id": null, "transfer_to": null, "event_time": "2026-12-13T19:28:30.274933Z"}            |urgences|1        |87    |2026-12-13 18:47:15.1  |
+|V-74c88944-0000106|{"visit_id": "V-74c88944-0000106", "patient_id": "P-06454", "facility_id": "F-036", "city": "Tanger", "department": "Pédiatrie", "status": "ARRIVED", "priority": null, "wait_minutes": null, "desk_id": null, "transfer_to": null, "event_time": "2026-12-13T19:28:54.274933Z"}            |urgences|1        |88    |2026-12-13 18:47:15.291|
+|V-74c88944-0000102|{"visit_id": "V-74c88944-0000102", "patient_id": "P-03343", "facility_id": "F-005", "city": "Casablanca", "department": "Pédiatrie", "status": "TRIAGED", "priority": 4, "wait_minutes": null, "desk_id": "T-CAS-03", "transfer_to": null, "event_time": "2026-12-13T19:29:18.274933Z"}     |urgences|1        |89    |2026-12-13 18:47:15.488|
+|V-74c88944-0000105|{"visit_id": "V-74c88944-0000105", "patient_id": "P-04334", "facility_id": "F-031", "city": "Tanger", "department": "Pédiatrie", "status": "TRIAGED", "priority": 3, "wait_minutes": null, "desk_id": "T-TAN-04", "transfer_to": null, "event_time": "2026-12-13T19:29:30.274933Z"}         |urgences|1        |90    |2026-12-13 18:47:15.579|
+|V-74c88944-0000108|{"visit_id": "V-74c88944-0000108", "patient_id": "P-00437", "facility_id": "F-002", "city": "Casablanca", "department": "Médecine générale", "status": "ARRIVED", "priority": null, "wait_minutes": null, "desk_id": null, "transfer_to": null, "event_time": "2026-12-13T19:29:42.274933Z"}|urgences|1        |91    |2026-12-13 18:47:15.691|
++------------------+--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+--------+---------+------+-----------------------+
+only showing top 8 rows
+
+26/12/13 18:47:39 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 10000 milliseconds, but spent 24431 milliseconds
+[Stage 5:=======================================>                   (2 + 1) / 3]                                                                                PROGRESS {"query": "console_raw", "id": "00354de5-3faf-4783-8dec-f5bc89b4ce7d", "runId": "5ac6531f-fde7-4fbd-8715-589c6e7cb9a8", "name": "console_raw", "timestamp": "2026-12-13T18:47:33.821Z", "batchId": 1, "numInputRows": 287, "inputRowsPerSecond": 13.63031914893617, "processedRowsPerSecond": 53.97780703404175, "durationMs": {"addBatch": 4888, "commitOffsets": 218, "getBatch": 0, "latestOffset": 11, "queryPlanning": 24, "triggerExecution": 5316, "walCommit": 172}, "stateOperators": [], "sources": [{"description": "KafkaV2[Subscribe[urgences]]", "startOffset": {"urgences": {"2": 66, "1": 84, "0": 64}}, "endOffset": {"urgences": {"2": 159, "1": 167, "0": 175}}, "latestOffset": {"urgences": {"2": 159, "1": 167, "0": 175}}, "numInputRows": 287, "inputRowsPerSecond": 13.63031914893617, "processedRowsPerSecond": 53.97780703404175, "metrics": {"avgOffsetsBehindLatest": "0.0", "maxOffsetsBehindLatest": "0", "minOffsetsBehindLatest": "0"}}], "sink": {"description": "org.apache.spark.sql.execution.streaming.ConsoleTable$@78e11086", "numOutputRows": 287}}
+PROGRESS {"query": "console_triage", "id": "8a7687f6-adcf-4457-a076-f6a11967f836", "runId": "3a827d93-ea17-450e-9031-245b40178c70", "name": "console_triage", "timestamp": "2026-12-13T18:47:14.679Z", "batchId": 0, "numInputRows": 248, "inputRowsPerSecond": 0.0, "processedRowsPerSecond": 10.154778478421095, "durationMs": {"addBatch": 21859, "commitOffsets": 263, "getBatch": 29, "latestOffset": 1704, "queryPlanning": 271, "triggerExecution": 24422, "walCommit": 217}, "stateOperators": [{"operatorName": "stateStoreSave", "numRowsTotal": 18, "numRowsUpdated": 18, "allUpdatesTimeMs": 460, "numRowsRemoved": 0, "allRemovalsTimeMs": 0, "commitTimeMs": 914, "memoryUsedBytes": 4752, "numRowsDroppedByWatermark": 0, "numShufflePartitions": 4, "numStateStoreInstances": 4, "customMetrics": {"loadedMapCacheHitCount": 0, "loadedMapCacheMissCount": 0, "stateOnCurrentVersionSizeBytes": 4176}}], "sources": [{"description": "KafkaV2[Subscribe[urgences]]", "startOffset": null, "endOffset": {"urgences": {"2": 79, "1": 94, "0": 75}}, "latestOffset": {"urgences": {"2": 79, "1": 94, "0": 75}}, "numInputRows": 248, "inputRowsPerSecond": 0.0, "processedRowsPerSecond": 10.154778478421095, "metrics": {"avgOffsetsBehindLatest": "0.0", "maxOffsetsBehindLatest": "0", "minOffsetsBehindLatest": "0"}}], "sink": {"description": "org.apache.spark.sql.execution.streaming.ConsoleTable$@78e11086", "numOutputRows": 18}}
+[Stage 6:=======================================>                   (2 + 1) / 3]PROGRESS {"query": "bronze_raw", "id": "1b43c739-6ace-4e4e-8737-eb87ac9b3e06", "runId": "6c2bfe56-75f3-4945-ad4f-35d42cf1e8e2", "name": "bronze_raw", "timestamp": "2026-12-13T18:47:35.250Z", "batchId": 1, "numInputRows": 315, "inputRowsPerSecond": 12.871853546910755, "processedRowsPerSecond": 67.78566817301484, "durationMs": {"addBatch": 4171, "commitOffsets": 264, "getBatch": 1, "latestOffset": 12, "queryPlanning": 26, "triggerExecution": 4647, "walCommit": 165}, "stateOperators": [], "sources": [{"description": "KafkaV2[Subscribe[urgences]]", "startOffset": {"urgences": {"2": 62, "1": 81, "0": 61}}, "endOffset": {"urgences": {"2": 165, "1": 174, "0": 180}}, "latestOffset": {"urgences": {"2": 165, "1": 174, "0": 180}}, "numInputRows": 315, "inputRowsPerSecond": 12.871853546910755, "processedRowsPerSecond": 67.78566817301484, "metrics": {"avgOffsetsBehindLatest": "0.0", "maxOffsetsBehindLatest": "0", "minOffsetsBehindLatest": "0"}}], "sink": {"description": "FileSink[s3a://lake/bronze/urgences_raw/]", "numOutputRows": -1}}
+[Stage 7:>    (0 + 2) / 4][Stage 8:===> (2 + 0) / 3][Stage 9:>    (0 + 0) / 3][Stage 7:==>  (2 + 2) / 4][Stage 8:===> (2 + 0) / 3][Stage 9:>    (0 + 0) / 3][Stage 7:===> (3 + 1) / 4][Stage 8:===> (2 + 0) / 3][Stage 9:>    (0 + 1) / 3]                                                                                -------------------------------------------
+Batch: 1
+-------------------------------------------
++----------+--------+-----+
+|city      |priority|count|
++----------+--------+-----+
+|Rabat     |1       |1    |
+|Casablanca|5       |4    |
+|Tanger    |2       |5    |
+|Rabat     |4       |21   |
+|Tanger    |5       |8    |
+|Tanger    |3       |26   |
+|Rabat     |5       |10   |
+|Rabat     |2       |10   |
++----------+--------+-----+
+only showing top 8 rows
+
+-------------------------------------------
+Batch: 2
+-------------------------------------------
++------------------+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+--------+---------+------+-----------------------+
+|key               |value                                                                                                                                                                                                                                                                                      |topic   |partition|offset|kafka_timestamp        |
++------------------+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+--------+---------+------+-----------------------+
+|V-74c88944-0000159|{"visit_id": "V-74c88944-0000159", "patient_id": "P-03315", "facility_id": "F-002", "city": "Casablanca", "department": "Cardiologie", "status": "CARE_STARTED", "priority": 2, "wait_minutes": 16, "desk_id": null, "transfer_to": null, "event_time": "2026-12-13T20:06:06.274933Z"}     |urgences|1        |167   |2026-12-13 18:47:33.901|
+|V-74c88944-0000194|{"visit_id": "V-74c88944-0000194", "patient_id": "P-01642", "facility_id": "F-008", "city": "Casablanca", "department": "Traumatologie", "status": "TRIAGED", "priority": 3, "wait_minutes": null, "desk_id": "T-CAS-03", "transfer_to": null, "event_time": "2026-12-13T20:06:06.274933Z"}|urgences|1        |168   |2026-12-13 18:47:33.906|
+|V-74c88944-0000199|{"visit_id": "V-74c88944-0000199", "patient_id": "P-03512", "facility_id": "F-006", "city": "Casablanca", "department": "Cardiologie", "status": "ARRIVED", "priority": null, "wait_minutes": null, "desk_id": null, "transfer_to": null, "event_time": "2026-12-13T20:06:06.274933Z"}     |urgences|1        |169   |2026-12-13 18:47:33.911|
+|V-74c88944-0000200|{"visit_id": "V-74c88944-0000200", "patient_id": "P-05005", "facility_id": "F-009", "city": "Casablanca", "department": "Pédiatrie", "status": "ARRIVED", "priority": null, "wait_minutes": null, "desk_id": null, "transfer_to": null, "event_time": "2026-12-13T20:06:30.274933Z"}       |urgences|1        |170   |2026-12-13 18:47:34.081|
+|V-74c88944-0000029|{"visit_id": "V-74c88944-0000029", "patient_id": "P-04500", "facility_id": "F-016", "city": "Rabat", "department": "Médecine générale", "status": "CARE_STARTED", "priority": 4, "wait_minutes": 69, "desk_id": null, "transfer_to": null, "event_time": "2026-12-13T20:07:06.274933Z"}    |urgences|1        |171   |2026-12-13 18:47:34.379|
+|V-74c88944-0000164|{"visit_id": "V-74c88944-0000164", "patient_id": "P-01164", "facility_id": "F-016", "city": "Rabat", "department": "Traumatologie", "status": "CARE_STARTED", "priority": 3, "wait_minutes": 16, "desk_id": null, "transfer_to": null, "event_time": "2026-12-13T20:08:06.274933Z"}        |urgences|1        |172   |2026-12-13 18:47:34.886|
+|V-74c88944-0000205|{"visit_id": "V-74c88944-0000205", "patient_id": "P-06254", "facility_id": "F-040", "city": "Tanger", "department": "Pédiatrie", "status": "ARRIVED", "priority": null, "wait_minutes": null, "desk_id": null, "transfer_to": null, "event_time": "2026-12-13T20:08:30.274933Z"}           |urgences|1        |173   |2026-12-13 18:47:35.076|
+|V-74c88944-0000026|{"visit_id": "V-74c88944-0000026", "patient_id": "P-05492", "facility_id": "F-011", "city": "Rabat", "department": "Traumatologie", "status": "CARE_STARTED", "priority": 4, "wait_minutes": 68, "desk_id": null, "transfer_to": null, "event_time": "2026-12-13T20:04:54.274933Z"}        |urgences|1        |174   |2026-12-13 18:47:35.375|
++------------------+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+--------+---------+------+-----------------------+
+only showing top 8 rows
+
+PROGRESS {"query": "console_raw", "id": "00354de5-3faf-4783-8dec-f5bc89b4ce7d", "runId": "5ac6531f-fde7-4fbd-8715-589c6e7cb9a8", "name": "console_raw", "timestamp": "2026-12-13T18:47:40.000Z", "batchId": 2, "numInputRows": 111, "inputRowsPerSecond": 17.964071856287426, "processedRowsPerSecond": 42.52873563218391, "durationMs": {"addBatch": 2055, "commitOffsets": 219, "getBatch": 2, "latestOffset": 26, "queryPlanning": 36, "triggerExecution": 2610, "walCommit": 271}, "stateOperators": [], "sources": [{"description": "KafkaV2[Subscribe[urgences]]", "startOffset": {"urgences": {"2": 159, "1": 167, "0": 175}}, "endOffset": {"urgences": {"2": 193, "1": 200, "0": 219}}, "latestOffset": {"urgences": {"2": 193, "1": 200, "0": 219}}, "numInputRows": 111, "inputRowsPerSecond": 17.964071856287426, "processedRowsPerSecond": 42.52873563218391, "metrics": {"avgOffsetsBehindLatest": "0.0", "maxOffsetsBehindLatest": "0", "minOffsetsBehindLatest": "0"}}], "sink": {"description": "org.apache.spark.sql.execution.streaming.ConsoleTable$@78e11086", "numOutputRows": 111}}
+PROGRESS {"query": "console_triage", "id": "8a7687f6-adcf-4457-a076-f6a11967f836", "runId": "3a827d93-ea17-450e-9031-245b40178c70", "name": "console_triage", "timestamp": "2026-12-13T18:47:39.110Z", "batchId": 1, "numInputRows": 346, "inputRowsPerSecond": 14.162334738651712, "processedRowsPerSecond": 106.03738890591481, "durationMs": {"addBatch": 2763, "commitOffsets": 167, "getBatch": 2, "latestOffset": 16, "queryPlanning": 112, "triggerExecution": 3263, "walCommit": 200}, "stateOperators": [{"operatorName": "stateStoreSave", "numRowsTotal": 20, "numRowsUpdated": 19, "allUpdatesTimeMs": 403, "numRowsRemoved": 0, "allRemovalsTimeMs": 0, "commitTimeMs": 1592, "memoryUsedBytes": 7976, "numRowsDroppedByWatermark": 0, "numShufflePartitions": 4, "numStateStoreInstances": 4, "customMetrics": {"loadedMapCacheHitCount": 8, "loadedMapCacheMissCount": 0, "stateOnCurrentVersionSizeBytes": 4640}}], "sources": [{"description": "KafkaV2[Subscribe[urgences]]", "startOffset": {"urgences": {"2": 79, "1": 94, "0": 75}}, "endOffset": {"urgences": {"2": 185, "1": 198, "0": 211}}, "latestOffset": {"urgences": {"2": 185, "1": 198, "0": 211}}, "numInputRows": 346, "inputRowsPerSecond": 14.162334738651712, "processedRowsPerSecond": 106.03738890591481, "metrics": {"avgOffsetsBehindLatest": "0.0", "maxOffsetsBehindLatest": "0", "minOffsetsBehindLatest": "0"}}], "sink": {"description": "org.apache.spark.sql.execution.streaming.ConsoleTable$@78e11086", "numOutputRows": 20}}
+[Stage 9:=======================================>                   (2 + 1) / 3]                                                                                PROGRESS {"query": "bronze_raw", "id": "1b43c739-6ace-4e4e-8737-eb87ac9b3e06", "runId": "6c2bfe56-75f3-4945-ad4f-35d42cf1e8e2", "name": "bronze_raw", "timestamp": "2026-12-13T18:47:40.000Z", "batchId": 2, "numInputRows": 93, "inputRowsPerSecond": 19.57894736842105, "processedRowsPerSecond": 26.99564586357039, "durationMs": {"addBatch": 2943, "commitOffsets": 160, "getBatch": 1, "latestOffset": 35, "queryPlanning": 29, "triggerExecution": 3444, "walCommit": 270}, "stateOperators": [], "sources": [{"description": "KafkaV2[Subscribe[urgences]]", "startOffset": {"urgences": {"2": 165, "1": 174, "0": 180}}, "endOffset": {"urgences": {"2": 193, "1": 200, "0": 219}}, "latestOffset": {"urgences": {"2": 193, "1": 200, "0": 219}}, "numInputRows": 93, "inputRowsPerSecond": 19.57894736842105, "processedRowsPerSecond": 26.99564586357039, "metrics": {"avgOffsetsBehindLatest": "0.0", "maxOffsetsBehindLatest": "0", "minOffsetsBehindLatest": "0"}}], "sink": {"description": "FileSink[s3a://lake/bronze/urgences_raw/]", "numOutputRows": -1}}
+[Stage 11:=============================>                            (2 + 2) / 4]                                                                                -------------------------------------------
+Batch: 2
+-------------------------------------------
++----------+--------+-----+
+|city      |priority|count|
++----------+--------+-----+
+|Rabat     |1       |1    |
+|Casablanca|5       |5    |
+|Tanger    |2       |6    |
+|Rabat     |4       |21   |
+|Tanger    |5       |12   |
+|Tanger    |3       |26   |
+|Rabat     |5       |11   |
+|Rabat     |2       |10   |
++----------+--------+-----+
+only showing top 8 rows
+
+PROGRESS {"query": "console_triage", "id": "8a7687f6-adcf-4457-a076-f6a11967f836", "runId": "3a827d93-ea17-450e-9031-245b40178c70", "name": "console_triage", "timestamp": "2026-12-13T18:47:42.375Z", "batchId": 2, "numInputRows": 53, "inputRowsPerSecond": 16.232771822358345, "processedRowsPerSecond": 24.835988753514528, "durationMs": {"addBatch": 1614, "commitOffsets": 153, "getBatch": 1, "latestOffset": 12, "queryPlanning": 112, "triggerExecution": 2134, "walCommit": 241}, "stateOperators": [{"operatorName": "stateStoreSave", "numRowsTotal": 20, "numRowsUpdated": 11, "allUpdatesTimeMs": 218, "numRowsRemoved": 0, "allRemovalsTimeMs": 0, "commitTimeMs": 703, "memoryUsedBytes": 7704, "numRowsDroppedByWatermark": 0, "numShufflePartitions": 4, "numStateStoreInstances": 4, "customMetrics": {"loadedMapCacheHitCount": 16, "loadedMapCacheMissCount": 0, "stateOnCurrentVersionSizeBytes": 4656}}], "sources": [{"description": "KafkaV2[Subscribe[urgences]]", "startOffset": {"urgences": {"2": 185, "1": 198, "0": 211}}, "endOffset": {"urgences": {"2": 205, "1": 216, "0": 226}}, "latestOffset": {"urgences": {"2": 205, "1": 216, "0": 226}}, "numInputRows": 53, "inputRowsPerSecond": 16.232771822358345, "processedRowsPerSecond": 24.835988753514528, "metrics": {"avgOffsetsBehindLatest": "0.0", "maxOffsetsBehindLatest": "0", "minOffsetsBehindLatest": "0"}}], "sink": {"description": "org.apache.spark.sql.execution.streaming.ConsoleTable$@78e11086", "numOutputRows": 20}}
+-------------------------------------------
+Batch: 3
+-------------------------------------------
++------------------+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+--------+---------+------+-----------------------+
+|key               |value                                                                                                                                                                                                                                                                                      |topic   |partition|offset|kafka_timestamp        |
++------------------+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+--------+---------+------+-----------------------+
+|V-74c88944-0000215|{"visit_id": "V-74c88944-0000215", "patient_id": "P-07909", "facility_id": "F-011", "city": "Rabat", "department": "Médecine générale", "status": "CARE_STARTED", "priority": 2, "wait_minutes": 6, "desk_id": null, "transfer_to": null, "event_time": "2026-12-13T20:18:30.274933Z"}     |urgences|1        |200   |2026-12-13 18:47:40.078|
+|V-74c88944-0000221|{"visit_id": "V-74c88944-0000221", "patient_id": "P-03123", "facility_id": "F-008", "city": "Casablanca", "department": "Pédiatrie", "status": "TRIAGED", "priority": 5, "wait_minutes": null, "desk_id": "T-CAS-05", "transfer_to": null, "event_time": "2026-12-13T20:18:54.274933Z"}    |urgences|1        |201   |2026-12-13 18:47:40.277|
+|V-74c88944-0000231|{"visit_id": "V-74c88944-0000231", "patient_id": "P-01858", "facility_id": "F-040", "city": "Tanger", "department": "Médecine générale", "status": "ARRIVED", "priority": null, "wait_minutes": null, "desk_id": null, "transfer_to": null, "event_time": "2026-12-13T20:18:54.274933Z"}   |urgences|1        |202   |2026-12-13 18:47:40.284|
+|V-74c88944-0000233|{"visit_id": "V-74c88944-0000233", "patient_id": "P-00621", "facility_id": "F-028", "city": "Marrakech", "department": "Traumatologie", "status": "ARRIVED", "priority": null, "wait_minutes": null, "desk_id": null, "transfer_to": null, "event_time": "2026-12-13T20:19:42.274933Z"}    |urgences|1        |203   |2026-12-13 18:47:40.688|
+|V-74c88944-0000234|{"visit_id": "V-74c88944-0000234", "patient_id": "P-01037", "facility_id": "F-028", "city": "Marrakech", "department": "Traumatologie", "status": "ARRIVED", "priority": null, "wait_minutes": null, "desk_id": null, "transfer_to": null, "event_time": "2026-12-13T20:20:06.274933Z"}    |urgences|1        |204   |2026-12-13 18:47:40.878|
+|V-74c88944-0000022|{"visit_id": "V-74c88944-0000022", "patient_id": "P-04574", "facility_id": "F-013", "city": "Rabat", "department": "Pédiatrie", "status": "DISCHARGED", "priority": 3, "wait_minutes": null, "desk_id": null, "transfer_to": null, "event_time": "2026-12-13T20:20:18.274933Z"}            |urgences|1        |205   |2026-12-13 18:47:40.984|
+|V-74c88944-0000233|{"visit_id": "V-74c88944-0000233", "patient_id": "P-00621", "facility_id": "F-028", "city": "Marrakech", "department": "Traumatologie", "status": "TRIAGED", "priority": 4, "wait_minutes": null, "desk_id": "T-MAR-03", "transfer_to": null, "event_time": "2026-12-13T20:20:42.274933Z"} |urgences|1        |206   |2026-12-13 18:47:41.189|
+|V-74c88944-0000021|{"visit_id": "V-74c88944-0000021", "patient_id": "P-01772", "facility_id": "F-027", "city": "Marrakech", "department": "Médecine générale", "status": "DISCHARGED", "priority": 4, "wait_minutes": null, "desk_id": null, "transfer_to": null, "event_time": "2026-12-13T20:20:54.274933Z"}|urgences|1        |207   |2026-12-13 18:47:41.293|
++------------------+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+--------+---------+------+-----------------------+
+only showing top 8 rows
+
+PROGRESS {"query": "console_raw", "id": "00354de5-3faf-4783-8dec-f5bc89b4ce7d", "runId": "5ac6531f-fde7-4fbd-8715-589c6e7cb9a8", "name": "console_raw", "timestamp": "2026-12-13T18:47:50.000Z", "batchId": 3, "numInputRows": 173, "inputRowsPerSecond": 17.3, "processedRowsPerSecond": 216.79197994987467, "durationMs": {"addBatch": 544, "commitOffsets": 119, "getBatch": 1, "latestOffset": 10, "queryPlanning": 18, "triggerExecution": 798, "walCommit": 105}, "stateOperators": [], "sources": [{"description": "KafkaV2[Subscribe[urgences]]", "startOffset": {"urgences": {"2": 193, "1": 200, "0": 219}}, "endOffset": {"urgences": {"2": 247, "1": 271, "0": 267}}, "latestOffset": {"urgences": {"2": 247, "1": 271, "0": 267}}, "numInputRows": 173, "inputRowsPerSecond": 17.3, "processedRowsPerSecond": 216.79197994987467, "metrics": {"avgOffsetsBehindLatest": "0.0", "maxOffsetsBehindLatest": "0", "minOffsetsBehindLatest": "0"}}], "sink": {"description": "org.apache.spark.sql.execution.streaming.ConsoleTable$@78e11086", "numOutputRows": 173}}
+[Stage 15:=============================>                            (2 + 2) / 4]                                                                                -------------------------------------------
+Batch: 3
+-------------------------------------------
++----------+--------+-----+
+|city      |priority|count|
++----------+--------+-----+
+|Rabat     |1       |1    |
+|Casablanca|5       |6    |
+|Tanger    |2       |7    |
+|Rabat     |4       |22   |
+|Tanger    |5       |14   |
+|Tanger    |3       |32   |
+|Rabat     |5       |11   |
+|Rabat     |2       |12   |
++----------+--------+-----+
+only showing top 8 rows
+
+PROGRESS {"query": "bronze_raw", "id": "1b43c739-6ace-4e4e-8737-eb87ac9b3e06", "runId": "6c2bfe56-75f3-4945-ad4f-35d42cf1e8e2", "name": "bronze_raw", "timestamp": "2026-12-13T18:47:50.000Z", "batchId": 3, "numInputRows": 173, "inputRowsPerSecond": 17.3, "processedRowsPerSecond": 116.9709263015551, "durationMs": {"addBatch": 1136, "commitOffsets": 128, "getBatch": 1, "latestOffset": 9, "queryPlanning": 19, "triggerExecution": 1479, "walCommit": 182}, "stateOperators": [], "sources": [{"description": "KafkaV2[Subscribe[urgences]]", "startOffset": {"urgences": {"2": 193, "1": 200, "0": 219}}, "endOffset": {"urgences": {"2": 247, "1": 271, "0": 267}}, "latestOffset": {"urgences": {"2": 247, "1": 271, "0": 267}}, "numInputRows": 173, "inputRowsPerSecond": 17.3, "processedRowsPerSecond": 116.9709263015551, "metrics": {"avgOffsetsBehindLatest": "0.0", "maxOffsetsBehindLatest": "0", "minOffsetsBehindLatest": "0"}}], "sink": {"description": "FileSink[s3a://lake/bronze/urgences_raw/]", "numOutputRows": -1}}
+PROGRESS {"query": "console_triage", "id": "8a7687f6-adcf-4457-a076-f6a11967f836", "runId": "3a827d93-ea17-450e-9031-245b40178c70", "name": "console_triage", "timestamp": "2026-12-13T18:47:50.000Z", "batchId": 3, "numInputRows": 138, "inputRowsPerSecond": 18.098360655737704, "processedRowsPerSecond": 61.88340807174888, "durationMs": {"addBatch": 1932, "commitOffsets": 117, "getBatch": 0, "latestOffset": 9, "queryPlanning": 53, "triggerExecution": 2230, "walCommit": 118}, "stateOperators": [{"operatorName": "stateStoreSave", "numRowsTotal": 20, "numRowsUpdated": 15, "allUpdatesTimeMs": 161, "numRowsRemoved": 0, "allRemovalsTimeMs": 0, "commitTimeMs": 510, "memoryUsedBytes": 8008, "numRowsDroppedByWatermark": 0, "numShufflePartitions": 4, "numStateStoreInstances": 4, "customMetrics": {"loadedMapCacheHitCount": 24, "loadedMapCacheMissCount": 0, "stateOnCurrentVersionSizeBytes": 4656}}], "sources": [{"description": "KafkaV2[Subscribe[urgences]]", "startOffset": {"urgences": {"2": 205, "1": 216, "0": 226}}, "endOffset": {"urgences": {"2": 247, "1": 271, "0": 267}}, "latestOffset": {"urgences": {"2": 247, "1": 271, "0": 267}}, "numInputRows": 138, "inputRowsPerSecond": 18.098360655737704, "processedRowsPerSecond": 61.88340807174888, "metrics": {"avgOffsetsBehindLatest": "0.0", "maxOffsetsBehindLatest": "0", "minOffsetsBehindLatest": "0"}}], "sink": {"description": "org.apache.spark.sql.execution.streaming.ConsoleTable$@78e11086", "numOutputRows": 20}}
+-------------------------------------------
+Batch: 4
+-------------------------------------------
++------------------+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+--------+---------+------+-----------------------+
+|key               |value                                                                                                                                                                                                                                                                                      |topic   |partition|offset|kafka_timestamp        |
++------------------+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+--------+---------+------+-----------------------+
+|V-74c88944-0000280|{"visit_id": "V-74c88944-0000280", "patient_id": "P-03111", "facility_id": "F-040", "city": "Tanger", "department": "Médecine générale", "status": "ARRIVED", "priority": null, "wait_minutes": null, "desk_id": null, "transfer_to": null, "event_time": "2026-12-13T20:38:30.274933Z"}   |urgences|1        |271   |2026-12-13 18:47:50.089|
+|V-74c88944-0000280|{"visit_id": "V-74c88944-0000280", "patient_id": "P-03111", "facility_id": "F-040", "city": "Tanger", "department": "Médecine générale", "status": "TRIAGED", "priority": 3, "wait_minutes": null, "desk_id": "T-TAN-03", "transfer_to": null, "event_time": "2026-12-13T20:39:30.274933Z"}|urgences|1        |272   |2026-12-13 18:47:50.594|
+|V-74c88944-0000283|{"visit_id": "V-74c88944-0000283", "patient_id": "P-08622", "facility_id": "F-007", "city": "Casablanca", "department": "Cardiologie", "status": "ARRIVED", "priority": null, "wait_minutes": null, "desk_id": null, "transfer_to": null, "event_time": "2026-12-13T20:39:42.274933Z"}     |urgences|1        |273   |2026-12-13 18:47:50.678|
+|V-74c88944-0000271|{"visit_id": "V-74c88944-0000271", "patient_id": "P-06386", "facility_id": "F-013", "city": "Rabat", "department": "Médecine générale", "status": "TRIAGED", "priority": 3, "wait_minutes": null, "desk_id": "T-RAB-02", "transfer_to": null, "event_time": "2026-12-13T20:39:54.274933Z"} |urgences|1        |274   |2026-12-13 18:47:50.783|
+|V-74c88944-0000120|{"visit_id": "V-74c88944-0000120", "patient_id": "P-08526", "facility_id": "F-033", "city": "Tanger", "department": "Médecine générale", "status": "DISCHARGED", "priority": 3, "wait_minutes": null, "desk_id": null, "transfer_to": null, "event_time": "2026-12-13T20:40:30.274933Z"}   |urgences|1        |275   |2026-12-13 18:47:51.091|
+|V-74c88944-0000023|{"visit_id": "V-74c88944-0000023", "patient_id": "P-08380", "facility_id": "F-003", "city": "Casablanca", "department": "Traumatologie", "status": "DISCHARGED", "priority": 2, "wait_minutes": null, "desk_id": null, "transfer_to": null, "event_time": "2026-12-13T20:40:42.274933Z"}   |urgences|1        |276   |2026-12-13 18:47:51.177|
+|V-74c88944-0000145|{"visit_id": "V-74c88944-0000145", "patient_id": "P-05891", "facility_id": "F-026", "city": "Marrakech", "department": "Traumatologie", "status": "DISCHARGED", "priority": 3, "wait_minutes": null, "desk_id": null, "transfer_to": null, "event_time": "2026-12-13T20:41:30.274933Z"}    |urgences|1        |277   |2026-12-13 18:47:51.594|
+|V-74c88944-0000198|{"visit_id": "V-74c88944-0000198", "patient_id": "P-02030", "facility_id": "F-013", "city": "Rabat", "department": "Traumatologie", "status": "CARE_STARTED", "priority": 3, "wait_minutes": 36, "desk_id": null, "transfer_to": null, "event_time": "2026-12-13T20:41:42.274933Z"}        |urgences|1        |278   |2026-12-13 18:47:51.682|
++------------------+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+--------+---------+------+-----------------------+
+only showing top 8 rows
+
+PROGRESS {"query": "bronze_raw", "id": "1b43c739-6ace-4e4e-8737-eb87ac9b3e06", "runId": "6c2bfe56-75f3-4945-ad4f-35d42cf1e8e2", "name": "bronze_raw", "timestamp": "2026-12-13T18:48:00.000Z", "batchId": 4, "numInputRows": 159, "inputRowsPerSecond": 15.9, "processedRowsPerSecond": 99.56167814652474, "durationMs": {"addBatch": 1194, "commitOffsets": 186, "getBatch": 1, "latestOffset": 25, "queryPlanning": 35, "triggerExecution": 1597, "walCommit": 151}, "stateOperators": [], "sources": [{"description": "KafkaV2[Subscribe[urgences]]", "startOffset": {"urgences": {"2": 247, "1": 271, "0": 267}}, "endOffset": {"urgences": {"2": 294, "1": 319, "0": 331}}, "latestOffset": {"urgences": {"2": 294, "1": 319, "0": 331}}, "numInputRows": 159, "inputRowsPerSecond": 15.9, "processedRowsPerSecond": 99.56167814652474, "metrics": {"avgOffsetsBehindLatest": "0.0", "maxOffsetsBehindLatest": "0", "minOffsetsBehindLatest": "0"}}], "sink": {"description": "FileSink[s3a://lake/bronze/urgences_raw/]", "numOutputRows": -1}}
+PROGRESS {"query": "console_raw", "id": "00354de5-3faf-4783-8dec-f5bc89b4ce7d", "runId": "5ac6531f-fde7-4fbd-8715-589c6e7cb9a8", "name": "console_raw", "timestamp": "2026-12-13T18:48:00.000Z", "batchId": 4, "numInputRows": 159, "inputRowsPerSecond": 15.9, "processedRowsPerSecond": 140.8325952170062, "durationMs": {"addBatch": 595, "commitOffsets": 317, "getBatch": 1, "latestOffset": 14, "queryPlanning": 43, "triggerExecution": 1129, "walCommit": 156}, "stateOperators": [], "sources": [{"description": "KafkaV2[Subscribe[urgences]]", "startOffset": {"urgences": {"2": 247, "1": 271, "0": 267}}, "endOffset": {"urgences": {"2": 294, "1": 319, "0": 331}}, "latestOffset": {"urgences": {"2": 294, "1": 319, "0": 331}}, "numInputRows": 159, "inputRowsPerSecond": 15.9, "processedRowsPerSecond": 140.8325952170062, "metrics": {"avgOffsetsBehindLatest": "0.0", "maxOffsetsBehindLatest": "0", "minOffsetsBehindLatest": "0"}}], "sink": {"description": "org.apache.spark.sql.execution.streaming.ConsoleTable$@78e11086", "numOutputRows": 159}}
+[Stage 19:>                                                         (0 + 2) / 4][Stage 19:=============================>                            (2 + 2) / 4]                                                                                -------------------------------------------
+Batch: 4
+-------------------------------------------
++----------+--------+-----+
+|city      |priority|count|
++----------+--------+-----+
+|Rabat     |1       |1    |
+|Casablanca|5       |7    |
+|Tanger    |2       |9    |
+|Rabat     |4       |24   |
+|Tanger    |5       |16   |
+|Tanger    |3       |38   |
+|Rabat     |5       |13   |
+|Rabat     |2       |13   |
++----------+--------+-----+
+only showing top 8 rows
+
+PROGRESS {"query": "console_triage", "id": "8a7687f6-adcf-4457-a076-f6a11967f836", "runId": "3a827d93-ea17-450e-9031-245b40178c70", "name": "console_triage", "timestamp": "2026-12-13T18:48:00.000Z", "batchId": 4, "numInputRows": 159, "inputRowsPerSecond": 15.9, "processedRowsPerSecond": 57.566980448950034, "durationMs": {"addBatch": 2349, "commitOffsets": 136, "getBatch": 1, "latestOffset": 14, "queryPlanning": 98, "triggerExecution": 2762, "walCommit": 161}, "stateOperators": [{"operatorName": "stateStoreSave", "numRowsTotal": 20, "numRowsUpdated": 16, "allUpdatesTimeMs": 266, "numRowsRemoved": 0, "allRemovalsTimeMs": 0, "commitTimeMs": 607, "memoryUsedBytes": 8080, "numRowsDroppedByWatermark": 0, "numShufflePartitions": 4, "numStateStoreInstances": 4, "customMetrics": {"loadedMapCacheHitCount": 32, "loadedMapCacheMissCount": 0, "stateOnCurrentVersionSizeBytes": 4656}}], "sources": [{"description": "KafkaV2[Subscribe[urgences]]", "startOffset": {"urgences": {"2": 247, "1": 271, "0": 267}}, "endOffset": {"urgences": {"2": 294, "1": 319, "0": 331}}, "latestOffset": {"urgences": {"2": 294, "1": 319, "0": 331}}, "numInputRows": 159, "inputRowsPerSecond": 15.9, "processedRowsPerSecond": 57.566980448950034, "metrics": {"avgOffsetsBehindLatest": "0.0", "maxOffsetsBehindLatest": "0", "minOffsetsBehindLatest": "0"}}], "sink": {"description": "org.apache.spark.sql.execution.streaming.ConsoleTable$@78e11086", "numOutputRows": 20}}
+-------------------------------------------
+Batch: 5
+-------------------------------------------
++------------------+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+--------+---------+------+-----------------------+
+|key               |value                                                                                                                                                                                                                                                                                      |topic   |partition|offset|kafka_timestamp        |
++------------------+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+--------+---------+------+-----------------------+
+|V-74c88944-0000193|{"visit_id": "V-74c88944-0000193", "patient_id": "P-01098", "facility_id": "F-028", "city": "Marrakech", "department": "Traumatologie", "status": "CARE_STARTED", "priority": 3, "wait_minutes": 55, "desk_id": null, "transfer_to": null, "event_time": "2026-12-13T20:58:42.274933Z"}    |urgences|1        |319   |2026-12-13 18:48:00.184|
+|V-74c88944-0000283|{"visit_id": "V-74c88944-0000283", "patient_id": "P-08622", "facility_id": "F-007", "city": "Casablanca", "department": "Cardiologie", "status": "CARE_STARTED", "priority": 2, "wait_minutes": 19, "desk_id": null, "transfer_to": null, "event_time": "2026-12-13T20:58:42.274933Z"}     |urgences|1        |320   |2026-12-13 18:48:00.189|
+|V-74c88944-0000193|{"visit_id": "V-74c88944-0000193", "patient_id": "P-01098", "facility_id": "F-028", "city": "Marrakech", "department": "Traumatologie", "status": "CARE_STARTED", "priority": 3, "wait_minutes": 55, "desk_id": null, "transfer_to": null, "event_time": "2026-12-13T20:58:42.274933Z"}    |urgences|1        |321   |2026-12-13 18:48:00.202|
+|V-74c88944-0000331|{"visit_id": "V-74c88944-0000331", "patient_id": "P-00177", "facility_id": "F-038", "city": "Tanger", "department": "Médecine générale", "status": "ARRIVED", "priority": null, "wait_minutes": null, "desk_id": null, "transfer_to": null, "event_time": "2026-12-13T20:58:54.274933Z"}   |urgences|1        |322   |2026-12-13 18:48:00.292|
+|V-74c88944-0000195|{"visit_id": "V-74c88944-0000195", "patient_id": "P-06582", "facility_id": "F-031", "city": "Tanger", "department": "Traumatologie", "status": "DISCHARGED", "priority": 1, "wait_minutes": null, "desk_id": null, "transfer_to": null, "event_time": "2026-12-13T20:59:30.274933Z"}       |urgences|1        |323   |2026-12-13 18:48:00.594|
+|V-74c88944-0000166|{"visit_id": "V-74c88944-0000166", "patient_id": "P-06402", "facility_id": "F-006", "city": "Casablanca", "department": "Traumatologie", "status": "DISCHARGED", "priority": 3, "wait_minutes": null, "desk_id": null, "transfer_to": null, "event_time": "2026-12-13T20:59:54.274933Z"}   |urgences|1        |324   |2026-12-13 18:48:00.8  |
+|V-74c88944-0000331|{"visit_id": "V-74c88944-0000331", "patient_id": "P-00177", "facility_id": "F-038", "city": "Tanger", "department": "Médecine générale", "status": "TRIAGED", "priority": 3, "wait_minutes": null, "desk_id": "T-TAN-05", "transfer_to": null, "event_time": "2026-12-13T20:59:54.274933Z"}|urgences|1        |325   |2026-12-13 18:48:00.811|
+|V-74c88944-0000334|{"visit_id": "V-74c88944-0000334", "patient_id": "P-02741", "facility_id": "F-010", "city": "Casablanca", "department": "Cardiologie", "status": "ARRIVED", "priority": null, "wait_minutes": null, "desk_id": null, "transfer_to": null, "event_time": "2026-12-13T21:00:06.274933Z"}     |urgences|1        |326   |2026-12-13 18:48:00.88 |
++------------------+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+--------+---------+------+-----------------------+
+only showing top 8 rows
+
+PROGRESS {"query": "bronze_raw", "id": "1b43c739-6ace-4e4e-8737-eb87ac9b3e06", "runId": "6c2bfe56-75f3-4945-ad4f-35d42cf1e8e2", "name": "bronze_raw", "timestamp": "2026-12-13T18:48:10.000Z", "batchId": 5, "numInputRows": 189, "inputRowsPerSecond": 18.9, "processedRowsPerSecond": 122.64763140817651, "durationMs": {"addBatch": 1146, "commitOffsets": 144, "getBatch": 0, "latestOffset": 10, "queryPlanning": 19, "triggerExecution": 1541, "walCommit": 217}, "stateOperators": [], "sources": [{"description": "KafkaV2[Subscribe[urgences]]", "startOffset": {"urgences": {"2": 294, "1": 319, "0": 331}}, "endOffset": {"urgences": {"2": 365, "1": 378, "0": 390}}, "latestOffset": {"urgences": {"2": 365, "1": 378, "0": 390}}, "numInputRows": 189, "inputRowsPerSecond": 18.9, "processedRowsPerSecond": 122.64763140817651, "metrics": {"avgOffsetsBehindLatest": "0.0", "maxOffsetsBehindLatest": "0", "minOffsetsBehindLatest": "0"}}], "sink": {"description": "FileSink[s3a://lake/bronze/urgences_raw/]", "numOutputRows": -1}}
+PROGRESS {"query": "console_raw", "id": "00354de5-3faf-4783-8dec-f5bc89b4ce7d", "runId": "5ac6531f-fde7-4fbd-8715-589c6e7cb9a8", "name": "console_raw", "timestamp": "2026-12-13T18:48:10.000Z", "batchId": 5, "numInputRows": 189, "inputRowsPerSecond": 18.9, "processedRowsPerSecond": 182.2565091610415, "durationMs": {"addBatch": 571, "commitOffsets": 242, "getBatch": 0, "latestOffset": 10, "queryPlanning": 27, "triggerExecution": 1037, "walCommit": 186}, "stateOperators": [], "sources": [{"description": "KafkaV2[Subscribe[urgences]]", "startOffset": {"urgences": {"2": 294, "1": 319, "0": 331}}, "endOffset": {"urgences": {"2": 365, "1": 378, "0": 390}}, "latestOffset": {"urgences": {"2": 365, "1": 378, "0": 390}}, "numInputRows": 189, "inputRowsPerSecond": 18.9, "processedRowsPerSecond": 182.2565091610415, "metrics": {"avgOffsetsBehindLatest": "0.0", "maxOffsetsBehindLatest": "0", "minOffsetsBehindLatest": "0"}}], "sink": {"description": "org.apache.spark.sql.execution.streaming.ConsoleTable$@78e11086", "numOutputRows": 189}}
+[Stage 23:=============================>                            (2 + 2) / 4]                                                                                -------------------------------------------
+Batch: 5
+-------------------------------------------
++----------+--------+-----+
+|city      |priority|count|
++----------+--------+-----+
+|Rabat     |1       |3    |
+|Casablanca|5       |7    |
+|Tanger    |2       |11   |
+|Rabat     |4       |26   |
+|Tanger    |5       |17   |
+|Tanger    |3       |42   |
+|Rabat     |5       |13   |
+|Rabat     |2       |14   |
++----------+--------+-----+
+only showing top 8 rows
+
+PROGRESS {"query": "console_triage", "id": "8a7687f6-adcf-4457-a076-f6a11967f836", "runId": "3a827d93-ea17-450e-9031-245b40178c70", "name": "console_triage", "timestamp": "2026-12-13T18:48:10.000Z", "batchId": 5, "numInputRows": 189, "inputRowsPerSecond": 18.9, "processedRowsPerSecond": 77.45901639344262, "durationMs": {"addBatch": 2061, "commitOffsets": 103, "getBatch": 1, "latestOffset": 10, "queryPlanning": 96, "triggerExecution": 2440, "walCommit": 168}, "stateOperators": [{"operatorName": "stateStoreSave", "numRowsTotal": 20, "numRowsUpdated": 16, "allUpdatesTimeMs": 199, "numRowsRemoved": 0, "allRemovalsTimeMs": 0, "commitTimeMs": 465, "memoryUsedBytes": 8080, "numRowsDroppedByWatermark": 0, "numShufflePartitions": 4, "numStateStoreInstances": 4, "customMetrics": {"loadedMapCacheHitCount": 40, "loadedMapCacheMissCount": 0, "stateOnCurrentVersionSizeBytes": 4656}}], "sources": [{"description": "KafkaV2[Subscribe[urgences]]", "startOffset": {"urgences": {"2": 294, "1": 319, "0": 331}}, "endOffset": {"urgences": {"2": 365, "1": 378, "0": 390}}, "latestOffset": {"urgences": {"2": 365, "1": 378, "0": 390}}, "numInputRows": 189, "inputRowsPerSecond": 18.9, "processedRowsPerSecond": 77.45901639344262, "metrics": {"avgOffsetsBehindLatest": "0.0", "maxOffsetsBehindLatest": "0", "minOffsetsBehindLatest": "0"}}], "sink": {"description": "org.apache.spark.sql.execution.streaming.ConsoleTable$@78e11086", "numOutputRows": 20}}
+26/12/13 18:48:20 WARN S3ABlockOutputStream: Interrupted object upload
+java.lang.InterruptedException
+	at org.apache.hadoop.thirdparty.com.google.common.util.concurrent.AbstractFuture.get(AbstractFuture.java:541)
+	at org.apache.hadoop.thirdparty.com.google.common.util.concurrent.FluentFuture$TrustedFuture.get(FluentFuture.java:88)
+	at org.apache.hadoop.fs.s3a.S3ABlockOutputStream.putObject(S3ABlockOutputStream.java:570)
+	at org.apache.hadoop.fs.s3a.S3ABlockOutputStream.close(S3ABlockOutputStream.java:392)
+	at org.apache.hadoop.fs.FSDataOutputStream$PositionCache.close(FSDataOutputStream.java:77)
+	at org.apache.hadoop.fs.FSDataOutputStream.close(FSDataOutputStream.java:106)
+	at org.apache.spark.sql.execution.streaming.CheckpointFileManager$RenameBasedFSDataOutputStream.close(CheckpointFileManager.scala:152)
+	at org.apache.spark.sql.execution.streaming.HDFSMetadataLog.write(HDFSMetadataLog.scala:204)
+	at org.apache.spark.sql.execution.streaming.HDFSMetadataLog.addNewBatchByStream(HDFSMetadataLog.scala:237)
+	at org.apache.spark.sql.execution.streaming.HDFSMetadataLog.add(HDFSMetadataLog.scala:130)
+	at org.apache.spark.sql.execution.streaming.MicroBatchExecution.markMicroBatchStart(MicroBatchExecution.scala:764)
+	at org.apache.spark.sql.execution.streaming.MicroBatchExecution.$anonfun$constructNextBatch$13(MicroBatchExecution.scala:536)
+	at scala.runtime.java8.JFunction0$mcV$sp.apply(JFunction0$mcV$sp.java:23)
+	at org.apache.spark.sql.execution.streaming.ProgressReporter.reportTimeTaken(ProgressReporter.scala:427)
+	at org.apache.spark.sql.execution.streaming.ProgressReporter.reportTimeTaken$(ProgressReporter.scala:425)
+	at org.apache.spark.sql.execution.streaming.StreamExecution.reportTimeTaken(StreamExecution.scala:67)
+	at org.apache.spark.sql.execution.streaming.MicroBatchExecution.$anonfun$constructNextBatch$1(MicroBatchExecution.scala:535)
+	at scala.runtime.java8.JFunction0$mcZ$sp.apply(JFunction0$mcZ$sp.java:23)
+	at org.apache.spark.sql.execution.streaming.MicroBatchExecution.withProgressLocked(MicroBatchExecution.scala:810)
+	at org.apache.spark.sql.execution.streaming.MicroBatchExecution.constructNextBatch(MicroBatchExecution.scala:475)
+	at org.apache.spark.sql.execution.streaming.MicroBatchExecution.$anonfun$runActivatedStream$2(MicroBatchExecution.scala:268)
+	at scala.runtime.java8.JFunction0$mcV$sp.apply(JFunction0$mcV$sp.java:23)
+	at org.apache.spark.sql.execution.streaming.ProgressReporter.reportTimeTaken(ProgressReporter.scala:427)
+	at org.apache.spark.sql.execution.streaming.ProgressReporter.reportTimeTaken$(ProgressReporter.scala:425)
+	at org.apache.spark.sql.execution.streaming.StreamExecution.reportTimeTaken(StreamExecution.scala:67)
+	at org.apache.spark.sql.execution.streaming.MicroBatchExecution.$anonfun$runActivatedStream$1(MicroBatchExecution.scala:249)
+	at org.apache.spark.sql.execution.streaming.ProcessingTimeExecutor.execute(TriggerExecutor.scala:67)
+	at org.apache.spark.sql.execution.streaming.MicroBatchExecution.runActivatedStream(MicroBatchExecution.scala:239)
+	at org.apache.spark.sql.execution.streaming.StreamExecution.$anonfun$runStream$1(StreamExecution.scala:311)
+	at scala.runtime.java8.JFunction0$mcV$sp.apply(JFunction0$mcV$sp.java:23)
+	at org.apache.spark.sql.SparkSession.withActive(SparkSession.scala:900)
+	at org.apache.spark.sql.execution.streaming.StreamExecution.org$apache$spark$sql$execution$streaming$StreamExecution$$runStream(StreamExecution.scala:289)
+	at org.apache.spark.sql.execution.streaming.StreamExecution$$anon$1.$anonfun$run$1(StreamExecution.scala:211)
+	at scala.runtime.java8.JFunction0$mcV$sp.apply(JFunction0$mcV$sp.java:23)
+	at org.apache.spark.JobArtifactSet$.withActiveJobArtifactState(JobArtifactSet.scala:94)
+	at org.apache.spark.sql.execution.streaming.StreamExecution$$anon$1.run(StreamExecution.scala:211)
+26/12/13 18:48:20 WARN S3ABlockOutputStream: Interrupted object upload
+java.lang.InterruptedException
+	at org.apache.hadoop.thirdparty.com.google.common.util.concurrent.AbstractFuture.get(AbstractFuture.java:541)
+	at org.apache.hadoop.thirdparty.com.google.common.util.concurrent.FluentFuture$TrustedFuture.get(FluentFuture.java:88)
+	at org.apache.hadoop.fs.s3a.S3ABlockOutputStream.putObject(S3ABlockOutputStream.java:570)
+	at org.apache.hadoop.fs.s3a.S3ABlockOutputStream.close(S3ABlockOutputStream.java:392)
+	at org.apache.hadoop.fs.FSDataOutputStream$PositionCache.close(FSDataOutputStream.java:77)
+	at org.apache.hadoop.fs.FSDataOutputStream.close(FSDataOutputStream.java:106)
+	at org.apache.spark.sql.execution.streaming.CheckpointFileManager$RenameBasedFSDataOutputStream.close(CheckpointFileManager.scala:152)
+	at org.apache.spark.sql.execution.streaming.HDFSMetadataLog.write(HDFSMetadataLog.scala:204)
+	at org.apache.spark.sql.execution.streaming.HDFSMetadataLog.addNewBatchByStream(HDFSMetadataLog.scala:237)
+	at org.apache.spark.sql.execution.streaming.HDFSMetadataLog.add(HDFSMetadataLog.scala:130)
+	at org.apache.spark.sql.execution.streaming.MicroBatchExecution.markMicroBatchStart(MicroBatchExecution.scala:764)
+	at org.apache.spark.sql.execution.streaming.MicroBatchExecution.$anonfun$constructNextBatch$13(MicroBatchExecution.scala:536)
+	at scala.runtime.java8.JFunction0$mcV$sp.apply(JFunction0$mcV$sp.java:23)
+	at org.apache.spark.sql.execution.streaming.ProgressReporter.reportTimeTaken(ProgressReporter.scala:427)
+	at org.apache.spark.sql.execution.streaming.ProgressReporter.reportTimeTaken$(ProgressReporter.scala:425)
+	at org.apache.spark.sql.execution.streaming.StreamExecution.reportTimeTaken(StreamExecution.scala:67)
+	at org.apache.spark.sql.execution.streaming.MicroBatchExecution.$anonfun$constructNextBatch$1(MicroBatchExecution.scala:535)
+	at scala.runtime.java8.JFunction0$mcZ$sp.apply(JFunction0$mcZ$sp.java:23)
+	at org.apache.spark.sql.execution.streaming.MicroBatchExecution.withProgressLocked(MicroBatchExecution.scala:810)
+	at org.apache.spark.sql.execution.streaming.MicroBatchExecution.constructNextBatch(MicroBatchExecution.scala:475)
+	at org.apache.spark.sql.execution.streaming.MicroBatchExecution.$anonfun$runActivatedStream$2(MicroBatchExecution.scala:268)
+	at scala.runtime.java8.JFunction0$mcV$sp.apply(JFunction0$mcV$sp.java:23)
+	at org.apache.spark.sql.execution.streaming.ProgressReporter.reportTimeTaken(ProgressReporter.scala:427)
+	at org.apache.spark.sql.execution.streaming.ProgressReporter.reportTimeTaken$(ProgressReporter.scala:425)
+	at org.apache.spark.sql.execution.streaming.StreamExecution.reportTimeTaken(StreamExecution.scala:67)
+	at org.apache.spark.sql.execution.streaming.MicroBatchExecution.$anonfun$runActivatedStream$1(MicroBatchExecution.scala:249)
+	at org.apache.spark.sql.execution.streaming.ProcessingTimeExecutor.execute(TriggerExecutor.scala:67)
+	at org.apache.spark.sql.execution.streaming.MicroBatchExecution.runActivatedStream(MicroBatchExecution.scala:239)
+	at org.apache.spark.sql.execution.streaming.StreamExecution.$anonfun$runStream$1(StreamExecution.scala:311)
+	at scala.runtime.java8.JFunction0$mcV$sp.apply(JFunction0$mcV$sp.java:23)
+	at org.apache.spark.sql.SparkSession.withActive(SparkSession.scala:900)
+	at org.apache.spark.sql.execution.streaming.StreamExecution.org$apache$spark$sql$execution$streaming$StreamExecution$$runStream(StreamExecution.scala:289)
+	at org.apache.spark.sql.execution.streaming.StreamExecution$$anon$1.$anonfun$run$1(StreamExecution.scala:211)
+	at scala.runtime.java8.JFunction0$mcV$sp.apply(JFunction0$mcV$sp.java:23)
+	at org.apache.spark.JobArtifactSet$.withActiveJobArtifactState(JobArtifactSet.scala:94)
+	at org.apache.spark.sql.execution.streaming.StreamExecution$$anon$1.run(StreamExecution.scala:211)

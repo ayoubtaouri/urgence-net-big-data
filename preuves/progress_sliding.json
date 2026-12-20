@@ -1,0 +1,127 @@
+[
+  {
+    "query": "gold_sliding",
+    "id": "54602a5e-dace-44aa-a585-953a0b1b395c",
+    "runId": "28390c49-7aaf-4d06-a3d8-4a9995c464ca",
+    "name": "gold_sliding",
+    "timestamp": "2026-12-13T19:01:05.121Z",
+    "batchId": 0,
+    "numInputRows": 9028,
+    "inputRowsPerSecond": 0.0,
+    "processedRowsPerSecond": 378.7548246350059,
+    "durationMs": {
+      "addBatch": 13397,
+      "commitOffsets": 118,
+      "getBatch": 8913,
+      "latestOffset": 182,
+      "queryPlanning": 1041,
+      "triggerExecution": 23836,
+      "walCommit": 127
+    },
+    "eventTime": {
+      "avg": "2026-12-14T02:44:53.930Z",
+      "max": "2026-12-14T10:40:42.274Z",
+      "min": "2026-12-13T18:48:18.274Z",
+      "watermark": "1970-01-01T00:00:00.000Z"
+    },
+    "stateOperators": [
+      {
+        "operatorName": "stateStoreSave",
+        "numRowsTotal": 3548,
+        "numRowsUpdated": 3548,
+        "allUpdatesTimeMs": 411,
+        "numRowsRemoved": 0,
+        "allRemovalsTimeMs": 529,
+        "commitTimeMs": 528,
+        "memoryUsedBytes": 830448,
+        "numRowsDroppedByWatermark": 0,
+        "numShufflePartitions": 4,
+        "numStateStoreInstances": 4,
+        "customMetrics": {
+          "loadedMapCacheHitCount": 0,
+          "loadedMapCacheMissCount": 0,
+          "stateOnCurrentVersionSizeBytes": 829872
+        }
+      }
+    ],
+    "sources": [
+      {
+        "description": "FileStreamSource[s3a://lake/silver/urgences_clean]",
+        "startOffset": null,
+        "endOffset": {
+          "logOffset": 0
+        },
+        "latestOffset": null,
+        "numInputRows": 9028,
+        "inputRowsPerSecond": 0.0,
+        "processedRowsPerSecond": 378.7548246350059
+      }
+    ],
+    "sink": {
+      "description": "FileSink[s3a://lake/gold/priority_sliding/]",
+      "numOutputRows": -1
+    }
+  },
+  {
+    "query": "gold_sliding",
+    "id": "54602a5e-dace-44aa-a585-953a0b1b395c",
+    "runId": "28390c49-7aaf-4d06-a3d8-4a9995c464ca",
+    "name": "gold_sliding",
+    "timestamp": "2026-12-13T19:01:28.986Z",
+    "batchId": 1,
+    "numInputRows": 0,
+    "inputRowsPerSecond": 0.0,
+    "processedRowsPerSecond": 0.0,
+    "durationMs": {
+      "addBatch": 2159,
+      "commitOffsets": 103,
+      "getBatch": 0,
+      "latestOffset": 1,
+      "queryPlanning": 104,
+      "triggerExecution": 2509,
+      "walCommit": 128
+    },
+    "eventTime": {
+      "watermark": "2026-12-14T10:30:42.274Z"
+    },
+    "stateOperators": [
+      {
+        "operatorName": "stateStoreSave",
+        "numRowsTotal": 50,
+        "numRowsUpdated": 0,
+        "allUpdatesTimeMs": 51,
+        "numRowsRemoved": 3498,
+        "allRemovalsTimeMs": 311,
+        "commitTimeMs": 353,
+        "memoryUsedBytes": 908000,
+        "numRowsDroppedByWatermark": 0,
+        "numShufflePartitions": 4,
+        "numStateStoreInstances": 4,
+        "customMetrics": {
+          "loadedMapCacheHitCount": 8,
+          "loadedMapCacheMissCount": 0,
+          "stateOnCurrentVersionSizeBytes": 77296
+        }
+      }
+    ],
+    "sources": [
+      {
+        "description": "FileStreamSource[s3a://lake/silver/urgences_clean]",
+        "startOffset": {
+          "logOffset": 0
+        },
+        "endOffset": {
+          "logOffset": 0
+        },
+        "latestOffset": null,
+        "numInputRows": 0,
+        "inputRowsPerSecond": 0.0,
+        "processedRowsPerSecond": 0.0
+      }
+    ],
+    "sink": {
+      "description": "FileSink[s3a://lake/gold/priority_sliding/]",
+      "numOutputRows": -1
+    }
+  }
+]

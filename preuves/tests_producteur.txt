@@ -1,0 +1,7 @@
+test_original_batch_reproduced (test_producer.ProducerTests.test_original_batch_reproduced) ... ok
+test_streaming_visits_consistent (test_producer.ProducerTests.test_streaming_visits_consistent) ... ok
+
+----------------------------------------------------------------------
+Ran 2 tests in 1.479s
+
+OK

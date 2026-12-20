@@ -1,0 +1,9 @@
+{
+  "watermark": "2026-12-14T10:31:06.274Z",
+  "expected_closed_windows": 3161,
+  "actual_windows": 3161,
+  "missing": 0,
+  "extra": 0,
+  "duplicate_keys": 0,
+  "note": "Comparaison des fenêtres fermées uniquement ; fenêtres récentes encore dans l’état Spark."
+}

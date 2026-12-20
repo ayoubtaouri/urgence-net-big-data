@@ -1,0 +1,72 @@
+[
+  {
+    "id": "F-035",
+    "hospital_group": "GHT-Nord",
+    "inDegree": 26,
+    "outDegree": 29,
+    "degree": 55
+  },
+  {
+    "id": "F-037",
+    "hospital_group": "GHT-Nord",
+    "inDegree": 26,
+    "outDegree": 25,
+    "degree": 51
+  },
+  {
+    "id": "F-038",
+    "hospital_group": "GHT-Nord",
+    "inDegree": 23,
+    "outDegree": 26,
+    "degree": 49
+  },
+  {
+    "id": "F-033",
+    "hospital_group": "GHT-Nord",
+    "inDegree": 26,
+    "outDegree": 22,
+    "degree": 48
+  },
+  {
+    "id": "F-034",
+    "hospital_group": "GHT-Nord",
+    "inDegree": 25,
+    "outDegree": 22,
+    "degree": 47
+  },
+  {
+    "id": "F-039",
+    "hospital_group": "GHT-Nord",
+    "inDegree": 21,
+    "outDegree": 26,
+    "degree": 47
+  },
+  {
+    "id": "F-031",
+    "hospital_group": "GHT-Nord",
+    "inDegree": 21,
+    "outDegree": 25,
+    "degree": 46
+  },
+  {
+    "id": "F-040",
+    "hospital_group": "GHT-Nord",
+    "inDegree": 27,
+    "outDegree": 18,
+    "degree": 45
+  },
+  {
+    "id": "F-036",
+    "hospital_group": "GHT-Nord",
+    "inDegree": 17,
+    "outDegree": 24,
+    "degree": 41
+  },
+  {
+    "id": "F-032",
+    "hospital_group": "GHT-Nord",
+    "inDegree": 21,
+    "outDegree": 16,
+    "degree": 37
+  }
+]

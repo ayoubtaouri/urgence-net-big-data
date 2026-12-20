@@ -1,0 +1,182 @@
+[
+  {
+    "id": "F-015",
+    "hospital_group": "GHT-Atlantique",
+    "inDegree": 49,
+    "outDegree": 25,
+    "degree": 74,
+    "received_share": 0.07195301027900147,
+    "high_share": false
+  },
+  {
+    "id": "F-019",
+    "hospital_group": "GHT-Atlantique",
+    "inDegree": 46,
+    "outDegree": 40,
+    "degree": 86,
+    "received_share": 0.06754772393538913,
+    "high_share": false
+  },
+  {
+    "id": "F-001",
+    "hospital_group": "GHT-Atlantique",
+    "inDegree": 39,
+    "outDegree": 29,
+    "degree": 68,
+    "received_share": 0.05726872246696035,
+    "high_share": false
+  },
+  {
+    "id": "F-003",
+    "hospital_group": "GHT-Atlantique",
+    "inDegree": 36,
+    "outDegree": 21,
+    "degree": 57,
+    "received_share": 0.05286343612334802,
+    "high_share": false
+  },
+  {
+    "id": "F-004",
+    "hospital_group": "GHT-Atlantique",
+    "inDegree": 36,
+    "outDegree": 29,
+    "degree": 65,
+    "received_share": 0.05286343612334802,
+    "high_share": false
+  },
+  {
+    "id": "F-005",
+    "hospital_group": "GHT-Atlantique",
+    "inDegree": 36,
+    "outDegree": 34,
+    "degree": 70,
+    "received_share": 0.05286343612334802,
+    "high_share": false
+  },
+  {
+    "id": "F-009",
+    "hospital_group": "GHT-Atlantique",
+    "inDegree": 36,
+    "outDegree": 33,
+    "degree": 69,
+    "received_share": 0.05286343612334802,
+    "high_share": false
+  },
+  {
+    "id": "F-011",
+    "hospital_group": "GHT-Atlantique",
+    "inDegree": 35,
+    "outDegree": 32,
+    "degree": 67,
+    "received_share": 0.0513950073421439,
+    "high_share": false
+  },
+  {
+    "id": "F-008",
+    "hospital_group": "GHT-Atlantique",
+    "inDegree": 34,
+    "outDegree": 38,
+    "degree": 72,
+    "received_share": 0.049926578560939794,
+    "high_share": false
+  },
+  {
+    "id": "F-007",
+    "hospital_group": "GHT-Atlantique",
+    "inDegree": 34,
+    "outDegree": 34,
+    "degree": 68,
+    "received_share": 0.049926578560939794,
+    "high_share": false
+  },
+  {
+    "id": "F-014",
+    "hospital_group": "GHT-Atlantique",
+    "inDegree": 33,
+    "outDegree": 29,
+    "degree": 62,
+    "received_share": 0.048458149779735685,
+    "high_share": false
+  },
+  {
+    "id": "F-002",
+    "hospital_group": "GHT-Atlantique",
+    "inDegree": 32,
+    "outDegree": 41,
+    "degree": 73,
+    "received_share": 0.04698972099853157,
+    "high_share": false
+  },
+  {
+    "id": "F-013",
+    "hospital_group": "GHT-Atlantique",
+    "inDegree": 32,
+    "outDegree": 34,
+    "degree": 66,
+    "received_share": 0.04698972099853157,
+    "high_share": false
+  },
+  {
+    "id": "F-010",
+    "hospital_group": "GHT-Atlantique",
+    "inDegree": 31,
+    "outDegree": 33,
+    "degree": 64,
+    "received_share": 0.04552129221732746,
+    "high_share": false
+  },
+  {
+    "id": "F-006",
+    "hospital_group": "GHT-Atlantique",
+    "inDegree": 30,
+    "outDegree": 36,
+    "degree": 66,
+    "received_share": 0.04405286343612335,
+    "high_share": false
+  },
+  {
+    "id": "F-020",
+    "hospital_group": "GHT-Atlantique",
+    "inDegree": 30,
+    "outDegree": 41,
+    "degree": 71,
+    "received_share": 0.04405286343612335,
+    "high_share": false
+  },
+  {
+    "id": "F-017",
+    "hospital_group": "GHT-Atlantique",
+    "inDegree": 29,
+    "outDegree": 39,
+    "degree": 68,
+    "received_share": 0.042584434654919234,
+    "high_share": false
+  },
+  {
+    "id": "F-012",
+    "hospital_group": "GHT-Atlantique",
+    "inDegree": 29,
+    "outDegree": 38,
+    "degree": 67,
+    "received_share": 0.042584434654919234,
+    "high_share": false
+  },
+  {
+    "id": "F-016",
+    "hospital_group": "GHT-Atlantique",
+    "inDegree": 28,
+    "outDegree": 40,
+    "degree": 68,
+    "received_share": 0.041116005873715125,
+    "high_share": false
+  },
+  {
+    "id": "F-018",
+    "hospital_group": "GHT-Atlantique",
+    "inDegree": 26,
+    "outDegree": 35,
+    "degree": 61,
+    "received_share": 0.0381791483113069,
+    "high_share": false
+  }
+]

@@ -1,0 +1,67 @@
+https://repo.maven.apache.org/maven2 added as a remote repository with the name: repo-1
+:: loading settings :: url = jar:file:/usr/local/lib/python3.11/site-packages/pyspark/jars/ivy-2.5.1.jar!/org/apache/ivy/core/settings/ivysettings.xml
+Ivy Default Cache set to: /root/.ivy2/cache
+The jars for the packages stored in: /root/.ivy2/jars
+org.apache.hadoop#hadoop-aws added as a dependency
+org.apache.spark#spark-sql-kafka-0-10_2.12 added as a dependency
+io.delta#delta-spark_2.12 added as a dependency
+io.graphframes#graphframes-spark3_2.12 added as a dependency
+:: resolving dependencies :: org.apache.spark#spark-submit-parent-114379e9-cbb2-442b-b0f3-10dc8dda403a;1.0
+	confs: [default]
+	found org.apache.hadoop#hadoop-aws;3.3.4 in central
+	found com.amazonaws#aws-java-sdk-bundle;1.12.262 in central
+	found org.wildfly.openssl#wildfly-openssl;1.0.7.Final in central
+	found org.apache.spark#spark-sql-kafka-0-10_2.12;3.5.3 in central
+	found org.apache.spark#spark-token-provider-kafka-0-10_2.12;3.5.3 in central
+	found org.apache.kafka#kafka-clients;3.4.1 in central
+	found org.lz4#lz4-java;1.8.0 in central
+	found org.xerial.snappy#snappy-java;1.1.10.5 in central
+	found org.slf4j#slf4j-api;2.0.7 in central
+	found org.apache.hadoop#hadoop-client-runtime;3.3.4 in central
+	found org.apache.hadoop#hadoop-client-api;3.3.4 in central
+	found commons-logging#commons-logging;1.1.3 in central
+	found com.google.code.findbugs#jsr305;3.0.0 in central
+	found org.apache.commons#commons-pool2;2.11.1 in central
+	found io.delta#delta-spark_2.12;3.2.0 in central
+	found io.delta#delta-storage;3.2.0 in central
+	found org.antlr#antlr4-runtime;4.9.3 in central
+	found io.graphframes#graphframes-spark3_2.12;0.9.3 in central
+:: resolution report :: resolve 1097ms :: artifacts dl 44ms
+	:: modules in use:
+	com.amazonaws#aws-java-sdk-bundle;1.12.262 from central in [default]
+	com.google.code.findbugs#jsr305;3.0.0 from central in [default]
+	commons-logging#commons-logging;1.1.3 from central in [default]
+	io.delta#delta-spark_2.12;3.2.0 from central in [default]
+	io.delta#delta-storage;3.2.0 from central in [default]
+	io.graphframes#graphframes-spark3_2.12;0.9.3 from central in [default]
+	org.antlr#antlr4-runtime;4.9.3 from central in [default]
+	org.apache.commons#commons-pool2;2.11.1 from central in [default]
+	org.apache.hadoop#hadoop-aws;3.3.4 from central in [default]
+	org.apache.hadoop#hadoop-client-api;3.3.4 from central in [default]
+	org.apache.hadoop#hadoop-client-runtime;3.3.4 from central in [default]
+	org.apache.kafka#kafka-clients;3.4.1 from central in [default]
+	org.apache.spark#spark-sql-kafka-0-10_2.12;3.5.3 from central in [default]
+	org.apache.spark#spark-token-provider-kafka-0-10_2.12;3.5.3 from central in [default]
+	org.lz4#lz4-java;1.8.0 from central in [default]
+	org.slf4j#slf4j-api;2.0.7 from central in [default]
+	org.wildfly.openssl#wildfly-openssl;1.0.7.Final from central in [default]
+	org.xerial.snappy#snappy-java;1.1.10.5 from central in [default]
+	---------------------------------------------------------------------
+	|                  |            modules            ||   artifacts   |
+	|       conf       | number| search|dwnlded|evicted|| number|dwnlded|
+	---------------------------------------------------------------------
+	|      default     |   18  |   0   |   0   |   0   ||   18  |   0   |
+	---------------------------------------------------------------------
+:: retrieving :: org.apache.spark#spark-submit-parent-114379e9-cbb2-442b-b0f3-10dc8dda403a
+	confs: [default]
+	0 artifacts copied, 18 already retrieved (0kB/19ms)
+26/12/13 18:55:46 WARN NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+Setting default log level to "WARN".
+To adjust logging level use sc.setLogLevel(newLevel). For SparkR, use setLogLevel(newLevel).
+26/12/13 18:55:52 WARN MetricsConfig: Cannot locate configuration: tried hadoop-metrics2-s3a-file-system.properties,hadoop-metrics2.properties
+{"spark": "3.5.3", "scala": "2.12.18", "master": "spark://spark-master:7077", "app": "UrgenceNet-silver", "parallelism": 2}
+26/12/13 18:56:01 WARN ResolveWriteToStream: spark.sql.adaptive.enabled is not supported in streaming DataFrames/Datasets and will be disabled.
+26/12/13 18:56:03 WARN AdminClientConfig: These configurations '[key.deserializer, value.deserializer, enable.auto.commit, max.poll.records, auto.offset.reset]' were supplied but are not used yet.
+[Stage 0:>                                                          (0 + 1) / 1]                                                                                [Stage 1:>                                                          (0 + 2) / 3][Stage 1:===================>                                       (1 + 2) / 3][Stage 1:=======================================>                   (2 + 1) / 3][Stage 2:>                                                          (0 + 2) / 4][Stage 2:==============>                                            (1 + 2) / 4][Stage 2:=============================>                             (2 + 2) / 4][Stage 2:============================================>              (3 + 1) / 4]                                                                                PROGRESS {"query": "silver_clean", "id": "ed5f95fe-0e94-4d57-982b-8fa57bc46f91", "runId": "a2821981-5f80-46ad-8b7a-7c73562912fc", "name": "silver_clean", "timestamp": "2026-12-13T18:56:04.302Z", "batchId": 10, "numInputRows": 205, "inputRowsPerSecond": 0.0, "processedRowsPerSecond": 12.175565718358378, "durationMs": {"addBatch": 14031, "commitOffsets": 144, "getBatch": 14, "queryPlanning": 2249, "triggerExecution": 16836}, "eventTime": {"avg": "2026-12-14T10:28:20.556Z", "max": "2026-12-14T10:38:06.274Z", "min": "2026-12-14T10:12:06.274Z", "watermark": "2026-12-14T10:08:06.274Z"}, "stateOperators": [{"operatorName": "dedupe", "numRowsTotal": 9056, "numRowsUpdated": 203, "allUpdatesTimeMs": 1006, "numRowsRemoved": 0, "allRemovalsTimeMs": 2, "commitTimeMs": 1200, "memoryUsedBytes": 3520672, "numRowsDroppedByWatermark": 0, "numShufflePartitions": 4, "numStateStoreInstances": 4, "customMetrics": {"loadedMapCacheHitCount": 0, "loadedMapCacheMissCount": 4, "numDroppedDuplicateRows": 2, "stateOnCurrentVersionSizeBytes": 1633640}}], "sources": [{"description": "KafkaV2[Subscribe[urgences]]", "startOffset": {"urgences": {"2": 3005, "1": 3075, "0": 2945}}, "endOffset": {"urgences": {"2": 3064, "1": 3159, "0": 3007}}, "latestOffset": null, "numInputRows": 205, "inputRowsPerSecond": 0.0, "processedRowsPerSecond": 12.175565718358378}], "sink": {"description": "FileSink[s3a://lake/silver/urgences_clean/]", "numOutputRows": -1}}
+[Stage 5:>                                                          (0 + 2) / 4][Stage 5:==============>                                            (1 + 2) / 4][Stage 5:=============================>                             (2 + 2) / 4][Stage 5:============================================>              (3 + 1) / 4]                                                                                PROGRESS {"query": "silver_clean", "id": "ed5f95fe-0e94-4d57-982b-8fa57bc46f91", "runId": "a2821981-5f80-46ad-8b7a-7c73562912fc", "name": "silver_clean", "timestamp": "2026-12-13T18:56:21.155Z", "batchId": 11, "numInputRows": 26, "inputRowsPerSecond": 1.5427520322791193, "processedRowsPerSecond": 7.1803369235017955, "durationMs": {"addBatch": 3088, "commitOffsets": 214, "getBatch": 0, "latestOffset": 11, "queryPlanning": 135, "triggerExecution": 3621, "walCommit": 160}, "eventTime": {"avg": "2026-12-14T10:38:48.274Z", "max": "2026-12-14T10:41:06.274Z", "min": "2026-12-14T10:26:42.274Z", "watermark": "2026-12-14T10:28:06.274Z"}, "stateOperators": [{"operatorName": "dedupe", "numRowsTotal": 9082, "numRowsUpdated": 26, "allUpdatesTimeMs": 416, "numRowsRemoved": 0, "allRemovalsTimeMs": 0, "commitTimeMs": 775, "memoryUsedBytes": 1984680, "numRowsDroppedByWatermark": 0, "numShufflePartitions": 4, "numStateStoreInstances": 4, "customMetrics": {"loadedMapCacheHitCount": 4, "loadedMapCacheMissCount": 4, "numDroppedDuplicateRows": 0, "stateOnCurrentVersionSizeBytes": 1633640}}], "sources": [{"description": "KafkaV2[Subscribe[urgences]]", "startOffset": {"urgences": {"2": 3064, "1": 3159, "0": 3007}}, "endOffset": {"urgences": {"2": 3070, "1": 3169, "0": 3017}}, "latestOffset": {"urgences": {"2": 3070, "1": 3169, "0": 3017}}, "numInputRows": 26, "inputRowsPerSecond": 1.5427520322791193, "processedRowsPerSecond": 7.1803369235017955, "metrics": {"avgOffsetsBehindLatest": "0.0", "maxOffsetsBehindLatest": "0", "minOffsetsBehindLatest": "0"}}], "sink": {"description": "FileSink[s3a://lake/silver/urgences_clean/]", "numOutputRows": -1}}
+[Stage 8:>                                                          (0 + 2) / 4][Stage 8:==============>                                            (1 + 2) / 4][Stage 8:=============================>                             (2 + 2) / 4]                                                                                

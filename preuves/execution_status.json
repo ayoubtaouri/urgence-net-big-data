@@ -1,0 +1,266 @@
+{
+  "started_at": "2026-12-13T18:43:24.036192+00:00",
+  "steps": [
+    {
+      "name": "00_initialisation",
+      "command": [
+        "/usr/local/bin/python",
+        "-u",
+        "scripts/bootstrap.py"
+      ],
+      "started_at": "2026-12-13T18:43:24.040280+00:00",
+      "exit_code": 0,
+      "seconds": 1.31
+    },
+    {
+      "name": "01_batch",
+      "command": [
+        "/usr/local/bin/python",
+        "-u",
+        "scripts/batch.py"
+      ],
+      "started_at": "2026-12-13T18:43:25.349450+00:00",
+      "exit_code": 0,
+      "seconds": 133.47
+    },
+    {
+      "name": "04_watermark",
+      "command": [
+        "/usr/local/bin/python",
+        "-u",
+        "scripts/watermark_demo.py"
+      ],
+      "started_at": "2026-12-13T18:45:38.835308+00:00",
+      "exit_code": 0,
+      "seconds": 74.99
+    },
+    {
+      "name": "04_bronze_avant",
+      "command": [
+        "/usr/local/bin/python",
+        "-u",
+        "scripts/streaming.py",
+        "bronze",
+        "--seconds",
+        "65"
+      ],
+      "started_at": "2026-12-13T18:46:53.842120+00:00",
+      "exit_code": 0,
+      "seconds": 87.13
+    },
+    {
+      "name": "05_silver_avant",
+      "command": [
+        "/usr/local/bin/python",
+        "-u",
+        "scripts/streaming.py",
+        "silver",
+        "--seconds",
+        "65"
+      ],
+      "started_at": "2026-12-13T18:48:20.989168+00:00",
+      "exit_code": 0,
+      "seconds": 98.31
+    },
+    {
+      "name": "04_bronze_reprise",
+      "command": [
+        "/usr/local/bin/python",
+        "-u",
+        "scripts/streaming.py",
+        "bronze",
+        "--seconds",
+        "65"
+      ],
+      "started_at": "2026-12-13T18:52:00.213042+00:00",
+      "exit_code": 0,
+      "seconds": 84.81
+    },
+    {
+      "name": "05_silver_reprise",
+      "command": [
+        "/usr/local/bin/python",
+        "-u",
+        "scripts/streaming.py",
+        "silver",
+        "--seconds",
+        "65"
+      ],
+      "started_at": "2026-12-13T18:53:25.029200+00:00",
+      "exit_code": 0,
+      "seconds": 86.43
+    },
+    {
+      "name": "04_bronze_drain",
+      "command": [
+        "/usr/local/bin/python",
+        "-u",
+        "scripts/streaming.py",
+        "bronze",
+        "--available-now"
+      ],
+      "started_at": "2026-12-13T18:54:51.735370+00:00",
+      "exit_code": 0,
+      "seconds": 50.49
+    },
+    {
+      "name": "05_silver_drain",
+      "command": [
+        "/usr/local/bin/python",
+        "-u",
+        "scripts/streaming.py",
+        "silver",
+        "--available-now"
+      ],
+      "started_at": "2026-12-13T18:55:42.233755+00:00",
+      "exit_code": 0,
+      "seconds": 46.37
+    },
+    {
+      "name": "05_audit",
+      "command": [
+        "/usr/local/bin/python",
+        "-u",
+        "scripts/verify.py",
+        "--label",
+        "reprise"
+      ],
+      "started_at": "2026-12-13T18:56:29.025004+00:00",
+      "exit_code": 1,
+      "seconds": 59.44
+    },
+    {
+      "name": "05_audit",
+      "command": [
+        "/usr/local/bin/python",
+        "-u",
+        "scripts/verify.py",
+        "--label",
+        "reprise"
+      ],
+      "started_at": "2026-12-13T18:58:08.255245+00:00",
+      "resumed": true,
+      "exit_code": 0,
+      "seconds": 65.94
+    },
+    {
+      "name": "05_tumbling",
+      "command": [
+        "/usr/local/bin/python",
+        "-u",
+        "scripts/streaming.py",
+        "tumbling",
+        "--available-now"
+      ],
+      "started_at": "2026-12-13T18:59:14.219112+00:00",
+      "resumed": true,
+      "exit_code": 0,
+      "seconds": 79.12
+    },
+    {
+      "name": "05_sliding",
+      "command": [
+        "/usr/local/bin/python",
+        "-u",
+        "scripts/streaming.py",
+        "sliding",
+        "--available-now"
+      ],
+      "started_at": "2026-12-13T19:00:33.369208+00:00",
+      "resumed": true,
+      "exit_code": 0,
+      "seconds": 59.47
+    },
+    {
+      "name": "05_sessions",
+      "command": [
+        "/usr/local/bin/python",
+        "-u",
+        "scripts/streaming.py",
+        "sessions",
+        "--available-now"
+      ],
+      "started_at": "2026-12-13T19:01:32.878544+00:00",
+      "resumed": true,
+      "exit_code": 0,
+      "seconds": 64.07
+    },
+    {
+      "name": "05_inspection",
+      "command": [
+        "/usr/local/bin/python",
+        "-u",
+        "scripts/streaming.py",
+        "inspect"
+      ],
+      "started_at": "2026-12-13T19:02:36.987851+00:00",
+      "resumed": true,
+      "exit_code": 0,
+      "seconds": 61.13
+    },
+    {
+      "name": "05_gold_validation",
+      "command": [
+        "/usr/local/bin/python",
+        "-u",
+        "scripts/validate_gold.py"
+      ],
+      "started_at": "2026-12-13T19:03:38.137948+00:00",
+      "resumed": true,
+      "exit_code": 0,
+      "seconds": 71.91
+    },
+    {
+      "name": "06_graphframes",
+      "command": [
+        "/usr/local/bin/python",
+        "-u",
+        "scripts/graphs.py"
+      ],
+      "started_at": "2026-12-13T19:04:50.078782+00:00",
+      "resumed": true,
+      "exit_code": 0,
+      "seconds": 119.54
+    },
+    {
+      "name": "06_graphx",
+      "command": [
+        "bash",
+        "scripts/graphx.sh"
+      ],
+      "started_at": "2026-12-13T19:06:49.631245+00:00",
+      "resumed": true,
+      "exit_code": 0,
+      "seconds": 131.34
+    },
+    {
+      "name": "06_validation",
+      "command": [
+        "/usr/local/bin/python",
+        "-u",
+        "scripts/final_metrics.py"
+      ],
+      "started_at": "2026-12-13T19:09:00.994612+00:00",
+      "resumed": true,
+      "exit_code": 1,
+      "seconds": 43.56
+    },
+    {
+      "name": "06_validation",
+      "command": [
+        "/usr/local/bin/python",
+        "-u",
+        "scripts/final_metrics.py"
+      ],
+      "started_at": "2026-12-13T19:10:04.645840+00:00",
+      "resumed": true,
+      "exit_code": 0,
+      "seconds": 50.18
+    }
+  ],
+  "state": "passed",
+  "producer_pid": 1064,
+  "recovery_pause_seconds": 120.00472983100008,
+  "resumed_from": "06_validation",
+  "finished_at": "2026-12-13T19:10:54.834467+00:00"
+}

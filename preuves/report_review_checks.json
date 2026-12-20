@@ -1,0 +1,2799 @@
+{
+  "source": "Preuves enregistrées de l’essai du 13 décembre 2026 ; analyse complémentaire sans relance Spark.",
+  "degree_comparison_mismatches": 0,
+  "metrics": [
+    {
+      "id": "F-001",
+      "vertex_id": 1,
+      "hospital_group": "GHT-Atlantique",
+      "inDegree": 39,
+      "outDegree": 29,
+      "degree": 68,
+      "distinct_link_degree": 29,
+      "component": 1,
+      "pagerank_unweighted_graphx": 0.9537455149703209,
+      "pagerank_weighted": 0.053257577981180707
+    },
+    {
+      "id": "F-002",
+      "vertex_id": 2,
+      "hospital_group": "GHT-Atlantique",
+      "inDegree": 32,
+      "outDegree": 41,
+      "degree": 73,
+      "distinct_link_degree": 30,
+      "component": 1,
+      "pagerank_unweighted_graphx": 0.9904818701202276,
+      "pagerank_weighted": 0.0454498708289778
+    },
+    {
+      "id": "F-003",
+      "vertex_id": 3,
+      "hospital_group": "GHT-Atlantique",
+      "inDegree": 36,
+      "outDegree": 21,
+      "degree": 57,
+      "distinct_link_degree": 26,
+      "component": 1,
+      "pagerank_unweighted_graphx": 0.8957878277782758,
+      "pagerank_weighted": 0.05054638722168832
+    },
+    {
+      "id": "F-004",
+      "vertex_id": 4,
+      "hospital_group": "GHT-Atlantique",
+      "inDegree": 36,
+      "outDegree": 29,
+      "degree": 65,
+      "distinct_link_degree": 31,
+      "component": 1,
+      "pagerank_unweighted_graphx": 1.0031473655778749,
+      "pagerank_weighted": 0.05133515294655995
+    },
+    {
+      "id": "F-005",
+      "vertex_id": 5,
+      "hospital_group": "GHT-Atlantique",
+      "inDegree": 36,
+      "outDegree": 34,
+      "degree": 70,
+      "distinct_link_degree": 34,
+      "component": 1,
+      "pagerank_unweighted_graphx": 1.0085874834783763,
+      "pagerank_weighted": 0.05430222527934579
+    },
+    {
+      "id": "F-006",
+      "vertex_id": 6,
+      "hospital_group": "GHT-Atlantique",
+      "inDegree": 30,
+      "outDegree": 36,
+      "degree": 66,
+      "distinct_link_degree": 32,
+      "component": 1,
+      "pagerank_unweighted_graphx": 1.0601211769963836,
+      "pagerank_weighted": 0.045356277985450076
+    },
+    {
+      "id": "F-007",
+      "vertex_id": 7,
+      "hospital_group": "GHT-Atlantique",
+      "inDegree": 34,
+      "outDegree": 34,
+      "degree": 68,
+      "distinct_link_degree": 32,
+      "component": 1,
+      "pagerank_unweighted_graphx": 1.0181307955741679,
+      "pagerank_weighted": 0.05050452752029749
+    },
+    {
+      "id": "F-008",
+      "vertex_id": 8,
+      "hospital_group": "GHT-Atlantique",
+      "inDegree": 34,
+      "outDegree": 38,
+      "degree": 72,
+      "distinct_link_degree": 29,
+      "component": 1,
+      "pagerank_unweighted_graphx": 0.9416217650425888,
+      "pagerank_weighted": 0.05121596614191724
+    },
+    {
+      "id": "F-009",
+      "vertex_id": 9,
+      "hospital_group": "GHT-Atlantique",
+      "inDegree": 36,
+      "outDegree": 33,
+      "degree": 69,
+      "distinct_link_degree": 35,
+      "component": 1,
+      "pagerank_unweighted_graphx": 1.1688696583764135,
+      "pagerank_weighted": 0.054765165419645566
+    },
+    {
+      "id": "F-010",
+      "vertex_id": 10,
+      "hospital_group": "GHT-Atlantique",
+      "inDegree": 31,
+      "outDegree": 33,
+      "degree": 64,
+      "distinct_link_degree": 34,
+      "component": 1,
+      "pagerank_unweighted_graphx": 1.0574853575732885,
+      "pagerank_weighted": 0.04483833165805031
+    },
+    {
+      "id": "F-011",
+      "vertex_id": 11,
+      "hospital_group": "GHT-Atlantique",
+      "inDegree": 35,
+      "outDegree": 32,
+      "degree": 67,
+      "distinct_link_degree": 34,
+      "component": 1,
+      "pagerank_unweighted_graphx": 1.0822078165692552,
+      "pagerank_weighted": 0.05035967145344627
+    },
+    {
+      "id": "F-012",
+      "vertex_id": 12,
+      "hospital_group": "GHT-Atlantique",
+      "inDegree": 29,
+      "outDegree": 38,
+      "degree": 67,
+      "distinct_link_degree": 32,
+      "component": 1,
+      "pagerank_unweighted_graphx": 0.952831031779667,
+      "pagerank_weighted": 0.04324381944777557
+    },
+    {
+      "id": "F-013",
+      "vertex_id": 13,
+      "hospital_group": "GHT-Atlantique",
+      "inDegree": 32,
+      "outDegree": 34,
+      "degree": 66,
+      "distinct_link_degree": 33,
+      "component": 1,
+      "pagerank_unweighted_graphx": 1.0543475052236353,
+      "pagerank_weighted": 0.049098387869265604
+    },
+    {
+      "id": "F-014",
+      "vertex_id": 14,
+      "hospital_group": "GHT-Atlantique",
+      "inDegree": 33,
+      "outDegree": 29,
+      "degree": 62,
+      "distinct_link_degree": 30,
+      "component": 1,
+      "pagerank_unweighted_graphx": 0.958228968845233,
+      "pagerank_weighted": 0.052195661592684565
+    },
+    {
+      "id": "F-015",
+      "vertex_id": 15,
+      "hospital_group": "GHT-Atlantique",
+      "inDegree": 49,
+      "outDegree": 25,
+      "degree": 74,
+      "distinct_link_degree": 33,
+      "component": 1,
+      "pagerank_unweighted_graphx": 1.0742910811992596,
+      "pagerank_weighted": 0.0647437279194082
+    },
+    {
+      "id": "F-016",
+      "vertex_id": 16,
+      "hospital_group": "GHT-Atlantique",
+      "inDegree": 28,
+      "outDegree": 40,
+      "degree": 68,
+      "distinct_link_degree": 31,
+      "component": 1,
+      "pagerank_unweighted_graphx": 0.9063348631085504,
+      "pagerank_weighted": 0.04567715205852066
+    },
+    {
+      "id": "F-017",
+      "vertex_id": 17,
+      "hospital_group": "GHT-Atlantique",
+      "inDegree": 29,
+      "outDegree": 39,
+      "degree": 68,
+      "distinct_link_degree": 30,
+      "component": 1,
+      "pagerank_unweighted_graphx": 0.8902984997924183,
+      "pagerank_weighted": 0.04352902554000698
+    },
+    {
+      "id": "F-018",
+      "vertex_id": 18,
+      "hospital_group": "GHT-Atlantique",
+      "inDegree": 26,
+      "outDegree": 35,
+      "degree": 61,
+      "distinct_link_degree": 30,
+      "component": 1,
+      "pagerank_unweighted_graphx": 0.7939964187616163,
+      "pagerank_weighted": 0.037702828868301896
+    },
+    {
+      "id": "F-019",
+      "vertex_id": 19,
+      "hospital_group": "GHT-Atlantique",
+      "inDegree": 46,
+      "outDegree": 40,
+      "degree": 86,
+      "distinct_link_degree": 36,
+      "component": 1,
+      "pagerank_unweighted_graphx": 1.1723483543958078,
+      "pagerank_weighted": 0.0661856694374201
+    },
+    {
+      "id": "F-020",
+      "vertex_id": 20,
+      "hospital_group": "GHT-Atlantique",
+      "inDegree": 30,
+      "outDegree": 41,
+      "degree": 71,
+      "distinct_link_degree": 33,
+      "component": 1,
+      "pagerank_unweighted_graphx": 1.0171366448366401,
+      "pagerank_weighted": 0.04569257283005679
+    },
+    {
+      "id": "F-031",
+      "vertex_id": 31,
+      "hospital_group": "GHT-Nord",
+      "inDegree": 21,
+      "outDegree": 25,
+      "degree": 46,
+      "distinct_link_degree": 18,
+      "component": 31,
+      "pagerank_unweighted_graphx": 1.043468452850407,
+      "pagerank_weighted": 0.0949899176279343
+    },
+    {
+      "id": "F-032",
+      "vertex_id": 32,
+      "hospital_group": "GHT-Nord",
+      "inDegree": 21,
+      "outDegree": 16,
+      "degree": 37,
+      "distinct_link_degree": 17,
+      "component": 31,
+      "pagerank_unweighted_graphx": 1.03233378237603,
+      "pagerank_weighted": 0.09093457848931495
+    },
+    {
+      "id": "F-033",
+      "vertex_id": 33,
+      "hospital_group": "GHT-Nord",
+      "inDegree": 26,
+      "outDegree": 22,
+      "degree": 48,
+      "distinct_link_degree": 18,
+      "component": 31,
+      "pagerank_unweighted_graphx": 1.043468452850407,
+      "pagerank_weighted": 0.11273123110020948
+    },
+    {
+      "id": "F-034",
+      "vertex_id": 34,
+      "hospital_group": "GHT-Nord",
+      "inDegree": 25,
+      "outDegree": 22,
+      "degree": 47,
+      "distinct_link_degree": 18,
+      "component": 31,
+      "pagerank_unweighted_graphx": 1.043468452850407,
+      "pagerank_weighted": 0.10464686969813829
+    },
+    {
+      "id": "F-035",
+      "vertex_id": 35,
+      "hospital_group": "GHT-Nord",
+      "inDegree": 26,
+      "outDegree": 29,
+      "degree": 55,
+      "distinct_link_degree": 16,
+      "component": 31,
+      "pagerank_unweighted_graphx": 0.9331910689700769,
+      "pagerank_weighted": 0.11290764207745295
+    },
+    {
+      "id": "F-036",
+      "vertex_id": 36,
+      "hospital_group": "GHT-Nord",
+      "inDegree": 17,
+      "outDegree": 24,
+      "degree": 41,
+      "distinct_link_degree": 17,
+      "component": 31,
+      "pagerank_unweighted_graphx": 1.03233378237603,
+      "pagerank_weighted": 0.07866616630995223
+    },
+    {
+      "id": "F-037",
+      "vertex_id": 37,
+      "hospital_group": "GHT-Nord",
+      "inDegree": 26,
+      "outDegree": 25,
+      "degree": 51,
+      "distinct_link_degree": 17,
+      "component": 31,
+      "pagerank_unweighted_graphx": 0.9528803063520208,
+      "pagerank_weighted": 0.10560459500435293
+    },
+    {
+      "id": "F-038",
+      "vertex_id": 38,
+      "hospital_group": "GHT-Nord",
+      "inDegree": 23,
+      "outDegree": 26,
+      "degree": 49,
+      "distinct_link_degree": 18,
+      "component": 31,
+      "pagerank_unweighted_graphx": 1.043468452850407,
+      "pagerank_weighted": 0.10119994150337565
+    },
+    {
+      "id": "F-039",
+      "vertex_id": 39,
+      "hospital_group": "GHT-Nord",
+      "inDegree": 21,
+      "outDegree": 26,
+      "degree": 47,
+      "distinct_link_degree": 16,
+      "component": 31,
+      "pagerank_unweighted_graphx": 0.8430534661481831,
+      "pagerank_weighted": 0.09019621451691678
+    },
+    {
+      "id": "F-040",
+      "vertex_id": 40,
+      "hospital_group": "GHT-Nord",
+      "inDegree": 27,
+      "outDegree": 18,
+      "degree": 45,
+      "distinct_link_degree": 17,
+      "component": 31,
+      "pagerank_unweighted_graphx": 1.03233378237603,
+      "pagerank_weighted": 0.10812284367235225
+    },
+    {
+      "id": "F-021",
+      "vertex_id": 21,
+      "hospital_group": "GHT-Sud",
+      "inDegree": 21,
+      "outDegree": 27,
+      "degree": 48,
+      "distinct_link_degree": 18,
+      "component": 21,
+      "pagerank_unweighted_graphx": 1.053144041660872,
+      "pagerank_weighted": 0.09238122628166097
+    },
+    {
+      "id": "F-022",
+      "vertex_id": 22,
+      "hospital_group": "GHT-Sud",
+      "inDegree": 25,
+      "outDegree": 28,
+      "degree": 53,
+      "distinct_link_degree": 18,
+      "component": 21,
+      "pagerank_unweighted_graphx": 1.053144041660872,
+      "pagerank_weighted": 0.10462301737623667
+    },
+    {
+      "id": "F-023",
+      "vertex_id": 23,
+      "hospital_group": "GHT-Sud",
+      "inDegree": 22,
+      "outDegree": 19,
+      "degree": 41,
+      "distinct_link_degree": 16,
+      "component": 21,
+      "pagerank_unweighted_graphx": 0.9505458137672399,
+      "pagerank_weighted": 0.08579899879832706
+    },
+    {
+      "id": "F-024",
+      "vertex_id": 24,
+      "hospital_group": "GHT-Sud",
+      "inDegree": 28,
+      "outDegree": 16,
+      "degree": 44,
+      "distinct_link_degree": 16,
+      "component": 21,
+      "pagerank_unweighted_graphx": 0.9418484491325491,
+      "pagerank_weighted": 0.10624912198857907
+    },
+    {
+      "id": "F-025",
+      "vertex_id": 25,
+      "hospital_group": "GHT-Sud",
+      "inDegree": 23,
+      "outDegree": 18,
+      "degree": 41,
+      "distinct_link_degree": 17,
+      "component": 21,
+      "pagerank_unweighted_graphx": 1.0419055612137624,
+      "pagerank_weighted": 0.09219014068358422
+    },
+    {
+      "id": "F-026",
+      "vertex_id": 26,
+      "hospital_group": "GHT-Sud",
+      "inDegree": 25,
+      "outDegree": 33,
+      "degree": 58,
+      "distinct_link_degree": 18,
+      "component": 21,
+      "pagerank_unweighted_graphx": 1.053144041660872,
+      "pagerank_weighted": 0.10254184787402651
+    },
+    {
+      "id": "F-027",
+      "vertex_id": 27,
+      "hospital_group": "GHT-Sud",
+      "inDegree": 28,
+      "outDegree": 28,
+      "degree": 56,
+      "distinct_link_degree": 17,
+      "component": 21,
+      "pagerank_unweighted_graphx": 0.9520066321357048,
+      "pagerank_weighted": 0.10498470480371772
+    },
+    {
+      "id": "F-028",
+      "vertex_id": 28,
+      "hospital_group": "GHT-Sud",
+      "inDegree": 27,
+      "outDegree": 27,
+      "degree": 54,
+      "distinct_link_degree": 17,
+      "component": 21,
+      "pagerank_unweighted_graphx": 0.9608872550354999,
+      "pagerank_weighted": 0.10700562399060992
+    },
+    {
+      "id": "F-029",
+      "vertex_id": 29,
+      "hospital_group": "GHT-Sud",
+      "inDegree": 24,
+      "outDegree": 23,
+      "degree": 47,
+      "distinct_link_degree": 16,
+      "component": 21,
+      "pagerank_unweighted_graphx": 0.9514686025188672,
+      "pagerank_weighted": 0.09598436797877095
+    },
+    {
+      "id": "F-030",
+      "vertex_id": 30,
+      "hospital_group": "GHT-Sud",
+      "inDegree": 26,
+      "outDegree": 30,
+      "degree": 56,
+      "distinct_link_degree": 17,
+      "component": 21,
+      "pagerank_unweighted_graphx": 1.0419055612137624,
+      "pagerank_weighted": 0.10824095022448682
+    }
+  ],
+  "comparisons": [
+    {
+      "id": "F-001",
+      "hospital_group": "GHT-Atlantique",
+      "gf_in": 39,
+      "gx_in": 39,
+      "gf_out": 29,
+      "gx_out": 29,
+      "gf_degree": 68,
+      "gx_degree": 68
+    },
+    {
+      "id": "F-002",
+      "hospital_group": "GHT-Atlantique",
+      "gf_in": 32,
+      "gx_in": 32,
+      "gf_out": 41,
+      "gx_out": 41,
+      "gf_degree": 73,
+      "gx_degree": 73
+    },
+    {
+      "id": "F-003",
+      "hospital_group": "GHT-Atlantique",
+      "gf_in": 36,
+      "gx_in": 36,
+      "gf_out": 21,
+      "gx_out": 21,
+      "gf_degree": 57,
+      "gx_degree": 57
+    },
+    {
+      "id": "F-004",
+      "hospital_group": "GHT-Atlantique",
+      "gf_in": 36,
+      "gx_in": 36,
+      "gf_out": 29,
+      "gx_out": 29,
+      "gf_degree": 65,
+      "gx_degree": 65
+    },
+    {
+      "id": "F-005",
+      "hospital_group": "GHT-Atlantique",
+      "gf_in": 36,
+      "gx_in": 36,
+      "gf_out": 34,
+      "gx_out": 34,
+      "gf_degree": 70,
+      "gx_degree": 70
+    },
+    {
+      "id": "F-006",
+      "hospital_group": "GHT-Atlantique",
+      "gf_in": 30,
+      "gx_in": 30,
+      "gf_out": 36,
+      "gx_out": 36,
+      "gf_degree": 66,
+      "gx_degree": 66
+    },
+    {
+      "id": "F-007",
+      "hospital_group": "GHT-Atlantique",
+      "gf_in": 34,
+      "gx_in": 34,
+      "gf_out": 34,
+      "gx_out": 34,
+      "gf_degree": 68,
+      "gx_degree": 68
+    },
+    {
+      "id": "F-008",
+      "hospital_group": "GHT-Atlantique",
+      "gf_in": 34,
+      "gx_in": 34,
+      "gf_out": 38,
+      "gx_out": 38,
+      "gf_degree": 72,
+      "gx_degree": 72
+    },
+    {
+      "id": "F-009",
+      "hospital_group": "GHT-Atlantique",
+      "gf_in": 36,
+      "gx_in": 36,
+      "gf_out": 33,
+      "gx_out": 33,
+      "gf_degree": 69,
+      "gx_degree": 69
+    },
+    {
+      "id": "F-010",
+      "hospital_group": "GHT-Atlantique",
+      "gf_in": 31,
+      "gx_in": 31,
+      "gf_out": 33,
+      "gx_out": 33,
+      "gf_degree": 64,
+      "gx_degree": 64
+    },
+    {
+      "id": "F-011",
+      "hospital_group": "GHT-Atlantique",
+      "gf_in": 35,
+      "gx_in": 35,
+      "gf_out": 32,
+      "gx_out": 32,
+      "gf_degree": 67,
+      "gx_degree": 67
+    },
+    {
+      "id": "F-012",
+      "hospital_group": "GHT-Atlantique",
+      "gf_in": 29,
+      "gx_in": 29,
+      "gf_out": 38,
+      "gx_out": 38,
+      "gf_degree": 67,
+      "gx_degree": 67
+    },
+    {
+      "id": "F-013",
+      "hospital_group": "GHT-Atlantique",
+      "gf_in": 32,
+      "gx_in": 32,
+      "gf_out": 34,
+      "gx_out": 34,
+      "gf_degree": 66,
+      "gx_degree": 66
+    },
+    {
+      "id": "F-014",
+      "hospital_group": "GHT-Atlantique",
+      "gf_in": 33,
+      "gx_in": 33,
+      "gf_out": 29,
+      "gx_out": 29,
+      "gf_degree": 62,
+      "gx_degree": 62
+    },
+    {
+      "id": "F-015",
+      "hospital_group": "GHT-Atlantique",
+      "gf_in": 49,
+      "gx_in": 49,
+      "gf_out": 25,
+      "gx_out": 25,
+      "gf_degree": 74,
+      "gx_degree": 74
+    },
+    {
+      "id": "F-016",
+      "hospital_group": "GHT-Atlantique",
+      "gf_in": 28,
+      "gx_in": 28,
+      "gf_out": 40,
+      "gx_out": 40,
+      "gf_degree": 68,
+      "gx_degree": 68
+    },
+    {
+      "id": "F-017",
+      "hospital_group": "GHT-Atlantique",
+      "gf_in": 29,
+      "gx_in": 29,
+      "gf_out": 39,
+      "gx_out": 39,
+      "gf_degree": 68,
+      "gx_degree": 68
+    },
+    {
+      "id": "F-018",
+      "hospital_group": "GHT-Atlantique",
+      "gf_in": 26,
+      "gx_in": 26,
+      "gf_out": 35,
+      "gx_out": 35,
+      "gf_degree": 61,
+      "gx_degree": 61
+    },
+    {
+      "id": "F-019",
+      "hospital_group": "GHT-Atlantique",
+      "gf_in": 46,
+      "gx_in": 46,
+      "gf_out": 40,
+      "gx_out": 40,
+      "gf_degree": 86,
+      "gx_degree": 86
+    },
+    {
+      "id": "F-020",
+      "hospital_group": "GHT-Atlantique",
+      "gf_in": 30,
+      "gx_in": 30,
+      "gf_out": 41,
+      "gx_out": 41,
+      "gf_degree": 71,
+      "gx_degree": 71
+    },
+    {
+      "id": "F-031",
+      "hospital_group": "GHT-Nord",
+      "gf_in": 21,
+      "gx_in": 21,
+      "gf_out": 25,
+      "gx_out": 25,
+      "gf_degree": 46,
+      "gx_degree": 46
+    },
+    {
+      "id": "F-032",
+      "hospital_group": "GHT-Nord",
+      "gf_in": 21,
+      "gx_in": 21,
+      "gf_out": 16,
+      "gx_out": 16,
+      "gf_degree": 37,
+      "gx_degree": 37
+    },
+    {
+      "id": "F-033",
+      "hospital_group": "GHT-Nord",
+      "gf_in": 26,
+      "gx_in": 26,
+      "gf_out": 22,
+      "gx_out": 22,
+      "gf_degree": 48,
+      "gx_degree": 48
+    },
+    {
+      "id": "F-034",
+      "hospital_group": "GHT-Nord",
+      "gf_in": 25,
+      "gx_in": 25,
+      "gf_out": 22,
+      "gx_out": 22,
+      "gf_degree": 47,
+      "gx_degree": 47
+    },
+    {
+      "id": "F-035",
+      "hospital_group": "GHT-Nord",
+      "gf_in": 26,
+      "gx_in": 26,
+      "gf_out": 29,
+      "gx_out": 29,
+      "gf_degree": 55,
+      "gx_degree": 55
+    },
+    {
+      "id": "F-036",
+      "hospital_group": "GHT-Nord",
+      "gf_in": 17,
+      "gx_in": 17,
+      "gf_out": 24,
+      "gx_out": 24,
+      "gf_degree": 41,
+      "gx_degree": 41
+    },
+    {
+      "id": "F-037",
+      "hospital_group": "GHT-Nord",
+      "gf_in": 26,
+      "gx_in": 26,
+      "gf_out": 25,
+      "gx_out": 25,
+      "gf_degree": 51,
+      "gx_degree": 51
+    },
+    {
+      "id": "F-038",
+      "hospital_group": "GHT-Nord",
+      "gf_in": 23,
+      "gx_in": 23,
+      "gf_out": 26,
+      "gx_out": 26,
+      "gf_degree": 49,
+      "gx_degree": 49
+    },
+    {
+      "id": "F-039",
+      "hospital_group": "GHT-Nord",
+      "gf_in": 21,
+      "gx_in": 21,
+      "gf_out": 26,
+      "gx_out": 26,
+      "gf_degree": 47,
+      "gx_degree": 47
+    },
+    {
+      "id": "F-040",
+      "hospital_group": "GHT-Nord",
+      "gf_in": 27,
+      "gx_in": 27,
+      "gf_out": 18,
+      "gx_out": 18,
+      "gf_degree": 45,
+      "gx_degree": 45
+    },
+    {
+      "id": "F-021",
+      "hospital_group": "GHT-Sud",
+      "gf_in": 21,
+      "gx_in": 21,
+      "gf_out": 27,
+      "gx_out": 27,
+      "gf_degree": 48,
+      "gx_degree": 48
+    },
+    {
+      "id": "F-022",
+      "hospital_group": "GHT-Sud",
+      "gf_in": 25,
+      "gx_in": 25,
+      "gf_out": 28,
+      "gx_out": 28,
+      "gf_degree": 53,
+      "gx_degree": 53
+    },
+    {
+      "id": "F-023",
+      "hospital_group": "GHT-Sud",
+      "gf_in": 22,
+      "gx_in": 22,
+      "gf_out": 19,
+      "gx_out": 19,
+      "gf_degree": 41,
+      "gx_degree": 41
+    },
+    {
+      "id": "F-024",
+      "hospital_group": "GHT-Sud",
+      "gf_in": 28,
+      "gx_in": 28,
+      "gf_out": 16,
+      "gx_out": 16,
+      "gf_degree": 44,
+      "gx_degree": 44
+    },
+    {
+      "id": "F-025",
+      "hospital_group": "GHT-Sud",
+      "gf_in": 23,
+      "gx_in": 23,
+      "gf_out": 18,
+      "gx_out": 18,
+      "gf_degree": 41,
+      "gx_degree": 41
+    },
+    {
+      "id": "F-026",
+      "hospital_group": "GHT-Sud",
+      "gf_in": 25,
+      "gx_in": 25,
+      "gf_out": 33,
+      "gx_out": 33,
+      "gf_degree": 58,
+      "gx_degree": 58
+    },
+    {
+      "id": "F-027",
+      "hospital_group": "GHT-Sud",
+      "gf_in": 28,
+      "gx_in": 28,
+      "gf_out": 28,
+      "gx_out": 28,
+      "gf_degree": 56,
+      "gx_degree": 56
+    },
+    {
+      "id": "F-028",
+      "hospital_group": "GHT-Sud",
+      "gf_in": 27,
+      "gx_in": 27,
+      "gf_out": 27,
+      "gx_out": 27,
+      "gf_degree": 54,
+      "gx_degree": 54
+    },
+    {
+      "id": "F-029",
+      "hospital_group": "GHT-Sud",
+      "gf_in": 24,
+      "gx_in": 24,
+      "gf_out": 23,
+      "gx_out": 23,
+      "gf_degree": 47,
+      "gx_degree": 47
+    },
+    {
+      "id": "F-030",
+      "hospital_group": "GHT-Sud",
+      "gf_in": 26,
+      "gx_in": 26,
+      "gf_out": 30,
+      "gx_out": 30,
+      "gf_degree": 56,
+      "gx_degree": 56
+    }
+  ],
+  "groups": [
+    {
+      "hospital_group": "GHT-Atlantique",
+      "reciprocal_pairs": 130,
+      "relative": {
+        "inDegree": {
+          "mean": 34.05,
+          "sigma_population": 5.526979283478454,
+          "threshold": 45.103958566956905,
+          "flagged": [
+            {
+              "id": "F-019",
+              "value": 46
+            },
+            {
+              "id": "F-015",
+              "value": 49
+            }
+          ]
+        },
+        "outDegree": {
+          "mean": 34.05,
+          "sigma_population": 5.305421755148219,
+          "threshold": 44.66084351029643,
+          "flagged": []
+        }
+      },
+      "top3_in": [
+        {
+          "id": "F-015",
+          "hospital_group": "GHT-Atlantique",
+          "inDegree": 49,
+          "outDegree": 25,
+          "degree": 74
+        },
+        {
+          "id": "F-019",
+          "hospital_group": "GHT-Atlantique",
+          "inDegree": 46,
+          "outDegree": 40,
+          "degree": 86
+        },
+        {
+          "id": "F-001",
+          "hospital_group": "GHT-Atlantique",
+          "inDegree": 39,
+          "outDegree": 29,
+          "degree": 68
+        }
+      ],
+      "top3_out": [
+        {
+          "id": "F-002",
+          "hospital_group": "GHT-Atlantique",
+          "inDegree": 32,
+          "outDegree": 41,
+          "degree": 73
+        },
+        {
+          "id": "F-020",
+          "hospital_group": "GHT-Atlantique",
+          "inDegree": 30,
+          "outDegree": 41,
+          "degree": 71
+        },
+        {
+          "id": "F-016",
+          "hospital_group": "GHT-Atlantique",
+          "inDegree": 28,
+          "outDegree": 40,
+          "degree": 68
+        }
+      ]
+    },
+    {
+      "hospital_group": "GHT-Nord",
+      "reciprocal_pairs": 41,
+      "relative": {
+        "inDegree": {
+          "mean": 23.3,
+          "sigma_population": 3.0675723300355933,
+          "threshold": 29.435144660071188,
+          "flagged": []
+        },
+        "outDegree": {
+          "mean": 23.3,
+          "sigma_population": 3.7161808352124095,
+          "threshold": 30.73236167042482,
+          "flagged": []
+        }
+      },
+      "top3_in": [
+        {
+          "id": "F-040",
+          "hospital_group": "GHT-Nord",
+          "inDegree": 27,
+          "outDegree": 18,
+          "degree": 45
+        },
+        {
+          "id": "F-033",
+          "hospital_group": "GHT-Nord",
+          "inDegree": 26,
+          "outDegree": 22,
+          "degree": 48
+        },
+        {
+          "id": "F-035",
+          "hospital_group": "GHT-Nord",
+          "inDegree": 26,
+          "outDegree": 29,
+          "degree": 55
+        }
+      ],
+      "top3_out": [
+        {
+          "id": "F-035",
+          "hospital_group": "GHT-Nord",
+          "inDegree": 26,
+          "outDegree": 29,
+          "degree": 55
+        },
+        {
+          "id": "F-038",
+          "hospital_group": "GHT-Nord",
+          "inDegree": 23,
+          "outDegree": 26,
+          "degree": 49
+        },
+        {
+          "id": "F-039",
+          "hospital_group": "GHT-Nord",
+          "inDegree": 21,
+          "outDegree": 26,
+          "degree": 47
+        }
+      ]
+    },
+    {
+      "hospital_group": "GHT-Sud",
+      "reciprocal_pairs": 40,
+      "relative": {
+        "inDegree": {
+          "mean": 24.9,
+          "sigma_population": 2.3,
+          "threshold": 29.5,
+          "flagged": []
+        },
+        "outDegree": {
+          "mean": 24.9,
+          "sigma_population": 5.3376024580330075,
+          "threshold": 35.57520491606601,
+          "flagged": []
+        }
+      },
+      "top3_in": [
+        {
+          "id": "F-024",
+          "hospital_group": "GHT-Sud",
+          "inDegree": 28,
+          "outDegree": 16,
+          "degree": 44
+        },
+        {
+          "id": "F-027",
+          "hospital_group": "GHT-Sud",
+          "inDegree": 28,
+          "outDegree": 28,
+          "degree": 56
+        },
+        {
+          "id": "F-028",
+          "hospital_group": "GHT-Sud",
+          "inDegree": 27,
+          "outDegree": 27,
+          "degree": 54
+        }
+      ],
+      "top3_out": [
+        {
+          "id": "F-026",
+          "hospital_group": "GHT-Sud",
+          "inDegree": 25,
+          "outDegree": 33,
+          "degree": 58
+        },
+        {
+          "id": "F-030",
+          "hospital_group": "GHT-Sud",
+          "inDegree": 26,
+          "outDegree": 30,
+          "degree": 56
+        },
+        {
+          "id": "F-022",
+          "hospital_group": "GHT-Sud",
+          "inDegree": 25,
+          "outDegree": 28,
+          "degree": 53
+        }
+      ]
+    }
+  ],
+  "reciprocal_pairs": 211,
+  "relative_rule": "strictement supérieur à moyenne + 2 écarts-types population, par groupe et sens",
+  "cases": [
+    {
+      "hospital_group": "GHT-Atlantique",
+      "rule": "reciprocite",
+      "object": "F-001 -> F-002 -> F-001",
+      "value": "",
+      "threshold": "",
+      "interpretation": "Motif topologique ; parcours individuel et anomalie clinique non établis."
+    },
+    {
+      "hospital_group": "GHT-Atlantique",
+      "rule": "reciprocite",
+      "object": "F-001 -> F-003 -> F-001",
+      "value": "",
+      "threshold": "",
+      "interpretation": "Motif topologique ; parcours individuel et anomalie clinique non établis."
+    },
+    {
+      "hospital_group": "GHT-Atlantique",
+      "rule": "reciprocite",
+      "object": "F-001 -> F-005 -> F-001",
+      "value": "",
+      "threshold": "",
+      "interpretation": "Motif topologique ; parcours individuel et anomalie clinique non établis."
+    },
+    {
+      "hospital_group": "GHT-Atlantique",
+      "rule": "reciprocite",
+      "object": "F-001 -> F-009 -> F-001",
+      "value": "",
+      "threshold": "",
+      "interpretation": "Motif topologique ; parcours individuel et anomalie clinique non établis."
+    },
+    {
+      "hospital_group": "GHT-Atlantique",
+      "rule": "reciprocite",
+      "object": "F-001 -> F-010 -> F-001",
+      "value": "",
+      "threshold": "",
+      "interpretation": "Motif topologique ; parcours individuel et anomalie clinique non établis."
+    },
+    {
+      "hospital_group": "GHT-Atlantique",
+      "rule": "reciprocite",
+      "object": "F-001 -> F-012 -> F-001",
+      "value": "",
+      "threshold": "",
+      "interpretation": "Motif topologique ; parcours individuel et anomalie clinique non établis."
+    },
+    {
+      "hospital_group": "GHT-Atlantique",
+      "rule": "reciprocite",
+      "object": "F-001 -> F-013 -> F-001",
+      "value": "",
+      "threshold": "",
+      "interpretation": "Motif topologique ; parcours individuel et anomalie clinique non établis."
+    },
+    {
+      "hospital_group": "GHT-Atlantique",
+      "rule": "reciprocite",
+      "object": "F-001 -> F-015 -> F-001",
+      "value": "",
+      "threshold": "",
+      "interpretation": "Motif topologique ; parcours individuel et anomalie clinique non établis."
+    },
+    {
+      "hospital_group": "GHT-Atlantique",
+      "rule": "reciprocite",
+      "object": "F-001 -> F-017 -> F-001",
+      "value": "",
+      "threshold": "",
+      "interpretation": "Motif topologique ; parcours individuel et anomalie clinique non établis."
+    },
+    {
+      "hospital_group": "GHT-Atlantique",
+      "rule": "reciprocite",
+      "object": "F-001 -> F-019 -> F-001",
+      "value": "",
+      "threshold": "",
+      "interpretation": "Motif topologique ; parcours individuel et anomalie clinique non établis."
+    },
+    {
+      "hospital_group": "GHT-Atlantique",
+      "rule": "reciprocite",
+      "object": "F-001 -> F-020 -> F-001",
+      "value": "",
+      "threshold": "",
+      "interpretation": "Motif topologique ; parcours individuel et anomalie clinique non établis."
+    },
+    {
+      "hospital_group": "GHT-Atlantique",
+      "rule": "reciprocite",
+      "object": "F-002 -> F-007 -> F-002",
+      "value": "",
+      "threshold": "",
+      "interpretation": "Motif topologique ; parcours individuel et anomalie clinique non établis."
+    },
+    {
+      "hospital_group": "GHT-Atlantique",
+      "rule": "reciprocite",
+      "object": "F-002 -> F-009 -> F-002",
+      "value": "",
+      "threshold": "",
+      "interpretation": "Motif topologique ; parcours individuel et anomalie clinique non établis."
+    },
+    {
+      "hospital_group": "GHT-Atlantique",
+      "rule": "reciprocite",
+      "object": "F-002 -> F-010 -> F-002",
+      "value": "",
+      "threshold": "",
+      "interpretation": "Motif topologique ; parcours individuel et anomalie clinique non établis."
+    },
+    {
+      "hospital_group": "GHT-Atlantique",
+      "rule": "reciprocite",
+      "object": "F-002 -> F-011 -> F-002",
+      "value": "",
+      "threshold": "",
+      "interpretation": "Motif topologique ; parcours individuel et anomalie clinique non établis."
+    },
+    {
+      "hospital_group": "GHT-Atlantique",
+      "rule": "reciprocite",
+      "object": "F-002 -> F-012 -> F-002",
+      "value": "",
+      "threshold": "",
+      "interpretation": "Motif topologique ; parcours individuel et anomalie clinique non établis."
+    },
+    {
+      "hospital_group": "GHT-Atlantique",
+      "rule": "reciprocite",
+      "object": "F-002 -> F-013 -> F-002",
+      "value": "",
+      "threshold": "",
+      "interpretation": "Motif topologique ; parcours individuel et anomalie clinique non établis."
+    },
+    {
+      "hospital_group": "GHT-Atlantique",
+      "rule": "reciprocite",
+      "object": "F-002 -> F-014 -> F-002",
+      "value": "",
+      "threshold": "",
+      "interpretation": "Motif topologique ; parcours individuel et anomalie clinique non établis."
+    },
+    {
+      "hospital_group": "GHT-Atlantique",
+      "rule": "reciprocite",
+      "object": "F-002 -> F-015 -> F-002",
+      "value": "",
+      "threshold": "",
+      "interpretation": "Motif topologique ; parcours individuel et anomalie clinique non établis."
+    },
+    {
+      "hospital_group": "GHT-Atlantique",
+      "rule": "reciprocite",
+      "object": "F-002 -> F-019 -> F-002",
+      "value": "",
+      "threshold": "",
+      "interpretation": "Motif topologique ; parcours individuel et anomalie clinique non établis."
+    },
+    {
+      "hospital_group": "GHT-Atlantique",
+      "rule": "reciprocite",
+      "object": "F-002 -> F-020 -> F-002",
+      "value": "",
+      "threshold": "",
+      "interpretation": "Motif topologique ; parcours individuel et anomalie clinique non établis."
+    },
+    {
+      "hospital_group": "GHT-Atlantique",
+      "rule": "reciprocite",
+      "object": "F-003 -> F-004 -> F-003",
+      "value": "",
+      "threshold": "",
+      "interpretation": "Motif topologique ; parcours individuel et anomalie clinique non établis."
+    },
+    {
+      "hospital_group": "GHT-Atlantique",
+      "rule": "reciprocite",
+      "object": "F-003 -> F-005 -> F-003",
+      "value": "",
+      "threshold": "",
+      "interpretation": "Motif topologique ; parcours individuel et anomalie clinique non établis."
+    },
+    {
+      "hospital_group": "GHT-Atlantique",
+      "rule": "reciprocite",
+      "object": "F-003 -> F-006 -> F-003",
+      "value": "",
+      "threshold": "",
+      "interpretation": "Motif topologique ; parcours individuel et anomalie clinique non établis."
+    },
+    {
+      "hospital_group": "GHT-Atlantique",
+      "rule": "reciprocite",
+      "object": "F-003 -> F-007 -> F-003",
+      "value": "",
+      "threshold": "",
+      "interpretation": "Motif topologique ; parcours individuel et anomalie clinique non établis."
+    },
+    {
+      "hospital_group": "GHT-Atlantique",
+      "rule": "reciprocite",
+      "object": "F-003 -> F-011 -> F-003",
+      "value": "",
+      "threshold": "",
+      "interpretation": "Motif topologique ; parcours individuel et anomalie clinique non établis."
+    },
+    {
+      "hospital_group": "GHT-Atlantique",
+      "rule": "reciprocite",
+      "object": "F-003 -> F-015 -> F-003",
+      "value": "",
+      "threshold": "",
+      "interpretation": "Motif topologique ; parcours individuel et anomalie clinique non établis."
+    },
+    {
+      "hospital_group": "GHT-Atlantique",
+      "rule": "reciprocite",
+      "object": "F-003 -> F-019 -> F-003",
+      "value": "",
+      "threshold": "",
+      "interpretation": "Motif topologique ; parcours individuel et anomalie clinique non établis."
+    },
+    {
+      "hospital_group": "GHT-Atlantique",
+      "rule": "reciprocite",
+      "object": "F-003 -> F-020 -> F-003",
+      "value": "",
+      "threshold": "",
+      "interpretation": "Motif topologique ; parcours individuel et anomalie clinique non établis."
+    },
+    {
+      "hospital_group": "GHT-Atlantique",
+      "rule": "reciprocite",
+      "object": "F-004 -> F-005 -> F-004",
+      "value": "",
+      "threshold": "",
+      "interpretation": "Motif topologique ; parcours individuel et anomalie clinique non établis."
+    },
+    {
+      "hospital_group": "GHT-Atlantique",
+      "rule": "reciprocite",
+      "object": "F-004 -> F-006 -> F-004",
+      "value": "",
+      "threshold": "",
+      "interpretation": "Motif topologique ; parcours individuel et anomalie clinique non établis."
+    },
+    {
+      "hospital_group": "GHT-Atlantique",
+      "rule": "reciprocite",
+      "object": "F-004 -> F-008 -> F-004",
+      "value": "",
+      "threshold": "",
+      "interpretation": "Motif topologique ; parcours individuel et anomalie clinique non établis."
+    },
+    {
+      "hospital_group": "GHT-Atlantique",
+      "rule": "reciprocite",
+      "object": "F-004 -> F-009 -> F-004",
+      "value": "",
+      "threshold": "",
+      "interpretation": "Motif topologique ; parcours individuel et anomalie clinique non établis."
+    },
+    {
+      "hospital_group": "GHT-Atlantique",
+      "rule": "reciprocite",
+      "object": "F-004 -> F-010 -> F-004",
+      "value": "",
+      "threshold": "",
+      "interpretation": "Motif topologique ; parcours individuel et anomalie clinique non établis."
+    },
+    {
+      "hospital_group": "GHT-Atlantique",
+      "rule": "reciprocite",
+      "object": "F-004 -> F-011 -> F-004",
+      "value": "",
+      "threshold": "",
+      "interpretation": "Motif topologique ; parcours individuel et anomalie clinique non établis."
+    },
+    {
+      "hospital_group": "GHT-Atlantique",
+      "rule": "reciprocite",
+      "object": "F-004 -> F-012 -> F-004",
+      "value": "",
+      "threshold": "",
+      "interpretation": "Motif topologique ; parcours individuel et anomalie clinique non établis."
+    },
+    {
+      "hospital_group": "GHT-Atlantique",
+      "rule": "reciprocite",
+      "object": "F-004 -> F-014 -> F-004",
+      "value": "",
+      "threshold": "",
+      "interpretation": "Motif topologique ; parcours individuel et anomalie clinique non établis."
+    },
+    {
+      "hospital_group": "GHT-Atlantique",
+      "rule": "reciprocite",
+      "object": "F-004 -> F-017 -> F-004",
+      "value": "",
+      "threshold": "",
+      "interpretation": "Motif topologique ; parcours individuel et anomalie clinique non établis."
+    },
+    {
+      "hospital_group": "GHT-Atlantique",
+      "rule": "reciprocite",
+      "object": "F-004 -> F-018 -> F-004",
+      "value": "",
+      "threshold": "",
+      "interpretation": "Motif topologique ; parcours individuel et anomalie clinique non établis."
+    },
+    {
+      "hospital_group": "GHT-Atlantique",
+      "rule": "reciprocite",
+      "object": "F-004 -> F-019 -> F-004",
+      "value": "",
+      "threshold": "",
+      "interpretation": "Motif topologique ; parcours individuel et anomalie clinique non établis."
+    },
+    {
+      "hospital_group": "GHT-Atlantique",
+      "rule": "reciprocite",
+      "object": "F-004 -> F-020 -> F-004",
+      "value": "",
+      "threshold": "",
+      "interpretation": "Motif topologique ; parcours individuel et anomalie clinique non établis."
+    },
+    {
+      "hospital_group": "GHT-Atlantique",
+      "rule": "reciprocite",
+      "object": "F-005 -> F-006 -> F-005",
+      "value": "",
+      "threshold": "",
+      "interpretation": "Motif topologique ; parcours individuel et anomalie clinique non établis."
+    },
+    {
+      "hospital_group": "GHT-Atlantique",
+      "rule": "reciprocite",
+      "object": "F-005 -> F-008 -> F-005",
+      "value": "",
+      "threshold": "",
+      "interpretation": "Motif topologique ; parcours individuel et anomalie clinique non établis."
+    },
+    {
+      "hospital_group": "GHT-Atlantique",
+      "rule": "reciprocite",
+      "object": "F-005 -> F-009 -> F-005",
+      "value": "",
+      "threshold": "",
+      "interpretation": "Motif topologique ; parcours individuel et anomalie clinique non établis."
+    },
+    {
+      "hospital_group": "GHT-Atlantique",
+      "rule": "reciprocite",
+      "object": "F-005 -> F-010 -> F-005",
+      "value": "",
+      "threshold": "",
+      "interpretation": "Motif topologique ; parcours individuel et anomalie clinique non établis."
+    },
+    {
+      "hospital_group": "GHT-Atlantique",
+      "rule": "reciprocite",
+      "object": "F-005 -> F-011 -> F-005",
+      "value": "",
+      "threshold": "",
+      "interpretation": "Motif topologique ; parcours individuel et anomalie clinique non établis."
+    },
+    {
+      "hospital_group": "GHT-Atlantique",
+      "rule": "reciprocite",
+      "object": "F-005 -> F-012 -> F-005",
+      "value": "",
+      "threshold": "",
+      "interpretation": "Motif topologique ; parcours individuel et anomalie clinique non établis."
+    },
+    {
+      "hospital_group": "GHT-Atlantique",
+      "rule": "reciprocite",
+      "object": "F-005 -> F-014 -> F-005",
+      "value": "",
+      "threshold": "",
+      "interpretation": "Motif topologique ; parcours individuel et anomalie clinique non établis."
+    },
+    {
+      "hospital_group": "GHT-Atlantique",
+      "rule": "reciprocite",
+      "object": "F-005 -> F-015 -> F-005",
+      "value": "",
+      "threshold": "",
+      "interpretation": "Motif topologique ; parcours individuel et anomalie clinique non établis."
+    },
+    {
+      "hospital_group": "GHT-Atlantique",
+      "rule": "reciprocite",
+      "object": "F-005 -> F-016 -> F-005",
+      "value": "",
+      "threshold": "",
+      "interpretation": "Motif topologique ; parcours individuel et anomalie clinique non établis."
+    },
+    {
+      "hospital_group": "GHT-Atlantique",
+      "rule": "reciprocite",
+      "object": "F-005 -> F-017 -> F-005",
+      "value": "",
+      "threshold": "",
+      "interpretation": "Motif topologique ; parcours individuel et anomalie clinique non établis."
+    },
+    {
+      "hospital_group": "GHT-Atlantique",
+      "rule": "reciprocite",
+      "object": "F-005 -> F-018 -> F-005",
+      "value": "",
+      "threshold": "",
+      "interpretation": "Motif topologique ; parcours individuel et anomalie clinique non établis."
+    },
+    {
+      "hospital_group": "GHT-Atlantique",
+      "rule": "reciprocite",
+      "object": "F-005 -> F-020 -> F-005",
+      "value": "",
+      "threshold": "",
+      "interpretation": "Motif topologique ; parcours individuel et anomalie clinique non établis."
+    },
+    {
+      "hospital_group": "GHT-Atlantique",
+      "rule": "reciprocite",
+      "object": "F-006 -> F-007 -> F-006",
+      "value": "",
+      "threshold": "",
+      "interpretation": "Motif topologique ; parcours individuel et anomalie clinique non établis."
+    },
+    {
+      "hospital_group": "GHT-Atlantique",
+      "rule": "reciprocite",
+      "object": "F-006 -> F-009 -> F-006",
+      "value": "",
+      "threshold": "",
+      "interpretation": "Motif topologique ; parcours individuel et anomalie clinique non établis."
+    },
+    {
+      "hospital_group": "GHT-Atlantique",
+      "rule": "reciprocite",
+      "object": "F-006 -> F-011 -> F-006",
+      "value": "",
+      "threshold": "",
+      "interpretation": "Motif topologique ; parcours individuel et anomalie clinique non établis."
+    },
+    {
+      "hospital_group": "GHT-Atlantique",
+      "rule": "reciprocite",
+      "object": "F-006 -> F-012 -> F-006",
+      "value": "",
+      "threshold": "",
+      "interpretation": "Motif topologique ; parcours individuel et anomalie clinique non établis."
+    },
+    {
+      "hospital_group": "GHT-Atlantique",
+      "rule": "reciprocite",
+      "object": "F-006 -> F-013 -> F-006",
+      "value": "",
+      "threshold": "",
+      "interpretation": "Motif topologique ; parcours individuel et anomalie clinique non établis."
+    },
+    {
+      "hospital_group": "GHT-Atlantique",
+      "rule": "reciprocite",
+      "object": "F-006 -> F-015 -> F-006",
+      "value": "",
+      "threshold": "",
+      "interpretation": "Motif topologique ; parcours individuel et anomalie clinique non établis."
+    },
+    {
+      "hospital_group": "GHT-Atlantique",
+      "rule": "reciprocite",
+      "object": "F-006 -> F-016 -> F-006",
+      "value": "",
+      "threshold": "",
+      "interpretation": "Motif topologique ; parcours individuel et anomalie clinique non établis."
+    },
+    {
+      "hospital_group": "GHT-Atlantique",
+      "rule": "reciprocite",
+      "object": "F-006 -> F-018 -> F-006",
+      "value": "",
+      "threshold": "",
+      "interpretation": "Motif topologique ; parcours individuel et anomalie clinique non établis."
+    },
+    {
+      "hospital_group": "GHT-Atlantique",
+      "rule": "reciprocite",
+      "object": "F-006 -> F-019 -> F-006",
+      "value": "",
+      "threshold": "",
+      "interpretation": "Motif topologique ; parcours individuel et anomalie clinique non établis."
+    },
+    {
+      "hospital_group": "GHT-Atlantique",
+      "rule": "reciprocite",
+      "object": "F-006 -> F-020 -> F-006",
+      "value": "",
+      "threshold": "",
+      "interpretation": "Motif topologique ; parcours individuel et anomalie clinique non établis."
+    },
+    {
+      "hospital_group": "GHT-Atlantique",
+      "rule": "reciprocite",
+      "object": "F-007 -> F-009 -> F-007",
+      "value": "",
+      "threshold": "",
+      "interpretation": "Motif topologique ; parcours individuel et anomalie clinique non établis."
+    },
+    {
+      "hospital_group": "GHT-Atlantique",
+      "rule": "reciprocite",
+      "object": "F-007 -> F-010 -> F-007",
+      "value": "",
+      "threshold": "",
+      "interpretation": "Motif topologique ; parcours individuel et anomalie clinique non établis."
+    },
+    {
+      "hospital_group": "GHT-Atlantique",
+      "rule": "reciprocite",
+      "object": "F-007 -> F-011 -> F-007",
+      "value": "",
+      "threshold": "",
+      "interpretation": "Motif topologique ; parcours individuel et anomalie clinique non établis."
+    },
+    {
+      "hospital_group": "GHT-Atlantique",
+      "rule": "reciprocite",
+      "object": "F-007 -> F-012 -> F-007",
+      "value": "",
+      "threshold": "",
+      "interpretation": "Motif topologique ; parcours individuel et anomalie clinique non établis."
+    },
+    {
+      "hospital_group": "GHT-Atlantique",
+      "rule": "reciprocite",
+      "object": "F-007 -> F-013 -> F-007",
+      "value": "",
+      "threshold": "",
+      "interpretation": "Motif topologique ; parcours individuel et anomalie clinique non établis."
+    },
+    {
+      "hospital_group": "GHT-Atlantique",
+      "rule": "reciprocite",
+      "object": "F-007 -> F-015 -> F-007",
+      "value": "",
+      "threshold": "",
+      "interpretation": "Motif topologique ; parcours individuel et anomalie clinique non établis."
+    },
+    {
+      "hospital_group": "GHT-Atlantique",
+      "rule": "reciprocite",
+      "object": "F-007 -> F-016 -> F-007",
+      "value": "",
+      "threshold": "",
+      "interpretation": "Motif topologique ; parcours individuel et anomalie clinique non établis."
+    },
+    {
+      "hospital_group": "GHT-Atlantique",
+      "rule": "reciprocite",
+      "object": "F-007 -> F-017 -> F-007",
+      "value": "",
+      "threshold": "",
+      "interpretation": "Motif topologique ; parcours individuel et anomalie clinique non établis."
+    },
+    {
+      "hospital_group": "GHT-Atlantique",
+      "rule": "reciprocite",
+      "object": "F-007 -> F-019 -> F-007",
+      "value": "",
+      "threshold": "",
+      "interpretation": "Motif topologique ; parcours individuel et anomalie clinique non établis."
+    },
+    {
+      "hospital_group": "GHT-Atlantique",
+      "rule": "reciprocite",
+      "object": "F-007 -> F-020 -> F-007",
+      "value": "",
+      "threshold": "",
+      "interpretation": "Motif topologique ; parcours individuel et anomalie clinique non établis."
+    },
+    {
+      "hospital_group": "GHT-Atlantique",
+      "rule": "reciprocite",
+      "object": "F-008 -> F-009 -> F-008",
+      "value": "",
+      "threshold": "",
+      "interpretation": "Motif topologique ; parcours individuel et anomalie clinique non établis."
+    },
+    {
+      "hospital_group": "GHT-Atlantique",
+      "rule": "reciprocite",
+      "object": "F-008 -> F-012 -> F-008",
+      "value": "",
+      "threshold": "",
+      "interpretation": "Motif topologique ; parcours individuel et anomalie clinique non établis."
+    },
+    {
+      "hospital_group": "GHT-Atlantique",
+      "rule": "reciprocite",
+      "object": "F-008 -> F-014 -> F-008",
+      "value": "",
+      "threshold": "",
+      "interpretation": "Motif topologique ; parcours individuel et anomalie clinique non établis."
+    },
+    {
+      "hospital_group": "GHT-Atlantique",
+      "rule": "reciprocite",
+      "object": "F-008 -> F-015 -> F-008",
+      "value": "",
+      "threshold": "",
+      "interpretation": "Motif topologique ; parcours individuel et anomalie clinique non établis."
+    },
+    {
+      "hospital_group": "GHT-Atlantique",
+      "rule": "reciprocite",
+      "object": "F-008 -> F-017 -> F-008",
+      "value": "",
+      "threshold": "",
+      "interpretation": "Motif topologique ; parcours individuel et anomalie clinique non établis."
+    },
+    {
+      "hospital_group": "GHT-Atlantique",
+      "rule": "reciprocite",
+      "object": "F-008 -> F-018 -> F-008",
+      "value": "",
+      "threshold": "",
+      "interpretation": "Motif topologique ; parcours individuel et anomalie clinique non établis."
+    },
+    {
+      "hospital_group": "GHT-Atlantique",
+      "rule": "reciprocite",
+      "object": "F-008 -> F-019 -> F-008",
+      "value": "",
+      "threshold": "",
+      "interpretation": "Motif topologique ; parcours individuel et anomalie clinique non établis."
+    },
+    {
+      "hospital_group": "GHT-Atlantique",
+      "rule": "reciprocite",
+      "object": "F-008 -> F-020 -> F-008",
+      "value": "",
+      "threshold": "",
+      "interpretation": "Motif topologique ; parcours individuel et anomalie clinique non établis."
+    },
+    {
+      "hospital_group": "GHT-Atlantique",
+      "rule": "reciprocite",
+      "object": "F-009 -> F-010 -> F-009",
+      "value": "",
+      "threshold": "",
+      "interpretation": "Motif topologique ; parcours individuel et anomalie clinique non établis."
+    },
+    {
+      "hospital_group": "GHT-Atlantique",
+      "rule": "reciprocite",
+      "object": "F-009 -> F-011 -> F-009",
+      "value": "",
+      "threshold": "",
+      "interpretation": "Motif topologique ; parcours individuel et anomalie clinique non établis."
+    },
+    {
+      "hospital_group": "GHT-Atlantique",
+      "rule": "reciprocite",
+      "object": "F-009 -> F-013 -> F-009",
+      "value": "",
+      "threshold": "",
+      "interpretation": "Motif topologique ; parcours individuel et anomalie clinique non établis."
+    },
+    {
+      "hospital_group": "GHT-Atlantique",
+      "rule": "reciprocite",
+      "object": "F-009 -> F-014 -> F-009",
+      "value": "",
+      "threshold": "",
+      "interpretation": "Motif topologique ; parcours individuel et anomalie clinique non établis."
+    },
+    {
+      "hospital_group": "GHT-Atlantique",
+      "rule": "reciprocite",
+      "object": "F-009 -> F-015 -> F-009",
+      "value": "",
+      "threshold": "",
+      "interpretation": "Motif topologique ; parcours individuel et anomalie clinique non établis."
+    },
+    {
+      "hospital_group": "GHT-Atlantique",
+      "rule": "reciprocite",
+      "object": "F-009 -> F-016 -> F-009",
+      "value": "",
+      "threshold": "",
+      "interpretation": "Motif topologique ; parcours individuel et anomalie clinique non établis."
+    },
+    {
+      "hospital_group": "GHT-Atlantique",
+      "rule": "reciprocite",
+      "object": "F-009 -> F-018 -> F-009",
+      "value": "",
+      "threshold": "",
+      "interpretation": "Motif topologique ; parcours individuel et anomalie clinique non établis."
+    },
+    {
+      "hospital_group": "GHT-Atlantique",
+      "rule": "reciprocite",
+      "object": "F-009 -> F-019 -> F-009",
+      "value": "",
+      "threshold": "",
+      "interpretation": "Motif topologique ; parcours individuel et anomalie clinique non établis."
+    },
+    {
+      "hospital_group": "GHT-Atlantique",
+      "rule": "reciprocite",
+      "object": "F-009 -> F-020 -> F-009",
+      "value": "",
+      "threshold": "",
+      "interpretation": "Motif topologique ; parcours individuel et anomalie clinique non établis."
+    },
+    {
+      "hospital_group": "GHT-Atlantique",
+      "rule": "reciprocite",
+      "object": "F-010 -> F-011 -> F-010",
+      "value": "",
+      "threshold": "",
+      "interpretation": "Motif topologique ; parcours individuel et anomalie clinique non établis."
+    },
+    {
+      "hospital_group": "GHT-Atlantique",
+      "rule": "reciprocite",
+      "object": "F-010 -> F-012 -> F-010",
+      "value": "",
+      "threshold": "",
+      "interpretation": "Motif topologique ; parcours individuel et anomalie clinique non établis."
+    },
+    {
+      "hospital_group": "GHT-Atlantique",
+      "rule": "reciprocite",
+      "object": "F-010 -> F-013 -> F-010",
+      "value": "",
+      "threshold": "",
+      "interpretation": "Motif topologique ; parcours individuel et anomalie clinique non établis."
+    },
+    {
+      "hospital_group": "GHT-Atlantique",
+      "rule": "reciprocite",
+      "object": "F-010 -> F-014 -> F-010",
+      "value": "",
+      "threshold": "",
+      "interpretation": "Motif topologique ; parcours individuel et anomalie clinique non établis."
+    },
+    {
+      "hospital_group": "GHT-Atlantique",
+      "rule": "reciprocite",
+      "object": "F-010 -> F-015 -> F-010",
+      "value": "",
+      "threshold": "",
+      "interpretation": "Motif topologique ; parcours individuel et anomalie clinique non établis."
+    },
+    {
+      "hospital_group": "GHT-Atlantique",
+      "rule": "reciprocite",
+      "object": "F-010 -> F-016 -> F-010",
+      "value": "",
+      "threshold": "",
+      "interpretation": "Motif topologique ; parcours individuel et anomalie clinique non établis."
+    },
+    {
+      "hospital_group": "GHT-Atlantique",
+      "rule": "reciprocite",
+      "object": "F-010 -> F-017 -> F-010",
+      "value": "",
+      "threshold": "",
+      "interpretation": "Motif topologique ; parcours individuel et anomalie clinique non établis."
+    },
+    {
+      "hospital_group": "GHT-Atlantique",
+      "rule": "reciprocite",
+      "object": "F-010 -> F-018 -> F-010",
+      "value": "",
+      "threshold": "",
+      "interpretation": "Motif topologique ; parcours individuel et anomalie clinique non établis."
+    },
+    {
+      "hospital_group": "GHT-Atlantique",
+      "rule": "reciprocite",
+      "object": "F-010 -> F-019 -> F-010",
+      "value": "",
+      "threshold": "",
+      "interpretation": "Motif topologique ; parcours individuel et anomalie clinique non établis."
+    },
+    {
+      "hospital_group": "GHT-Atlantique",
+      "rule": "reciprocite",
+      "object": "F-010 -> F-020 -> F-010",
+      "value": "",
+      "threshold": "",
+      "interpretation": "Motif topologique ; parcours individuel et anomalie clinique non établis."
+    },
+    {
+      "hospital_group": "GHT-Atlantique",
+      "rule": "reciprocite",
+      "object": "F-011 -> F-013 -> F-011",
+      "value": "",
+      "threshold": "",
+      "interpretation": "Motif topologique ; parcours individuel et anomalie clinique non établis."
+    },
+    {
+      "hospital_group": "GHT-Atlantique",
+      "rule": "reciprocite",
+      "object": "F-011 -> F-014 -> F-011",
+      "value": "",
+      "threshold": "",
+      "interpretation": "Motif topologique ; parcours individuel et anomalie clinique non établis."
+    },
+    {
+      "hospital_group": "GHT-Atlantique",
+      "rule": "reciprocite",
+      "object": "F-011 -> F-015 -> F-011",
+      "value": "",
+      "threshold": "",
+      "interpretation": "Motif topologique ; parcours individuel et anomalie clinique non établis."
+    },
+    {
+      "hospital_group": "GHT-Atlantique",
+      "rule": "reciprocite",
+      "object": "F-011 -> F-016 -> F-011",
+      "value": "",
+      "threshold": "",
+      "interpretation": "Motif topologique ; parcours individuel et anomalie clinique non établis."
+    },
+    {
+      "hospital_group": "GHT-Atlantique",
+      "rule": "reciprocite",
+      "object": "F-011 -> F-017 -> F-011",
+      "value": "",
+      "threshold": "",
+      "interpretation": "Motif topologique ; parcours individuel et anomalie clinique non établis."
+    },
+    {
+      "hospital_group": "GHT-Atlantique",
+      "rule": "reciprocite",
+      "object": "F-011 -> F-019 -> F-011",
+      "value": "",
+      "threshold": "",
+      "interpretation": "Motif topologique ; parcours individuel et anomalie clinique non établis."
+    },
+    {
+      "hospital_group": "GHT-Atlantique",
+      "rule": "reciprocite",
+      "object": "F-011 -> F-020 -> F-011",
+      "value": "",
+      "threshold": "",
+      "interpretation": "Motif topologique ; parcours individuel et anomalie clinique non établis."
+    },
+    {
+      "hospital_group": "GHT-Atlantique",
+      "rule": "reciprocite",
+      "object": "F-012 -> F-013 -> F-012",
+      "value": "",
+      "threshold": "",
+      "interpretation": "Motif topologique ; parcours individuel et anomalie clinique non établis."
+    },
+    {
+      "hospital_group": "GHT-Atlantique",
+      "rule": "reciprocite",
+      "object": "F-012 -> F-015 -> F-012",
+      "value": "",
+      "threshold": "",
+      "interpretation": "Motif topologique ; parcours individuel et anomalie clinique non établis."
+    },
+    {
+      "hospital_group": "GHT-Atlantique",
+      "rule": "reciprocite",
+      "object": "F-012 -> F-016 -> F-012",
+      "value": "",
+      "threshold": "",
+      "interpretation": "Motif topologique ; parcours individuel et anomalie clinique non établis."
+    },
+    {
+      "hospital_group": "GHT-Atlantique",
+      "rule": "reciprocite",
+      "object": "F-012 -> F-018 -> F-012",
+      "value": "",
+      "threshold": "",
+      "interpretation": "Motif topologique ; parcours individuel et anomalie clinique non établis."
+    },
+    {
+      "hospital_group": "GHT-Atlantique",
+      "rule": "reciprocite",
+      "object": "F-012 -> F-019 -> F-012",
+      "value": "",
+      "threshold": "",
+      "interpretation": "Motif topologique ; parcours individuel et anomalie clinique non établis."
+    },
+    {
+      "hospital_group": "GHT-Atlantique",
+      "rule": "reciprocite",
+      "object": "F-013 -> F-014 -> F-013",
+      "value": "",
+      "threshold": "",
+      "interpretation": "Motif topologique ; parcours individuel et anomalie clinique non établis."
+    },
+    {
+      "hospital_group": "GHT-Atlantique",
+      "rule": "reciprocite",
+      "object": "F-013 -> F-015 -> F-013",
+      "value": "",
+      "threshold": "",
+      "interpretation": "Motif topologique ; parcours individuel et anomalie clinique non établis."
+    },
+    {
+      "hospital_group": "GHT-Atlantique",
+      "rule": "reciprocite",
+      "object": "F-013 -> F-016 -> F-013",
+      "value": "",
+      "threshold": "",
+      "interpretation": "Motif topologique ; parcours individuel et anomalie clinique non établis."
+    },
+    {
+      "hospital_group": "GHT-Atlantique",
+      "rule": "reciprocite",
+      "object": "F-013 -> F-017 -> F-013",
+      "value": "",
+      "threshold": "",
+      "interpretation": "Motif topologique ; parcours individuel et anomalie clinique non établis."
+    },
+    {
+      "hospital_group": "GHT-Atlantique",
+      "rule": "reciprocite",
+      "object": "F-013 -> F-019 -> F-013",
+      "value": "",
+      "threshold": "",
+      "interpretation": "Motif topologique ; parcours individuel et anomalie clinique non établis."
+    },
+    {
+      "hospital_group": "GHT-Atlantique",
+      "rule": "reciprocite",
+      "object": "F-013 -> F-020 -> F-013",
+      "value": "",
+      "threshold": "",
+      "interpretation": "Motif topologique ; parcours individuel et anomalie clinique non établis."
+    },
+    {
+      "hospital_group": "GHT-Atlantique",
+      "rule": "reciprocite",
+      "object": "F-014 -> F-016 -> F-014",
+      "value": "",
+      "threshold": "",
+      "interpretation": "Motif topologique ; parcours individuel et anomalie clinique non établis."
+    },
+    {
+      "hospital_group": "GHT-Atlantique",
+      "rule": "reciprocite",
+      "object": "F-014 -> F-018 -> F-014",
+      "value": "",
+      "threshold": "",
+      "interpretation": "Motif topologique ; parcours individuel et anomalie clinique non établis."
+    },
+    {
+      "hospital_group": "GHT-Atlantique",
+      "rule": "reciprocite",
+      "object": "F-014 -> F-019 -> F-014",
+      "value": "",
+      "threshold": "",
+      "interpretation": "Motif topologique ; parcours individuel et anomalie clinique non établis."
+    },
+    {
+      "hospital_group": "GHT-Atlantique",
+      "rule": "reciprocite",
+      "object": "F-014 -> F-020 -> F-014",
+      "value": "",
+      "threshold": "",
+      "interpretation": "Motif topologique ; parcours individuel et anomalie clinique non établis."
+    },
+    {
+      "hospital_group": "GHT-Atlantique",
+      "rule": "reciprocite",
+      "object": "F-015 -> F-017 -> F-015",
+      "value": "",
+      "threshold": "",
+      "interpretation": "Motif topologique ; parcours individuel et anomalie clinique non établis."
+    },
+    {
+      "hospital_group": "GHT-Atlantique",
+      "rule": "reciprocite",
+      "object": "F-015 -> F-019 -> F-015",
+      "value": "",
+      "threshold": "",
+      "interpretation": "Motif topologique ; parcours individuel et anomalie clinique non établis."
+    },
+    {
+      "hospital_group": "GHT-Atlantique",
+      "rule": "reciprocite",
+      "object": "F-016 -> F-018 -> F-016",
+      "value": "",
+      "threshold": "",
+      "interpretation": "Motif topologique ; parcours individuel et anomalie clinique non établis."
+    },
+    {
+      "hospital_group": "GHT-Atlantique",
+      "rule": "reciprocite",
+      "object": "F-016 -> F-019 -> F-016",
+      "value": "",
+      "threshold": "",
+      "interpretation": "Motif topologique ; parcours individuel et anomalie clinique non établis."
+    },
+    {
+      "hospital_group": "GHT-Atlantique",
+      "rule": "reciprocite",
+      "object": "F-016 -> F-020 -> F-016",
+      "value": "",
+      "threshold": "",
+      "interpretation": "Motif topologique ; parcours individuel et anomalie clinique non établis."
+    },
+    {
+      "hospital_group": "GHT-Atlantique",
+      "rule": "reciprocite",
+      "object": "F-017 -> F-018 -> F-017",
+      "value": "",
+      "threshold": "",
+      "interpretation": "Motif topologique ; parcours individuel et anomalie clinique non établis."
+    },
+    {
+      "hospital_group": "GHT-Atlantique",
+      "rule": "reciprocite",
+      "object": "F-017 -> F-019 -> F-017",
+      "value": "",
+      "threshold": "",
+      "interpretation": "Motif topologique ; parcours individuel et anomalie clinique non établis."
+    },
+    {
+      "hospital_group": "GHT-Atlantique",
+      "rule": "reciprocite",
+      "object": "F-018 -> F-019 -> F-018",
+      "value": "",
+      "threshold": "",
+      "interpretation": "Motif topologique ; parcours individuel et anomalie clinique non établis."
+    },
+    {
+      "hospital_group": "GHT-Atlantique",
+      "rule": "inDegree_superieur_moyenne_plus_2sigma",
+      "object": "F-019",
+      "value": 46,
+      "threshold": 45.103958566956905,
+      "interpretation": "Seuil exploratoire ajouté lors de la relecture ; explication métier nécessaire."
+    },
+    {
+      "hospital_group": "GHT-Atlantique",
+      "rule": "inDegree_superieur_moyenne_plus_2sigma",
+      "object": "F-015",
+      "value": 49,
+      "threshold": 45.103958566956905,
+      "interpretation": "Seuil exploratoire ajouté lors de la relecture ; explication métier nécessaire."
+    },
+    {
+      "hospital_group": "GHT-Nord",
+      "rule": "reciprocite",
+      "object": "F-031 -> F-032 -> F-031",
+      "value": "",
+      "threshold": "",
+      "interpretation": "Motif topologique ; parcours individuel et anomalie clinique non établis."
+    },
+    {
+      "hospital_group": "GHT-Nord",
+      "rule": "reciprocite",
+      "object": "F-031 -> F-033 -> F-031",
+      "value": "",
+      "threshold": "",
+      "interpretation": "Motif topologique ; parcours individuel et anomalie clinique non établis."
+    },
+    {
+      "hospital_group": "GHT-Nord",
+      "rule": "reciprocite",
+      "object": "F-031 -> F-034 -> F-031",
+      "value": "",
+      "threshold": "",
+      "interpretation": "Motif topologique ; parcours individuel et anomalie clinique non établis."
+    },
+    {
+      "hospital_group": "GHT-Nord",
+      "rule": "reciprocite",
+      "object": "F-031 -> F-035 -> F-031",
+      "value": "",
+      "threshold": "",
+      "interpretation": "Motif topologique ; parcours individuel et anomalie clinique non établis."
+    },
+    {
+      "hospital_group": "GHT-Nord",
+      "rule": "reciprocite",
+      "object": "F-031 -> F-036 -> F-031",
+      "value": "",
+      "threshold": "",
+      "interpretation": "Motif topologique ; parcours individuel et anomalie clinique non établis."
+    },
+    {
+      "hospital_group": "GHT-Nord",
+      "rule": "reciprocite",
+      "object": "F-031 -> F-037 -> F-031",
+      "value": "",
+      "threshold": "",
+      "interpretation": "Motif topologique ; parcours individuel et anomalie clinique non établis."
+    },
+    {
+      "hospital_group": "GHT-Nord",
+      "rule": "reciprocite",
+      "object": "F-031 -> F-038 -> F-031",
+      "value": "",
+      "threshold": "",
+      "interpretation": "Motif topologique ; parcours individuel et anomalie clinique non établis."
+    },
+    {
+      "hospital_group": "GHT-Nord",
+      "rule": "reciprocite",
+      "object": "F-031 -> F-039 -> F-031",
+      "value": "",
+      "threshold": "",
+      "interpretation": "Motif topologique ; parcours individuel et anomalie clinique non établis."
+    },
+    {
+      "hospital_group": "GHT-Nord",
+      "rule": "reciprocite",
+      "object": "F-031 -> F-040 -> F-031",
+      "value": "",
+      "threshold": "",
+      "interpretation": "Motif topologique ; parcours individuel et anomalie clinique non établis."
+    },
+    {
+      "hospital_group": "GHT-Nord",
+      "rule": "reciprocite",
+      "object": "F-032 -> F-033 -> F-032",
+      "value": "",
+      "threshold": "",
+      "interpretation": "Motif topologique ; parcours individuel et anomalie clinique non établis."
+    },
+    {
+      "hospital_group": "GHT-Nord",
+      "rule": "reciprocite",
+      "object": "F-032 -> F-034 -> F-032",
+      "value": "",
+      "threshold": "",
+      "interpretation": "Motif topologique ; parcours individuel et anomalie clinique non établis."
+    },
+    {
+      "hospital_group": "GHT-Nord",
+      "rule": "reciprocite",
+      "object": "F-032 -> F-035 -> F-032",
+      "value": "",
+      "threshold": "",
+      "interpretation": "Motif topologique ; parcours individuel et anomalie clinique non établis."
+    },
+    {
+      "hospital_group": "GHT-Nord",
+      "rule": "reciprocite",
+      "object": "F-032 -> F-036 -> F-032",
+      "value": "",
+      "threshold": "",
+      "interpretation": "Motif topologique ; parcours individuel et anomalie clinique non établis."
+    },
+    {
+      "hospital_group": "GHT-Nord",
+      "rule": "reciprocite",
+      "object": "F-032 -> F-037 -> F-032",
+      "value": "",
+      "threshold": "",
+      "interpretation": "Motif topologique ; parcours individuel et anomalie clinique non établis."
+    },
+    {
+      "hospital_group": "GHT-Nord",
+      "rule": "reciprocite",
+      "object": "F-032 -> F-038 -> F-032",
+      "value": "",
+      "threshold": "",
+      "interpretation": "Motif topologique ; parcours individuel et anomalie clinique non établis."
+    },
+    {
+      "hospital_group": "GHT-Nord",
+      "rule": "reciprocite",
+      "object": "F-032 -> F-040 -> F-032",
+      "value": "",
+      "threshold": "",
+      "interpretation": "Motif topologique ; parcours individuel et anomalie clinique non établis."
+    },
+    {
+      "hospital_group": "GHT-Nord",
+      "rule": "reciprocite",
+      "object": "F-033 -> F-034 -> F-033",
+      "value": "",
+      "threshold": "",
+      "interpretation": "Motif topologique ; parcours individuel et anomalie clinique non établis."
+    },
+    {
+      "hospital_group": "GHT-Nord",
+      "rule": "reciprocite",
+      "object": "F-033 -> F-035 -> F-033",
+      "value": "",
+      "threshold": "",
+      "interpretation": "Motif topologique ; parcours individuel et anomalie clinique non établis."
+    },
+    {
+      "hospital_group": "GHT-Nord",
+      "rule": "reciprocite",
+      "object": "F-033 -> F-036 -> F-033",
+      "value": "",
+      "threshold": "",
+      "interpretation": "Motif topologique ; parcours individuel et anomalie clinique non établis."
+    },
+    {
+      "hospital_group": "GHT-Nord",
+      "rule": "reciprocite",
+      "object": "F-033 -> F-037 -> F-033",
+      "value": "",
+      "threshold": "",
+      "interpretation": "Motif topologique ; parcours individuel et anomalie clinique non établis."
+    },
+    {
+      "hospital_group": "GHT-Nord",
+      "rule": "reciprocite",
+      "object": "F-033 -> F-038 -> F-033",
+      "value": "",
+      "threshold": "",
+      "interpretation": "Motif topologique ; parcours individuel et anomalie clinique non établis."
+    },
+    {
+      "hospital_group": "GHT-Nord",
+      "rule": "reciprocite",
+      "object": "F-033 -> F-039 -> F-033",
+      "value": "",
+      "threshold": "",
+      "interpretation": "Motif topologique ; parcours individuel et anomalie clinique non établis."
+    },
+    {
+      "hospital_group": "GHT-Nord",
+      "rule": "reciprocite",
+      "object": "F-033 -> F-040 -> F-033",
+      "value": "",
+      "threshold": "",
+      "interpretation": "Motif topologique ; parcours individuel et anomalie clinique non établis."
+    },
+    {
+      "hospital_group": "GHT-Nord",
+      "rule": "reciprocite",
+      "object": "F-034 -> F-035 -> F-034",
+      "value": "",
+      "threshold": "",
+      "interpretation": "Motif topologique ; parcours individuel et anomalie clinique non établis."
+    },
+    {
+      "hospital_group": "GHT-Nord",
+      "rule": "reciprocite",
+      "object": "F-034 -> F-036 -> F-034",
+      "value": "",
+      "threshold": "",
+      "interpretation": "Motif topologique ; parcours individuel et anomalie clinique non établis."
+    },
+    {
+      "hospital_group": "GHT-Nord",
+      "rule": "reciprocite",
+      "object": "F-034 -> F-037 -> F-034",
+      "value": "",
+      "threshold": "",
+      "interpretation": "Motif topologique ; parcours individuel et anomalie clinique non établis."
+    },
+    {
+      "hospital_group": "GHT-Nord",
+      "rule": "reciprocite",
+      "object": "F-034 -> F-038 -> F-034",
+      "value": "",
+      "threshold": "",
+      "interpretation": "Motif topologique ; parcours individuel et anomalie clinique non établis."
+    },
+    {
+      "hospital_group": "GHT-Nord",
+      "rule": "reciprocite",
+      "object": "F-034 -> F-039 -> F-034",
+      "value": "",
+      "threshold": "",
+      "interpretation": "Motif topologique ; parcours individuel et anomalie clinique non établis."
+    },
+    {
+      "hospital_group": "GHT-Nord",
+      "rule": "reciprocite",
+      "object": "F-034 -> F-040 -> F-034",
+      "value": "",
+      "threshold": "",
+      "interpretation": "Motif topologique ; parcours individuel et anomalie clinique non établis."
+    },
+    {
+      "hospital_group": "GHT-Nord",
+      "rule": "reciprocite",
+      "object": "F-035 -> F-038 -> F-035",
+      "value": "",
+      "threshold": "",
+      "interpretation": "Motif topologique ; parcours individuel et anomalie clinique non établis."
+    },
+    {
+      "hospital_group": "GHT-Nord",
+      "rule": "reciprocite",
+      "object": "F-035 -> F-039 -> F-035",
+      "value": "",
+      "threshold": "",
+      "interpretation": "Motif topologique ; parcours individuel et anomalie clinique non établis."
+    },
+    {
+      "hospital_group": "GHT-Nord",
+      "rule": "reciprocite",
+      "object": "F-035 -> F-040 -> F-035",
+      "value": "",
+      "threshold": "",
+      "interpretation": "Motif topologique ; parcours individuel et anomalie clinique non établis."
+    },
+    {
+      "hospital_group": "GHT-Nord",
+      "rule": "reciprocite",
+      "object": "F-036 -> F-037 -> F-036",
+      "value": "",
+      "threshold": "",
+      "interpretation": "Motif topologique ; parcours individuel et anomalie clinique non établis."
+    },
+    {
+      "hospital_group": "GHT-Nord",
+      "rule": "reciprocite",
+      "object": "F-036 -> F-038 -> F-036",
+      "value": "",
+      "threshold": "",
+      "interpretation": "Motif topologique ; parcours individuel et anomalie clinique non établis."
+    },
+    {
+      "hospital_group": "GHT-Nord",
+      "rule": "reciprocite",
+      "object": "F-036 -> F-039 -> F-036",
+      "value": "",
+      "threshold": "",
+      "interpretation": "Motif topologique ; parcours individuel et anomalie clinique non établis."
+    },
+    {
+      "hospital_group": "GHT-Nord",
+      "rule": "reciprocite",
+      "object": "F-036 -> F-040 -> F-036",
+      "value": "",
+      "threshold": "",
+      "interpretation": "Motif topologique ; parcours individuel et anomalie clinique non établis."
+    },
+    {
+      "hospital_group": "GHT-Nord",
+      "rule": "reciprocite",
+      "object": "F-037 -> F-038 -> F-037",
+      "value": "",
+      "threshold": "",
+      "interpretation": "Motif topologique ; parcours individuel et anomalie clinique non établis."
+    },
+    {
+      "hospital_group": "GHT-Nord",
+      "rule": "reciprocite",
+      "object": "F-037 -> F-039 -> F-037",
+      "value": "",
+      "threshold": "",
+      "interpretation": "Motif topologique ; parcours individuel et anomalie clinique non établis."
+    },
+    {
+      "hospital_group": "GHT-Nord",
+      "rule": "reciprocite",
+      "object": "F-037 -> F-040 -> F-037",
+      "value": "",
+      "threshold": "",
+      "interpretation": "Motif topologique ; parcours individuel et anomalie clinique non établis."
+    },
+    {
+      "hospital_group": "GHT-Nord",
+      "rule": "reciprocite",
+      "object": "F-038 -> F-039 -> F-038",
+      "value": "",
+      "threshold": "",
+      "interpretation": "Motif topologique ; parcours individuel et anomalie clinique non établis."
+    },
+    {
+      "hospital_group": "GHT-Nord",
+      "rule": "reciprocite",
+      "object": "F-038 -> F-040 -> F-038",
+      "value": "",
+      "threshold": "",
+      "interpretation": "Motif topologique ; parcours individuel et anomalie clinique non établis."
+    },
+    {
+      "hospital_group": "GHT-Sud",
+      "rule": "reciprocite",
+      "object": "F-021 -> F-022 -> F-021",
+      "value": "",
+      "threshold": "",
+      "interpretation": "Motif topologique ; parcours individuel et anomalie clinique non établis."
+    },
+    {
+      "hospital_group": "GHT-Sud",
+      "rule": "reciprocite",
+      "object": "F-021 -> F-023 -> F-021",
+      "value": "",
+      "threshold": "",
+      "interpretation": "Motif topologique ; parcours individuel et anomalie clinique non établis."
+    },
+    {
+      "hospital_group": "GHT-Sud",
+      "rule": "reciprocite",
+      "object": "F-021 -> F-024 -> F-021",
+      "value": "",
+      "threshold": "",
+      "interpretation": "Motif topologique ; parcours individuel et anomalie clinique non établis."
+    },
+    {
+      "hospital_group": "GHT-Sud",
+      "rule": "reciprocite",
+      "object": "F-021 -> F-025 -> F-021",
+      "value": "",
+      "threshold": "",
+      "interpretation": "Motif topologique ; parcours individuel et anomalie clinique non établis."
+    },
+    {
+      "hospital_group": "GHT-Sud",
+      "rule": "reciprocite",
+      "object": "F-021 -> F-026 -> F-021",
+      "value": "",
+      "threshold": "",
+      "interpretation": "Motif topologique ; parcours individuel et anomalie clinique non établis."
+    },
+    {
+      "hospital_group": "GHT-Sud",
+      "rule": "reciprocite",
+      "object": "F-021 -> F-027 -> F-021",
+      "value": "",
+      "threshold": "",
+      "interpretation": "Motif topologique ; parcours individuel et anomalie clinique non établis."
+    },
+    {
+      "hospital_group": "GHT-Sud",
+      "rule": "reciprocite",
+      "object": "F-021 -> F-028 -> F-021",
+      "value": "",
+      "threshold": "",
+      "interpretation": "Motif topologique ; parcours individuel et anomalie clinique non établis."
+    },
+    {
+      "hospital_group": "GHT-Sud",
+      "rule": "reciprocite",
+      "object": "F-021 -> F-029 -> F-021",
+      "value": "",
+      "threshold": "",
+      "interpretation": "Motif topologique ; parcours individuel et anomalie clinique non établis."
+    },
+    {
+      "hospital_group": "GHT-Sud",
+      "rule": "reciprocite",
+      "object": "F-021 -> F-030 -> F-021",
+      "value": "",
+      "threshold": "",
+      "interpretation": "Motif topologique ; parcours individuel et anomalie clinique non établis."
+    },
+    {
+      "hospital_group": "GHT-Sud",
+      "rule": "reciprocite",
+      "object": "F-022 -> F-023 -> F-022",
+      "value": "",
+      "threshold": "",
+      "interpretation": "Motif topologique ; parcours individuel et anomalie clinique non établis."
+    },
+    {
+      "hospital_group": "GHT-Sud",
+      "rule": "reciprocite",
+      "object": "F-022 -> F-024 -> F-022",
+      "value": "",
+      "threshold": "",
+      "interpretation": "Motif topologique ; parcours individuel et anomalie clinique non établis."
+    },
+    {
+      "hospital_group": "GHT-Sud",
+      "rule": "reciprocite",
+      "object": "F-022 -> F-025 -> F-022",
+      "value": "",
+      "threshold": "",
+      "interpretation": "Motif topologique ; parcours individuel et anomalie clinique non établis."
+    },
+    {
+      "hospital_group": "GHT-Sud",
+      "rule": "reciprocite",
+      "object": "F-022 -> F-026 -> F-022",
+      "value": "",
+      "threshold": "",
+      "interpretation": "Motif topologique ; parcours individuel et anomalie clinique non établis."
+    },
+    {
+      "hospital_group": "GHT-Sud",
+      "rule": "reciprocite",
+      "object": "F-022 -> F-027 -> F-022",
+      "value": "",
+      "threshold": "",
+      "interpretation": "Motif topologique ; parcours individuel et anomalie clinique non établis."
+    },
+    {
+      "hospital_group": "GHT-Sud",
+      "rule": "reciprocite",
+      "object": "F-022 -> F-028 -> F-022",
+      "value": "",
+      "threshold": "",
+      "interpretation": "Motif topologique ; parcours individuel et anomalie clinique non établis."
+    },
+    {
+      "hospital_group": "GHT-Sud",
+      "rule": "reciprocite",
+      "object": "F-022 -> F-029 -> F-022",
+      "value": "",
+      "threshold": "",
+      "interpretation": "Motif topologique ; parcours individuel et anomalie clinique non établis."
+    },
+    {
+      "hospital_group": "GHT-Sud",
+      "rule": "reciprocite",
+      "object": "F-022 -> F-030 -> F-022",
+      "value": "",
+      "threshold": "",
+      "interpretation": "Motif topologique ; parcours individuel et anomalie clinique non établis."
+    },
+    {
+      "hospital_group": "GHT-Sud",
+      "rule": "reciprocite",
+      "object": "F-023 -> F-024 -> F-023",
+      "value": "",
+      "threshold": "",
+      "interpretation": "Motif topologique ; parcours individuel et anomalie clinique non établis."
+    },
+    {
+      "hospital_group": "GHT-Sud",
+      "rule": "reciprocite",
+      "object": "F-023 -> F-025 -> F-023",
+      "value": "",
+      "threshold": "",
+      "interpretation": "Motif topologique ; parcours individuel et anomalie clinique non établis."
+    },
+    {
+      "hospital_group": "GHT-Sud",
+      "rule": "reciprocite",
+      "object": "F-023 -> F-026 -> F-023",
+      "value": "",
+      "threshold": "",
+      "interpretation": "Motif topologique ; parcours individuel et anomalie clinique non établis."
+    },
+    {
+      "hospital_group": "GHT-Sud",
+      "rule": "reciprocite",
+      "object": "F-023 -> F-027 -> F-023",
+      "value": "",
+      "threshold": "",
+      "interpretation": "Motif topologique ; parcours individuel et anomalie clinique non établis."
+    },
+    {
+      "hospital_group": "GHT-Sud",
+      "rule": "reciprocite",
+      "object": "F-023 -> F-030 -> F-023",
+      "value": "",
+      "threshold": "",
+      "interpretation": "Motif topologique ; parcours individuel et anomalie clinique non établis."
+    },
+    {
+      "hospital_group": "GHT-Sud",
+      "rule": "reciprocite",
+      "object": "F-024 -> F-025 -> F-024",
+      "value": "",
+      "threshold": "",
+      "interpretation": "Motif topologique ; parcours individuel et anomalie clinique non établis."
+    },
+    {
+      "hospital_group": "GHT-Sud",
+      "rule": "reciprocite",
+      "object": "F-024 -> F-026 -> F-024",
+      "value": "",
+      "threshold": "",
+      "interpretation": "Motif topologique ; parcours individuel et anomalie clinique non établis."
+    },
+    {
+      "hospital_group": "GHT-Sud",
+      "rule": "reciprocite",
+      "object": "F-024 -> F-027 -> F-024",
+      "value": "",
+      "threshold": "",
+      "interpretation": "Motif topologique ; parcours individuel et anomalie clinique non établis."
+    },
+    {
+      "hospital_group": "GHT-Sud",
+      "rule": "reciprocite",
+      "object": "F-024 -> F-028 -> F-024",
+      "value": "",
+      "threshold": "",
+      "interpretation": "Motif topologique ; parcours individuel et anomalie clinique non établis."
+    },
+    {
+      "hospital_group": "GHT-Sud",
+      "rule": "reciprocite",
+      "object": "F-025 -> F-026 -> F-025",
+      "value": "",
+      "threshold": "",
+      "interpretation": "Motif topologique ; parcours individuel et anomalie clinique non établis."
+    },
+    {
+      "hospital_group": "GHT-Sud",
+      "rule": "reciprocite",
+      "object": "F-025 -> F-028 -> F-025",
+      "value": "",
+      "threshold": "",
+      "interpretation": "Motif topologique ; parcours individuel et anomalie clinique non établis."
+    },
+    {
+      "hospital_group": "GHT-Sud",
+      "rule": "reciprocite",
+      "object": "F-025 -> F-029 -> F-025",
+      "value": "",
+      "threshold": "",
+      "interpretation": "Motif topologique ; parcours individuel et anomalie clinique non établis."
+    },
+    {
+      "hospital_group": "GHT-Sud",
+      "rule": "reciprocite",
+      "object": "F-025 -> F-030 -> F-025",
+      "value": "",
+      "threshold": "",
+      "interpretation": "Motif topologique ; parcours individuel et anomalie clinique non établis."
+    },
+    {
+      "hospital_group": "GHT-Sud",
+      "rule": "reciprocite",
+      "object": "F-026 -> F-027 -> F-026",
+      "value": "",
+      "threshold": "",
+      "interpretation": "Motif topologique ; parcours individuel et anomalie clinique non établis."
+    },
+    {
+      "hospital_group": "GHT-Sud",
+      "rule": "reciprocite",
+      "object": "F-026 -> F-028 -> F-026",
+      "value": "",
+      "threshold": "",
+      "interpretation": "Motif topologique ; parcours individuel et anomalie clinique non établis."
+    },
+    {
+      "hospital_group": "GHT-Sud",
+      "rule": "reciprocite",
+      "object": "F-026 -> F-029 -> F-026",
+      "value": "",
+      "threshold": "",
+      "interpretation": "Motif topologique ; parcours individuel et anomalie clinique non établis."
+    },
+    {
+      "hospital_group": "GHT-Sud",
+      "rule": "reciprocite",
+      "object": "F-026 -> F-030 -> F-026",
+      "value": "",
+      "threshold": "",
+      "interpretation": "Motif topologique ; parcours individuel et anomalie clinique non établis."
+    },
+    {
+      "hospital_group": "GHT-Sud",
+      "rule": "reciprocite",
+      "object": "F-027 -> F-028 -> F-027",
+      "value": "",
+      "threshold": "",
+      "interpretation": "Motif topologique ; parcours individuel et anomalie clinique non établis."
+    },
+    {
+      "hospital_group": "GHT-Sud",
+      "rule": "reciprocite",
+      "object": "F-027 -> F-029 -> F-027",
+      "value": "",
+      "threshold": "",
+      "interpretation": "Motif topologique ; parcours individuel et anomalie clinique non établis."
+    },
+    {
+      "hospital_group": "GHT-Sud",
+      "rule": "reciprocite",
+      "object": "F-027 -> F-030 -> F-027",
+      "value": "",
+      "threshold": "",
+      "interpretation": "Motif topologique ; parcours individuel et anomalie clinique non établis."
+    },
+    {
+      "hospital_group": "GHT-Sud",
+      "rule": "reciprocite",
+      "object": "F-028 -> F-029 -> F-028",
+      "value": "",
+      "threshold": "",
+      "interpretation": "Motif topologique ; parcours individuel et anomalie clinique non établis."
+    },
+    {
+      "hospital_group": "GHT-Sud",
+      "rule": "reciprocite",
+      "object": "F-028 -> F-030 -> F-028",
+      "value": "",
+      "threshold": "",
+      "interpretation": "Motif topologique ; parcours individuel et anomalie clinique non établis."
+    },
+    {
+      "hospital_group": "GHT-Sud",
+      "rule": "reciprocite",
+      "object": "F-029 -> F-030 -> F-029",
+      "value": "",
+      "threshold": "",
+      "interpretation": "Motif topologique ; parcours individuel et anomalie clinique non établis."
+    }
+  ]
+}

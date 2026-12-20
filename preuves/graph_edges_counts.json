@@ -1,0 +1,62 @@
+[
+  {
+    "hospital_group": "GHT-Atlantique",
+    "relationship": "ADMITTED_AT",
+    "count": 6094
+  },
+  {
+    "hospital_group": "GHT-Atlantique",
+    "relationship": "HAS_DEPARTMENT",
+    "count": 80
+  },
+  {
+    "hospital_group": "GHT-Atlantique",
+    "relationship": "TRANSFERRED_TO",
+    "count": 923
+  },
+  {
+    "hospital_group": "GHT-Atlantique",
+    "relationship": "TREATED_IN",
+    "count": 6094
+  },
+  {
+    "hospital_group": "GHT-Nord",
+    "relationship": "ADMITTED_AT",
+    "count": 3115
+  },
+  {
+    "hospital_group": "GHT-Nord",
+    "relationship": "HAS_DEPARTMENT",
+    "count": 40
+  },
+  {
+    "hospital_group": "GHT-Nord",
+    "relationship": "TRANSFERRED_TO",
+    "count": 453
+  },
+  {
+    "hospital_group": "GHT-Nord",
+    "relationship": "TREATED_IN",
+    "count": 3115
+  },
+  {
+    "hospital_group": "GHT-Sud",
+    "relationship": "ADMITTED_AT",
+    "count": 3041
+  },
+  {
+    "hospital_group": "GHT-Sud",
+    "relationship": "HAS_DEPARTMENT",
+    "count": 40
+  },
+  {
+    "hospital_group": "GHT-Sud",
+    "relationship": "TRANSFERRED_TO",
+    "count": 472
+  },
+  {
+    "hospital_group": "GHT-Sud",
+    "relationship": "TREATED_IN",
+    "count": 3041
+  }
+]

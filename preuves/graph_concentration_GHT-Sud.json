@@ -1,0 +1,92 @@
+[
+  {
+    "id": "F-024",
+    "hospital_group": "GHT-Sud",
+    "inDegree": 28,
+    "outDegree": 16,
+    "degree": 44,
+    "received_share": 0.11244979919678715,
+    "high_share": false
+  },
+  {
+    "id": "F-027",
+    "hospital_group": "GHT-Sud",
+    "inDegree": 28,
+    "outDegree": 28,
+    "degree": 56,
+    "received_share": 0.11244979919678715,
+    "high_share": false
+  },
+  {
+    "id": "F-028",
+    "hospital_group": "GHT-Sud",
+    "inDegree": 27,
+    "outDegree": 27,
+    "degree": 54,
+    "received_share": 0.10843373493975904,
+    "high_share": false
+  },
+  {
+    "id": "F-030",
+    "hospital_group": "GHT-Sud",
+    "inDegree": 26,
+    "outDegree": 30,
+    "degree": 56,
+    "received_share": 0.10441767068273092,
+    "high_share": false
+  },
+  {
+    "id": "F-026",
+    "hospital_group": "GHT-Sud",
+    "inDegree": 25,
+    "outDegree": 33,
+    "degree": 58,
+    "received_share": 0.10040160642570281,
+    "high_share": false
+  },
+  {
+    "id": "F-022",
+    "hospital_group": "GHT-Sud",
+    "inDegree": 25,
+    "outDegree": 28,
+    "degree": 53,
+    "received_share": 0.10040160642570281,
+    "high_share": false
+  },
+  {
+    "id": "F-029",
+    "hospital_group": "GHT-Sud",
+    "inDegree": 24,
+    "outDegree": 23,
+    "degree": 47,
+    "received_share": 0.0963855421686747,
+    "high_share": false
+  },
+  {
+    "id": "F-025",
+    "hospital_group": "GHT-Sud",
+    "inDegree": 23,
+    "outDegree": 18,
+    "degree": 41,
+    "received_share": 0.09236947791164658,
+    "high_share": false
+  },
+  {
+    "id": "F-023",
+    "hospital_group": "GHT-Sud",
+    "inDegree": 22,
+    "outDegree": 19,
+    "degree": 41,
+    "received_share": 0.08835341365461848,
+    "high_share": false
+  },
+  {
+    "id": "F-021",
+    "hospital_group": "GHT-Sud",
+    "inDegree": 21,
+    "outDegree": 27,
+    "degree": 48,
+    "received_share": 0.08433734939759036,
+    "high_share": false
+  }
+]

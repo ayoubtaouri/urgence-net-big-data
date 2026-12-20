@@ -1,0 +1,47 @@
+[
+  {
+    "hospital_group": "GHT-Atlantique",
+    "vertex_type": "DEPARTMENT",
+    "count": 80
+  },
+  {
+    "hospital_group": "GHT-Atlantique",
+    "vertex_type": "FACILITY",
+    "count": 20
+  },
+  {
+    "hospital_group": "GHT-Atlantique",
+    "vertex_type": "PATIENT",
+    "count": 4442
+  },
+  {
+    "hospital_group": "GHT-Nord",
+    "vertex_type": "DEPARTMENT",
+    "count": 40
+  },
+  {
+    "hospital_group": "GHT-Nord",
+    "vertex_type": "FACILITY",
+    "count": 10
+  },
+  {
+    "hospital_group": "GHT-Nord",
+    "vertex_type": "PATIENT",
+    "count": 1341
+  },
+  {
+    "hospital_group": "GHT-Sud",
+    "vertex_type": "DEPARTMENT",
+    "count": 40
+  },
+  {
+    "hospital_group": "GHT-Sud",
+    "vertex_type": "FACILITY",
+    "count": 10
+  },
+  {
+    "hospital_group": "GHT-Sud",
+    "vertex_type": "PATIENT",
+    "count": 922
+  }
+]

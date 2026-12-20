@@ -1,0 +1,8 @@
+{
+  "patient_transfers_threshold": 4,
+  "received_share_threshold": 0.3,
+  "loops": "Réciprocité topologique ; ne prouve pas un retour du même patient.",
+  "group_boundary": "Sous-graphes induits intragroupe ; contrôle intergroupe effectué séparément.",
+  "patient_group": "Groupe canonique lexical et liste affiliations ; arêtes groupées selon établissement source.",
+  "alert_limits": "Données synthétiques sans vérité terrain clinique : ne pas revendiquer précision/rappel réels."
+}

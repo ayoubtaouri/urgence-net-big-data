@@ -1,0 +1,127 @@
+[
+  {
+    "query": "gold_sessions",
+    "id": "5f7e9ce3-d99d-4a17-8350-da4eaeff1a72",
+    "runId": "f0522b9f-eb63-4a8d-af97-197f10beafbb",
+    "name": "gold_sessions",
+    "timestamp": "2026-12-13T19:02:08.199Z",
+    "batchId": 0,
+    "numInputRows": 9028,
+    "inputRowsPerSecond": 0.0,
+    "processedRowsPerSecond": 362.5411613525018,
+    "durationMs": {
+      "addBatch": 13125,
+      "commitOffsets": 138,
+      "getBatch": 9958,
+      "latestOffset": 305,
+      "queryPlanning": 1093,
+      "triggerExecution": 24896,
+      "walCommit": 172
+    },
+    "eventTime": {
+      "avg": "2026-12-14T02:44:53.930Z",
+      "max": "2026-12-14T10:40:42.274Z",
+      "min": "2026-12-13T18:48:18.274Z",
+      "watermark": "1970-01-01T00:00:00.000Z"
+    },
+    "stateOperators": [
+      {
+        "operatorName": "defaultName",
+        "numRowsTotal": 1239,
+        "numRowsUpdated": 1239,
+        "allUpdatesTimeMs": 317,
+        "numRowsRemoved": 0,
+        "allRemovalsTimeMs": 293,
+        "commitTimeMs": 465,
+        "memoryUsedBytes": 367632,
+        "numRowsDroppedByWatermark": 0,
+        "numShufflePartitions": 4,
+        "numStateStoreInstances": 4,
+        "customMetrics": {
+          "loadedMapCacheHitCount": 0,
+          "loadedMapCacheMissCount": 0,
+          "stateOnCurrentVersionSizeBytes": 367056
+        }
+      }
+    ],
+    "sources": [
+      {
+        "description": "FileStreamSource[s3a://lake/silver/urgences_clean]",
+        "startOffset": null,
+        "endOffset": {
+          "logOffset": 0
+        },
+        "latestOffset": null,
+        "numInputRows": 9028,
+        "inputRowsPerSecond": 0.0,
+        "processedRowsPerSecond": 362.5411613525018
+      }
+    ],
+    "sink": {
+      "description": "FileSink[s3a://lake/gold/desk_sessions/]",
+      "numOutputRows": -1
+    }
+  },
+  {
+    "query": "gold_sessions",
+    "id": "5f7e9ce3-d99d-4a17-8350-da4eaeff1a72",
+    "runId": "f0522b9f-eb63-4a8d-af97-197f10beafbb",
+    "name": "gold_sessions",
+    "timestamp": "2026-12-13T19:02:33.128Z",
+    "batchId": 1,
+    "numInputRows": 0,
+    "inputRowsPerSecond": 0.0,
+    "processedRowsPerSecond": 0.0,
+    "durationMs": {
+      "addBatch": 2006,
+      "commitOffsets": 138,
+      "getBatch": 1,
+      "latestOffset": 0,
+      "queryPlanning": 83,
+      "triggerExecution": 2373,
+      "walCommit": 130
+    },
+    "eventTime": {
+      "watermark": "2026-12-14T10:30:42.274Z"
+    },
+    "stateOperators": [
+      {
+        "operatorName": "defaultName",
+        "numRowsTotal": 18,
+        "numRowsUpdated": 0,
+        "allUpdatesTimeMs": 0,
+        "numRowsRemoved": 1221,
+        "allRemovalsTimeMs": 266,
+        "commitTimeMs": 365,
+        "memoryUsedBytes": 408168,
+        "numRowsDroppedByWatermark": 0,
+        "numShufflePartitions": 4,
+        "numStateStoreInstances": 4,
+        "customMetrics": {
+          "loadedMapCacheHitCount": 8,
+          "loadedMapCacheMissCount": 0,
+          "stateOnCurrentVersionSizeBytes": 44056
+        }
+      }
+    ],
+    "sources": [
+      {
+        "description": "FileStreamSource[s3a://lake/silver/urgences_clean]",
+        "startOffset": {
+          "logOffset": 0
+        },
+        "endOffset": {
+          "logOffset": 0
+        },
+        "latestOffset": null,
+        "numInputRows": 0,
+        "inputRowsPerSecond": 0.0,
+        "processedRowsPerSecond": 0.0
+      }
+    ],
+    "sink": {
+      "description": "FileSink[s3a://lake/gold/desk_sessions/]",
+      "numOutputRows": -1
+    }
+  }
+]

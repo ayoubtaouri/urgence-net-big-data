@@ -1,0 +1,1202 @@
+[
+  {
+    "patient_id": "P-00002",
+    "facility_a": "F-024",
+    "facility_b": "F-030",
+    "hospital_group": "GHT-Sud"
+  },
+  {
+    "patient_id": "P-00009",
+    "facility_a": "F-012",
+    "facility_b": "F-014",
+    "hospital_group": "GHT-Atlantique"
+  },
+  {
+    "patient_id": "P-00014",
+    "facility_a": "F-022",
+    "facility_b": "F-031",
+    "hospital_group": "GHT-Sud"
+  },
+  {
+    "patient_id": "P-00015",
+    "facility_a": "F-018",
+    "facility_b": "F-030",
+    "hospital_group": "GHT-Atlantique"
+  },
+  {
+    "patient_id": "P-00015",
+    "facility_a": "F-014",
+    "facility_b": "F-018",
+    "hospital_group": "GHT-Atlantique"
+  },
+  {
+    "patient_id": "P-00015",
+    "facility_a": "F-005",
+    "facility_b": "F-014",
+    "hospital_group": "GHT-Atlantique"
+  },
+  {
+    "patient_id": "P-00015",
+    "facility_a": "F-014",
+    "facility_b": "F-030",
+    "hospital_group": "GHT-Atlantique"
+  },
+  {
+    "patient_id": "P-00015",
+    "facility_a": "F-005",
+    "facility_b": "F-018",
+    "hospital_group": "GHT-Atlantique"
+  },
+  {
+    "patient_id": "P-00015",
+    "facility_a": "F-005",
+    "facility_b": "F-030",
+    "hospital_group": "GHT-Atlantique"
+  },
+  {
+    "patient_id": "P-00017",
+    "facility_a": "F-018",
+    "facility_b": "F-022",
+    "hospital_group": "GHT-Atlantique"
+  },
+  {
+    "patient_id": "P-00017",
+    "facility_a": "F-005",
+    "facility_b": "F-018",
+    "hospital_group": "GHT-Atlantique"
+  },
+  {
+    "patient_id": "P-00017",
+    "facility_a": "F-018",
+    "facility_b": "F-021",
+    "hospital_group": "GHT-Atlantique"
+  },
+  {
+    "patient_id": "P-00017",
+    "facility_a": "F-005",
+    "facility_b": "F-021",
+    "hospital_group": "GHT-Atlantique"
+  },
+  {
+    "patient_id": "P-00017",
+    "facility_a": "F-005",
+    "facility_b": "F-022",
+    "hospital_group": "GHT-Atlantique"
+  },
+  {
+    "patient_id": "P-00017",
+    "facility_a": "F-021",
+    "facility_b": "F-022",
+    "hospital_group": "GHT-Sud"
+  },
+  {
+    "patient_id": "P-00018",
+    "facility_a": "F-007",
+    "facility_b": "F-022",
+    "hospital_group": "GHT-Atlantique"
+  },
+  {
+    "patient_id": "P-00018",
+    "facility_a": "F-015",
+    "facility_b": "F-022",
+    "hospital_group": "GHT-Atlantique"
+  },
+  {
+    "patient_id": "P-00018",
+    "facility_a": "F-007",
+    "facility_b": "F-015",
+    "hospital_group": "GHT-Atlantique"
+  },
+  {
+    "patient_id": "P-00020",
+    "facility_a": "F-018",
+    "facility_b": "F-024",
+    "hospital_group": "GHT-Atlantique"
+  },
+  {
+    "patient_id": "P-00022",
+    "facility_a": "F-008",
+    "facility_b": "F-018",
+    "hospital_group": "GHT-Atlantique"
+  },
+  {
+    "patient_id": "P-00022",
+    "facility_a": "F-008",
+    "facility_b": "F-013",
+    "hospital_group": "GHT-Atlantique"
+  },
+  {
+    "patient_id": "P-00022",
+    "facility_a": "F-008",
+    "facility_b": "F-038",
+    "hospital_group": "GHT-Atlantique"
+  },
+  {
+    "patient_id": "P-00022",
+    "facility_a": "F-018",
+    "facility_b": "F-038",
+    "hospital_group": "GHT-Atlantique"
+  },
+  {
+    "patient_id": "P-00022",
+    "facility_a": "F-013",
+    "facility_b": "F-038",
+    "hospital_group": "GHT-Atlantique"
+  },
+  {
+    "patient_id": "P-00022",
+    "facility_a": "F-013",
+    "facility_b": "F-018",
+    "hospital_group": "GHT-Atlantique"
+  },
+  {
+    "patient_id": "P-00024",
+    "facility_a": "F-004",
+    "facility_b": "F-034",
+    "hospital_group": "GHT-Atlantique"
+  },
+  {
+    "patient_id": "P-00024",
+    "facility_a": "F-004",
+    "facility_b": "F-026",
+    "hospital_group": "GHT-Atlantique"
+  },
+  {
+    "patient_id": "P-00024",
+    "facility_a": "F-002",
+    "facility_b": "F-034",
+    "hospital_group": "GHT-Atlantique"
+  },
+  {
+    "patient_id": "P-00024",
+    "facility_a": "F-002",
+    "facility_b": "F-026",
+    "hospital_group": "GHT-Atlantique"
+  },
+  {
+    "patient_id": "P-00024",
+    "facility_a": "F-026",
+    "facility_b": "F-034",
+    "hospital_group": "GHT-Sud"
+  },
+  {
+    "patient_id": "P-00024",
+    "facility_a": "F-002",
+    "facility_b": "F-004",
+    "hospital_group": "GHT-Atlantique"
+  },
+  {
+    "patient_id": "P-00025",
+    "facility_a": "F-019",
+    "facility_b": "F-027",
+    "hospital_group": "GHT-Atlantique"
+  },
+  {
+    "patient_id": "P-00030",
+    "facility_a": "F-032",
+    "facility_b": "F-036",
+    "hospital_group": "GHT-Nord"
+  },
+  {
+    "patient_id": "P-00030",
+    "facility_a": "F-028",
+    "facility_b": "F-032",
+    "hospital_group": "GHT-Sud"
+  },
+  {
+    "patient_id": "P-00030",
+    "facility_a": "F-028",
+    "facility_b": "F-036",
+    "hospital_group": "GHT-Sud"
+  },
+  {
+    "patient_id": "P-00031",
+    "facility_a": "F-005",
+    "facility_b": "F-024",
+    "hospital_group": "GHT-Atlantique"
+  },
+  {
+    "patient_id": "P-00033",
+    "facility_a": "F-010",
+    "facility_b": "F-040",
+    "hospital_group": "GHT-Atlantique"
+  },
+  {
+    "patient_id": "P-00033",
+    "facility_a": "F-037",
+    "facility_b": "F-040",
+    "hospital_group": "GHT-Nord"
+  },
+  {
+    "patient_id": "P-00033",
+    "facility_a": "F-010",
+    "facility_b": "F-025",
+    "hospital_group": "GHT-Atlantique"
+  },
+  {
+    "patient_id": "P-00033",
+    "facility_a": "F-010",
+    "facility_b": "F-037",
+    "hospital_group": "GHT-Atlantique"
+  },
+  {
+    "patient_id": "P-00033",
+    "facility_a": "F-025",
+    "facility_b": "F-037",
+    "hospital_group": "GHT-Sud"
+  },
+  {
+    "patient_id": "P-00033",
+    "facility_a": "F-025",
+    "facility_b": "F-040",
+    "hospital_group": "GHT-Sud"
+  },
+  {
+    "patient_id": "P-00033",
+    "facility_a": "F-007",
+    "facility_b": "F-037",
+    "hospital_group": "GHT-Atlantique"
+  },
+  {
+    "patient_id": "P-00033",
+    "facility_a": "F-007",
+    "facility_b": "F-025",
+    "hospital_group": "GHT-Atlantique"
+  },
+  {
+    "patient_id": "P-00033",
+    "facility_a": "F-007",
+    "facility_b": "F-010",
+    "hospital_group": "GHT-Atlantique"
+  },
+  {
+    "patient_id": "P-00033",
+    "facility_a": "F-007",
+    "facility_b": "F-040",
+    "hospital_group": "GHT-Atlantique"
+  },
+  {
+    "patient_id": "P-00034",
+    "facility_a": "F-031",
+    "facility_b": "F-034",
+    "hospital_group": "GHT-Nord"
+  },
+  {
+    "patient_id": "P-00035",
+    "facility_a": "F-026",
+    "facility_b": "F-036",
+    "hospital_group": "GHT-Sud"
+  },
+  {
+    "patient_id": "P-00038",
+    "facility_a": "F-019",
+    "facility_b": "F-033",
+    "hospital_group": "GHT-Atlantique"
+  },
+  {
+    "patient_id": "P-00038",
+    "facility_a": "F-020",
+    "facility_b": "F-033",
+    "hospital_group": "GHT-Atlantique"
+  },
+  {
+    "patient_id": "P-00038",
+    "facility_a": "F-019",
+    "facility_b": "F-020",
+    "hospital_group": "GHT-Atlantique"
+  },
+  {
+    "patient_id": "P-00042",
+    "facility_a": "F-020",
+    "facility_b": "F-021",
+    "hospital_group": "GHT-Atlantique"
+  },
+  {
+    "patient_id": "P-00042",
+    "facility_a": "F-020",
+    "facility_b": "F-037",
+    "hospital_group": "GHT-Atlantique"
+  },
+  {
+    "patient_id": "P-00042",
+    "facility_a": "F-024",
+    "facility_b": "F-037",
+    "hospital_group": "GHT-Sud"
+  },
+  {
+    "patient_id": "P-00042",
+    "facility_a": "F-020",
+    "facility_b": "F-025",
+    "hospital_group": "GHT-Atlantique"
+  },
+  {
+    "patient_id": "P-00042",
+    "facility_a": "F-020",
+    "facility_b": "F-024",
+    "hospital_group": "GHT-Atlantique"
+  },
+  {
+    "patient_id": "P-00042",
+    "facility_a": "F-025",
+    "facility_b": "F-037",
+    "hospital_group": "GHT-Sud"
+  },
+  {
+    "patient_id": "P-00042",
+    "facility_a": "F-021",
+    "facility_b": "F-024",
+    "hospital_group": "GHT-Sud"
+  },
+  {
+    "patient_id": "P-00042",
+    "facility_a": "F-021",
+    "facility_b": "F-025",
+    "hospital_group": "GHT-Sud"
+  },
+  {
+    "patient_id": "P-00042",
+    "facility_a": "F-021",
+    "facility_b": "F-037",
+    "hospital_group": "GHT-Sud"
+  },
+  {
+    "patient_id": "P-00042",
+    "facility_a": "F-024",
+    "facility_b": "F-025",
+    "hospital_group": "GHT-Sud"
+  },
+  {
+    "patient_id": "P-00050",
+    "facility_a": "F-003",
+    "facility_b": "F-023",
+    "hospital_group": "GHT-Atlantique"
+  },
+  {
+    "patient_id": "P-00051",
+    "facility_a": "F-014",
+    "facility_b": "F-025",
+    "hospital_group": "GHT-Atlantique"
+  },
+  {
+    "patient_id": "P-00051",
+    "facility_a": "F-010",
+    "facility_b": "F-025",
+    "hospital_group": "GHT-Atlantique"
+  },
+  {
+    "patient_id": "P-00051",
+    "facility_a": "F-004",
+    "facility_b": "F-010",
+    "hospital_group": "GHT-Atlantique"
+  },
+  {
+    "patient_id": "P-00051",
+    "facility_a": "F-004",
+    "facility_b": "F-014",
+    "hospital_group": "GHT-Atlantique"
+  },
+  {
+    "patient_id": "P-00051",
+    "facility_a": "F-010",
+    "facility_b": "F-014",
+    "hospital_group": "GHT-Atlantique"
+  },
+  {
+    "patient_id": "P-00051",
+    "facility_a": "F-004",
+    "facility_b": "F-025",
+    "hospital_group": "GHT-Atlantique"
+  },
+  {
+    "patient_id": "P-00053",
+    "facility_a": "F-006",
+    "facility_b": "F-040",
+    "hospital_group": "GHT-Atlantique"
+  },
+  {
+    "patient_id": "P-00054",
+    "facility_a": "F-001",
+    "facility_b": "F-020",
+    "hospital_group": "GHT-Atlantique"
+  },
+  {
+    "patient_id": "P-00054",
+    "facility_a": "F-001",
+    "facility_b": "F-018",
+    "hospital_group": "GHT-Atlantique"
+  },
+  {
+    "patient_id": "P-00054",
+    "facility_a": "F-018",
+    "facility_b": "F-020",
+    "hospital_group": "GHT-Atlantique"
+  },
+  {
+    "patient_id": "P-00055",
+    "facility_a": "F-016",
+    "facility_b": "F-023",
+    "hospital_group": "GHT-Atlantique"
+  },
+  {
+    "patient_id": "P-00055",
+    "facility_a": "F-016",
+    "facility_b": "F-020",
+    "hospital_group": "GHT-Atlantique"
+  },
+  {
+    "patient_id": "P-00055",
+    "facility_a": "F-011",
+    "facility_b": "F-020",
+    "hospital_group": "GHT-Atlantique"
+  },
+  {
+    "patient_id": "P-00055",
+    "facility_a": "F-011",
+    "facility_b": "F-023",
+    "hospital_group": "GHT-Atlantique"
+  },
+  {
+    "patient_id": "P-00055",
+    "facility_a": "F-020",
+    "facility_b": "F-023",
+    "hospital_group": "GHT-Atlantique"
+  },
+  {
+    "patient_id": "P-00055",
+    "facility_a": "F-011",
+    "facility_b": "F-016",
+    "hospital_group": "GHT-Atlantique"
+  },
+  {
+    "patient_id": "P-00056",
+    "facility_a": "F-019",
+    "facility_b": "F-025",
+    "hospital_group": "GHT-Atlantique"
+  },
+  {
+    "patient_id": "P-00057",
+    "facility_a": "F-002",
+    "facility_b": "F-032",
+    "hospital_group": "GHT-Atlantique"
+  },
+  {
+    "patient_id": "P-00058",
+    "facility_a": "F-002",
+    "facility_b": "F-023",
+    "hospital_group": "GHT-Atlantique"
+  },
+  {
+    "patient_id": "P-00059",
+    "facility_a": "F-002",
+    "facility_b": "F-036",
+    "hospital_group": "GHT-Atlantique"
+  },
+  {
+    "patient_id": "P-00063",
+    "facility_a": "F-037",
+    "facility_b": "F-038",
+    "hospital_group": "GHT-Nord"
+  },
+  {
+    "patient_id": "P-00063",
+    "facility_a": "F-021",
+    "facility_b": "F-037",
+    "hospital_group": "GHT-Sud"
+  },
+  {
+    "patient_id": "P-00063",
+    "facility_a": "F-021",
+    "facility_b": "F-038",
+    "hospital_group": "GHT-Sud"
+  },
+  {
+    "patient_id": "P-00068",
+    "facility_a": "F-003",
+    "facility_b": "F-037",
+    "hospital_group": "GHT-Atlantique"
+  },
+  {
+    "patient_id": "P-00068",
+    "facility_a": "F-003",
+    "facility_b": "F-016",
+    "hospital_group": "GHT-Atlantique"
+  },
+  {
+    "patient_id": "P-00068",
+    "facility_a": "F-016",
+    "facility_b": "F-037",
+    "hospital_group": "GHT-Atlantique"
+  },
+  {
+    "patient_id": "P-00068",
+    "facility_a": "F-033",
+    "facility_b": "F-037",
+    "hospital_group": "GHT-Nord"
+  },
+  {
+    "patient_id": "P-00068",
+    "facility_a": "F-016",
+    "facility_b": "F-033",
+    "hospital_group": "GHT-Atlantique"
+  },
+  {
+    "patient_id": "P-00068",
+    "facility_a": "F-003",
+    "facility_b": "F-033",
+    "hospital_group": "GHT-Atlantique"
+  },
+  {
+    "patient_id": "P-00069",
+    "facility_a": "F-013",
+    "facility_b": "F-038",
+    "hospital_group": "GHT-Atlantique"
+  },
+  {
+    "patient_id": "P-00071",
+    "facility_a": "F-011",
+    "facility_b": "F-036",
+    "hospital_group": "GHT-Atlantique"
+  },
+  {
+    "patient_id": "P-00073",
+    "facility_a": "F-010",
+    "facility_b": "F-028",
+    "hospital_group": "GHT-Atlantique"
+  },
+  {
+    "patient_id": "P-00073",
+    "facility_a": "F-027",
+    "facility_b": "F-028",
+    "hospital_group": "GHT-Sud"
+  },
+  {
+    "patient_id": "P-00073",
+    "facility_a": "F-002",
+    "facility_b": "F-027",
+    "hospital_group": "GHT-Atlantique"
+  },
+  {
+    "patient_id": "P-00073",
+    "facility_a": "F-002",
+    "facility_b": "F-010",
+    "hospital_group": "GHT-Atlantique"
+  },
+  {
+    "patient_id": "P-00073",
+    "facility_a": "F-010",
+    "facility_b": "F-027",
+    "hospital_group": "GHT-Atlantique"
+  },
+  {
+    "patient_id": "P-00073",
+    "facility_a": "F-002",
+    "facility_b": "F-028",
+    "hospital_group": "GHT-Atlantique"
+  },
+  {
+    "patient_id": "P-00075",
+    "facility_a": "F-005",
+    "facility_b": "F-013",
+    "hospital_group": "GHT-Atlantique"
+  },
+  {
+    "patient_id": "P-00081",
+    "facility_a": "F-020",
+    "facility_b": "F-023",
+    "hospital_group": "GHT-Atlantique"
+  },
+  {
+    "patient_id": "P-00081",
+    "facility_a": "F-020",
+    "facility_b": "F-039",
+    "hospital_group": "GHT-Atlantique"
+  },
+  {
+    "patient_id": "P-00081",
+    "facility_a": "F-023",
+    "facility_b": "F-039",
+    "hospital_group": "GHT-Sud"
+  },
+  {
+    "patient_id": "P-00084",
+    "facility_a": "F-028",
+    "facility_b": "F-030",
+    "hospital_group": "GHT-Sud"
+  },
+  {
+    "patient_id": "P-00090",
+    "facility_a": "F-010",
+    "facility_b": "F-028",
+    "hospital_group": "GHT-Atlantique"
+  },
+  {
+    "patient_id": "P-00091",
+    "facility_a": "F-004",
+    "facility_b": "F-035",
+    "hospital_group": "GHT-Atlantique"
+  },
+  {
+    "patient_id": "P-00092",
+    "facility_a": "F-012",
+    "facility_b": "F-032",
+    "hospital_group": "GHT-Atlantique"
+  },
+  {
+    "patient_id": "P-00093",
+    "facility_a": "F-017",
+    "facility_b": "F-028",
+    "hospital_group": "GHT-Atlantique"
+  },
+  {
+    "patient_id": "P-00096",
+    "facility_a": "F-011",
+    "facility_b": "F-014",
+    "hospital_group": "GHT-Atlantique"
+  },
+  {
+    "patient_id": "P-00098",
+    "facility_a": "F-019",
+    "facility_b": "F-034",
+    "hospital_group": "GHT-Atlantique"
+  },
+  {
+    "patient_id": "P-00100",
+    "facility_a": "F-014",
+    "facility_b": "F-040",
+    "hospital_group": "GHT-Atlantique"
+  },
+  {
+    "patient_id": "P-00105",
+    "facility_a": "F-015",
+    "facility_b": "F-039",
+    "hospital_group": "GHT-Atlantique"
+  },
+  {
+    "patient_id": "P-00108",
+    "facility_a": "F-032",
+    "facility_b": "F-038",
+    "hospital_group": "GHT-Nord"
+  },
+  {
+    "patient_id": "P-00108",
+    "facility_a": "F-019",
+    "facility_b": "F-026",
+    "hospital_group": "GHT-Atlantique"
+  },
+  {
+    "patient_id": "P-00108",
+    "facility_a": "F-026",
+    "facility_b": "F-038",
+    "hospital_group": "GHT-Sud"
+  },
+  {
+    "patient_id": "P-00108",
+    "facility_a": "F-019",
+    "facility_b": "F-032",
+    "hospital_group": "GHT-Atlantique"
+  },
+  {
+    "patient_id": "P-00108",
+    "facility_a": "F-026",
+    "facility_b": "F-032",
+    "hospital_group": "GHT-Sud"
+  },
+  {
+    "patient_id": "P-00108",
+    "facility_a": "F-019",
+    "facility_b": "F-038",
+    "hospital_group": "GHT-Atlantique"
+  },
+  {
+    "patient_id": "P-00110",
+    "facility_a": "F-014",
+    "facility_b": "F-022",
+    "hospital_group": "GHT-Atlantique"
+  },
+  {
+    "patient_id": "P-00110",
+    "facility_a": "F-009",
+    "facility_b": "F-022",
+    "hospital_group": "GHT-Atlantique"
+  },
+  {
+    "patient_id": "P-00110",
+    "facility_a": "F-009",
+    "facility_b": "F-014",
+    "hospital_group": "GHT-Atlantique"
+  },
+  {
+    "patient_id": "P-00111",
+    "facility_a": "F-029",
+    "facility_b": "F-040",
+    "hospital_group": "GHT-Sud"
+  },
+  {
+    "patient_id": "P-00111",
+    "facility_a": "F-022",
+    "facility_b": "F-029",
+    "hospital_group": "GHT-Sud"
+  },
+  {
+    "patient_id": "P-00111",
+    "facility_a": "F-022",
+    "facility_b": "F-040",
+    "hospital_group": "GHT-Sud"
+  },
+  {
+    "patient_id": "P-00113",
+    "facility_a": "F-002",
+    "facility_b": "F-038",
+    "hospital_group": "GHT-Atlantique"
+  },
+  {
+    "patient_id": "P-00113",
+    "facility_a": "F-007",
+    "facility_b": "F-038",
+    "hospital_group": "GHT-Atlantique"
+  },
+  {
+    "patient_id": "P-00113",
+    "facility_a": "F-002",
+    "facility_b": "F-007",
+    "hospital_group": "GHT-Atlantique"
+  },
+  {
+    "patient_id": "P-00114",
+    "facility_a": "F-019",
+    "facility_b": "F-024",
+    "hospital_group": "GHT-Atlantique"
+  },
+  {
+    "patient_id": "P-00115",
+    "facility_a": "F-011",
+    "facility_b": "F-033",
+    "hospital_group": "GHT-Atlantique"
+  },
+  {
+    "patient_id": "P-00120",
+    "facility_a": "F-016",
+    "facility_b": "F-035",
+    "hospital_group": "GHT-Atlantique"
+  },
+  {
+    "patient_id": "P-00120",
+    "facility_a": "F-016",
+    "facility_b": "F-018",
+    "hospital_group": "GHT-Atlantique"
+  },
+  {
+    "patient_id": "P-00120",
+    "facility_a": "F-018",
+    "facility_b": "F-035",
+    "hospital_group": "GHT-Atlantique"
+  },
+  {
+    "patient_id": "P-00122",
+    "facility_a": "F-002",
+    "facility_b": "F-009",
+    "hospital_group": "GHT-Atlantique"
+  },
+  {
+    "patient_id": "P-00123",
+    "facility_a": "F-017",
+    "facility_b": "F-021",
+    "hospital_group": "GHT-Atlantique"
+  },
+  {
+    "patient_id": "P-00128",
+    "facility_a": "F-008",
+    "facility_b": "F-022",
+    "hospital_group": "GHT-Atlantique"
+  },
+  {
+    "patient_id": "P-00128",
+    "facility_a": "F-008",
+    "facility_b": "F-033",
+    "hospital_group": "GHT-Atlantique"
+  },
+  {
+    "patient_id": "P-00128",
+    "facility_a": "F-022",
+    "facility_b": "F-033",
+    "hospital_group": "GHT-Sud"
+  },
+  {
+    "patient_id": "P-00129",
+    "facility_a": "F-032",
+    "facility_b": "F-033",
+    "hospital_group": "GHT-Nord"
+  },
+  {
+    "patient_id": "P-00130",
+    "facility_a": "F-011",
+    "facility_b": "F-019",
+    "hospital_group": "GHT-Atlantique"
+  },
+  {
+    "patient_id": "P-00133",
+    "facility_a": "F-010",
+    "facility_b": "F-038",
+    "hospital_group": "GHT-Atlantique"
+  },
+  {
+    "patient_id": "P-00133",
+    "facility_a": "F-010",
+    "facility_b": "F-016",
+    "hospital_group": "GHT-Atlantique"
+  },
+  {
+    "patient_id": "P-00133",
+    "facility_a": "F-033",
+    "facility_b": "F-038",
+    "hospital_group": "GHT-Nord"
+  },
+  {
+    "patient_id": "P-00133",
+    "facility_a": "F-010",
+    "facility_b": "F-033",
+    "hospital_group": "GHT-Atlantique"
+  },
+  {
+    "patient_id": "P-00133",
+    "facility_a": "F-016",
+    "facility_b": "F-038",
+    "hospital_group": "GHT-Atlantique"
+  },
+  {
+    "patient_id": "P-00133",
+    "facility_a": "F-016",
+    "facility_b": "F-033",
+    "hospital_group": "GHT-Atlantique"
+  },
+  {
+    "patient_id": "P-00134",
+    "facility_a": "F-012",
+    "facility_b": "F-034",
+    "hospital_group": "GHT-Atlantique"
+  },
+  {
+    "patient_id": "P-00135",
+    "facility_a": "F-013",
+    "facility_b": "F-017",
+    "hospital_group": "GHT-Atlantique"
+  },
+  {
+    "patient_id": "P-00135",
+    "facility_a": "F-003",
+    "facility_b": "F-013",
+    "hospital_group": "GHT-Atlantique"
+  },
+  {
+    "patient_id": "P-00135",
+    "facility_a": "F-003",
+    "facility_b": "F-017",
+    "hospital_group": "GHT-Atlantique"
+  },
+  {
+    "patient_id": "P-00138",
+    "facility_a": "F-026",
+    "facility_b": "F-027",
+    "hospital_group": "GHT-Sud"
+  },
+  {
+    "patient_id": "P-00138",
+    "facility_a": "F-027",
+    "facility_b": "F-029",
+    "hospital_group": "GHT-Sud"
+  },
+  {
+    "patient_id": "P-00138",
+    "facility_a": "F-026",
+    "facility_b": "F-029",
+    "hospital_group": "GHT-Sud"
+  },
+  {
+    "patient_id": "P-00142",
+    "facility_a": "F-026",
+    "facility_b": "F-038",
+    "hospital_group": "GHT-Sud"
+  },
+  {
+    "patient_id": "P-00143",
+    "facility_a": "F-005",
+    "facility_b": "F-027",
+    "hospital_group": "GHT-Atlantique"
+  },
+  {
+    "patient_id": "P-00144",
+    "facility_a": "F-002",
+    "facility_b": "F-019",
+    "hospital_group": "GHT-Atlantique"
+  },
+  {
+    "patient_id": "P-00145",
+    "facility_a": "F-023",
+    "facility_b": "F-024",
+    "hospital_group": "GHT-Sud"
+  },
+  {
+    "patient_id": "P-00145",
+    "facility_a": "F-013",
+    "facility_b": "F-024",
+    "hospital_group": "GHT-Atlantique"
+  },
+  {
+    "patient_id": "P-00145",
+    "facility_a": "F-013",
+    "facility_b": "F-023",
+    "hospital_group": "GHT-Atlantique"
+  },
+  {
+    "patient_id": "P-00147",
+    "facility_a": "F-004",
+    "facility_b": "F-039",
+    "hospital_group": "GHT-Atlantique"
+  },
+  {
+    "patient_id": "P-00147",
+    "facility_a": "F-004",
+    "facility_b": "F-009",
+    "hospital_group": "GHT-Atlantique"
+  },
+  {
+    "patient_id": "P-00147",
+    "facility_a": "F-004",
+    "facility_b": "F-021",
+    "hospital_group": "GHT-Atlantique"
+  },
+  {
+    "patient_id": "P-00147",
+    "facility_a": "F-021",
+    "facility_b": "F-039",
+    "hospital_group": "GHT-Sud"
+  },
+  {
+    "patient_id": "P-00147",
+    "facility_a": "F-009",
+    "facility_b": "F-039",
+    "hospital_group": "GHT-Atlantique"
+  },
+  {
+    "patient_id": "P-00147",
+    "facility_a": "F-009",
+    "facility_b": "F-021",
+    "hospital_group": "GHT-Atlantique"
+  },
+  {
+    "patient_id": "P-00150",
+    "facility_a": "F-007",
+    "facility_b": "F-009",
+    "hospital_group": "GHT-Atlantique"
+  },
+  {
+    "patient_id": "P-00151",
+    "facility_a": "F-022",
+    "facility_b": "F-036",
+    "hospital_group": "GHT-Sud"
+  },
+  {
+    "patient_id": "P-00152",
+    "facility_a": "F-012",
+    "facility_b": "F-016",
+    "hospital_group": "GHT-Atlantique"
+  },
+  {
+    "patient_id": "P-00153",
+    "facility_a": "F-025",
+    "facility_b": "F-037",
+    "hospital_group": "GHT-Sud"
+  },
+  {
+    "patient_id": "P-00154",
+    "facility_a": "F-032",
+    "facility_b": "F-038",
+    "hospital_group": "GHT-Nord"
+  },
+  {
+    "patient_id": "P-00155",
+    "facility_a": "F-003",
+    "facility_b": "F-027",
+    "hospital_group": "GHT-Atlantique"
+  },
+  {
+    "patient_id": "P-00155",
+    "facility_a": "F-026",
+    "facility_b": "F-027",
+    "hospital_group": "GHT-Sud"
+  },
+  {
+    "patient_id": "P-00155",
+    "facility_a": "F-003",
+    "facility_b": "F-026",
+    "hospital_group": "GHT-Atlantique"
+  },
+  {
+    "patient_id": "P-00161",
+    "facility_a": "F-002",
+    "facility_b": "F-009",
+    "hospital_group": "GHT-Atlantique"
+  },
+  {
+    "patient_id": "P-00164",
+    "facility_a": "F-002",
+    "facility_b": "F-009",
+    "hospital_group": "GHT-Atlantique"
+  },
+  {
+    "patient_id": "P-00164",
+    "facility_a": "F-002",
+    "facility_b": "F-016",
+    "hospital_group": "GHT-Atlantique"
+  },
+  {
+    "patient_id": "P-00164",
+    "facility_a": "F-009",
+    "facility_b": "F-016",
+    "hospital_group": "GHT-Atlantique"
+  },
+  {
+    "patient_id": "P-00165",
+    "facility_a": "F-010",
+    "facility_b": "F-036",
+    "hospital_group": "GHT-Atlantique"
+  },
+  {
+    "patient_id": "P-00167",
+    "facility_a": "F-002",
+    "facility_b": "F-031",
+    "hospital_group": "GHT-Atlantique"
+  },
+  {
+    "patient_id": "P-00168",
+    "facility_a": "F-009",
+    "facility_b": "F-021",
+    "hospital_group": "GHT-Atlantique"
+  },
+  {
+    "patient_id": "P-00171",
+    "facility_a": "F-006",
+    "facility_b": "F-007",
+    "hospital_group": "GHT-Atlantique"
+  },
+  {
+    "patient_id": "P-00174",
+    "facility_a": "F-004",
+    "facility_b": "F-007",
+    "hospital_group": "GHT-Atlantique"
+  },
+  {
+    "patient_id": "P-00177",
+    "facility_a": "F-003",
+    "facility_b": "F-025",
+    "hospital_group": "GHT-Atlantique"
+  },
+  {
+    "patient_id": "P-00177",
+    "facility_a": "F-003",
+    "facility_b": "F-013",
+    "hospital_group": "GHT-Atlantique"
+  },
+  {
+    "patient_id": "P-00177",
+    "facility_a": "F-013",
+    "facility_b": "F-025",
+    "hospital_group": "GHT-Atlantique"
+  },
+  {
+    "patient_id": "P-00181",
+    "facility_a": "F-014",
+    "facility_b": "F-029",
+    "hospital_group": "GHT-Atlantique"
+  },
+  {
+    "patient_id": "P-00183",
+    "facility_a": "F-022",
+    "facility_b": "F-031",
+    "hospital_group": "GHT-Sud"
+  },
+  {
+    "patient_id": "P-00188",
+    "facility_a": "F-025",
+    "facility_b": "F-031",
+    "hospital_group": "GHT-Sud"
+  },
+  {
+    "patient_id": "P-00189",
+    "facility_a": "F-005",
+    "facility_b": "F-034",
+    "hospital_group": "GHT-Atlantique"
+  },
+  {
+    "patient_id": "P-00189",
+    "facility_a": "F-005",
+    "facility_b": "F-013",
+    "hospital_group": "GHT-Atlantique"
+  },
+  {
+    "patient_id": "P-00189",
+    "facility_a": "F-005",
+    "facility_b": "F-012",
+    "hospital_group": "GHT-Atlantique"
+  },
+  {
+    "patient_id": "P-00189",
+    "facility_a": "F-012",
+    "facility_b": "F-013",
+    "hospital_group": "GHT-Atlantique"
+  },
+  {
+    "patient_id": "P-00189",
+    "facility_a": "F-012",
+    "facility_b": "F-034",
+    "hospital_group": "GHT-Atlantique"
+  },
+  {
+    "patient_id": "P-00189",
+    "facility_a": "F-013",
+    "facility_b": "F-034",
+    "hospital_group": "GHT-Atlantique"
+  },
+  {
+    "patient_id": "P-00195",
+    "facility_a": "F-015",
+    "facility_b": "F-030",
+    "hospital_group": "GHT-Atlantique"
+  },
+  {
+    "patient_id": "P-00195",
+    "facility_a": "F-002",
+    "facility_b": "F-024",
+    "hospital_group": "GHT-Atlantique"
+  },
+  {
+    "patient_id": "P-00195",
+    "facility_a": "F-024",
+    "facility_b": "F-030",
+    "hospital_group": "GHT-Sud"
+  },
+  {
+    "patient_id": "P-00195",
+    "facility_a": "F-015",
+    "facility_b": "F-024",
+    "hospital_group": "GHT-Atlantique"
+  },
+  {
+    "patient_id": "P-00195",
+    "facility_a": "F-002",
+    "facility_b": "F-030",
+    "hospital_group": "GHT-Atlantique"
+  },
+  {
+    "patient_id": "P-00195",
+    "facility_a": "F-002",
+    "facility_b": "F-015",
+    "hospital_group": "GHT-Atlantique"
+  },
+  {
+    "patient_id": "P-00198",
+    "facility_a": "F-009",
+    "facility_b": "F-016",
+    "hospital_group": "GHT-Atlantique"
+  }
+]

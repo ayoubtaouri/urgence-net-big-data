@@ -1,0 +1,529 @@
+https://repo.maven.apache.org/maven2 added as a remote repository with the name: repo-1
+:: loading settings :: url = jar:file:/usr/local/lib/python3.11/site-packages/pyspark/jars/ivy-2.5.1.jar!/org/apache/ivy/core/settings/ivysettings.xml
+Ivy Default Cache set to: /root/.ivy2/cache
+The jars for the packages stored in: /root/.ivy2/jars
+org.apache.hadoop#hadoop-aws added as a dependency
+org.apache.spark#spark-sql-kafka-0-10_2.12 added as a dependency
+io.delta#delta-spark_2.12 added as a dependency
+io.graphframes#graphframes-spark3_2.12 added as a dependency
+:: resolving dependencies :: org.apache.spark#spark-submit-parent-b32c3f3f-be42-42b3-9c67-1570bd1ba790;1.0
+	confs: [default]
+	found org.apache.hadoop#hadoop-aws;3.3.4 in central
+	found com.amazonaws#aws-java-sdk-bundle;1.12.262 in central
+	found org.wildfly.openssl#wildfly-openssl;1.0.7.Final in central
+	found org.apache.spark#spark-sql-kafka-0-10_2.12;3.5.3 in central
+	found org.apache.spark#spark-token-provider-kafka-0-10_2.12;3.5.3 in central
+	found org.apache.kafka#kafka-clients;3.4.1 in central
+	found org.lz4#lz4-java;1.8.0 in central
+	found org.xerial.snappy#snappy-java;1.1.10.5 in central
+	found org.slf4j#slf4j-api;2.0.7 in central
+	found org.apache.hadoop#hadoop-client-runtime;3.3.4 in central
+	found org.apache.hadoop#hadoop-client-api;3.3.4 in central
+	found commons-logging#commons-logging;1.1.3 in central
+	found com.google.code.findbugs#jsr305;3.0.0 in central
+	found org.apache.commons#commons-pool2;2.11.1 in central
+	found io.delta#delta-spark_2.12;3.2.0 in central
+	found io.delta#delta-storage;3.2.0 in central
+	found org.antlr#antlr4-runtime;4.9.3 in central
+	found io.graphframes#graphframes-spark3_2.12;0.9.3 in central
+:: resolution report :: resolve 889ms :: artifacts dl 38ms
+	:: modules in use:
+	com.amazonaws#aws-java-sdk-bundle;1.12.262 from central in [default]
+	com.google.code.findbugs#jsr305;3.0.0 from central in [default]
+	commons-logging#commons-logging;1.1.3 from central in [default]
+	io.delta#delta-spark_2.12;3.2.0 from central in [default]
+	io.delta#delta-storage;3.2.0 from central in [default]
+	io.graphframes#graphframes-spark3_2.12;0.9.3 from central in [default]
+	org.antlr#antlr4-runtime;4.9.3 from central in [default]
+	org.apache.commons#commons-pool2;2.11.1 from central in [default]
+	org.apache.hadoop#hadoop-aws;3.3.4 from central in [default]
+	org.apache.hadoop#hadoop-client-api;3.3.4 from central in [default]
+	org.apache.hadoop#hadoop-client-runtime;3.3.4 from central in [default]
+	org.apache.kafka#kafka-clients;3.4.1 from central in [default]
+	org.apache.spark#spark-sql-kafka-0-10_2.12;3.5.3 from central in [default]
+	org.apache.spark#spark-token-provider-kafka-0-10_2.12;3.5.3 from central in [default]
+	org.lz4#lz4-java;1.8.0 from central in [default]
+	org.slf4j#slf4j-api;2.0.7 from central in [default]
+	org.wildfly.openssl#wildfly-openssl;1.0.7.Final from central in [default]
+	org.xerial.snappy#snappy-java;1.1.10.5 from central in [default]
+	---------------------------------------------------------------------
+	|                  |            modules            ||   artifacts   |
+	|       conf       | number| search|dwnlded|evicted|| number|dwnlded|
+	---------------------------------------------------------------------
+	|      default     |   18  |   0   |   0   |   0   ||   18  |   0   |
+	---------------------------------------------------------------------
+:: retrieving :: org.apache.spark#spark-submit-parent-b32c3f3f-be42-42b3-9c67-1570bd1ba790
+	confs: [default]
+	0 artifacts copied, 18 already retrieved (0kB/16ms)
+26/12/13 19:04:54 WARN NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+Setting default log level to "WARN".
+To adjust logging level use sc.setLogLevel(newLevel). For SparkR, use setLogLevel(newLevel).
+26/12/13 19:04:58 WARN MetricsConfig: Cannot locate configuration: tried hadoop-metrics2-s3a-file-system.properties,hadoop-metrics2.properties
+{"spark": "3.5.3", "scala": "2.12.18", "master": "spark://spark-master:7077", "app": "UrgenceNet-GraphFrames", "parallelism": 2}
+[Stage 0:>                                                          (0 + 0) / 1][Stage 0:>                                                          (0 + 1) / 1]                                                                                [Stage 1:>                                                          (0 + 1) / 1]                                                                                [Stage 2:>                                                          (0 + 2) / 2]                                                                                [Stage 4:>                                                          (0 + 2) / 2][Stage 4:>                  (0 + 2) / 2][Stage 5:>                  (0 + 0) / 2][Stage 4:=========>         (1 + 1) / 2][Stage 5:>                  (0 + 1) / 2][Stage 4:=========>         (1 + 1) / 2][Stage 5:=========>         (1 + 1) / 2][Stage 5:=============================>                             (1 + 1) / 2][Stage 8:>                                                          (0 + 2) / 9][Stage 8:=============>                                             (2 + 2) / 9][Stage 8:================================>                          (5 + 2) / 9][Stage 8:=======================================>                   (6 + 3) / 9]                                                                                [Stage 50:======>          (4 + 2) / 10][Stage 51:>                (0 + 0) / 10][Stage 50:=> (4 + 2) / 10][Stage 51:>  (0 + 0) / 10][Stage 54:>   (0 + 0) / 9][Stage 50:=> (5 + 2) / 10][Stage 51:>  (0 + 0) / 10][Stage 54:>   (0 + 0) / 9][Stage 50:=> (6 + 2) / 10][Stage 51:>  (0 + 0) / 10][Stage 54:>   (0 + 0) / 9][Stage 50:==>(7 + 2) / 10][Stage 51:>  (0 + 0) / 10][Stage 54:>   (0 + 0) / 9][Stage 50:==>(8 + 2) / 10][Stage 51:>  (0 + 0) / 10][Stage 54:>   (0 + 0) / 9][Stage 50:==>(9 + 1) / 10][Stage 51:>  (0 + 1) / 10][Stage 54:>   (0 + 0) / 9][Stage 50:==>(9 + 1) / 10][Stage 51:=> (4 + 1) / 10][Stage 54:>   (0 + 0) / 9][Stage 50:==>(9 + 1) / 10][Stage 51:==>(8 + 1) / 10][Stage 54:>   (0 + 0) / 9][Stage 51:==>(9 + 1) / 10][Stage 54:>   (1 + 1) / 9][Stage 55:>   (0 + 0) / 9][Stage 51:==>(9 + 1) / 10][Stage 54:==> (5 + 0) / 9][Stage 55:>   (0 + 1) / 9][Stage 54:==============>   (7 + 1) / 9][Stage 55:========>         (4 + 1) / 9]                                                                                [Stage 57:============================================>           (16 + 2) / 20]                                                                                [Stage 63:>                                                         (0 + 2) / 9][Stage 63:============>                                             (2 + 2) / 9][Stage 63:=========================>                                (4 + 2) / 9][Stage 63:======================================>                   (6 + 2) / 9][Stage 63:=============================================>            (7 + 1) / 9][Stage 63:===================================================>      (8 + 1) / 9]                                                                                [Stage 65:>                                                        (0 + 2) / 10][Stage 65:===========>                                             (2 + 2) / 10][Stage 65:=================>                                       (3 + 2) / 10][Stage 65:======================>                                  (4 + 2) / 10][Stage 65:============================>                            (5 + 2) / 10][Stage 65:==================================>                      (6 + 2) / 10][Stage 65:=======================================>                 (7 + 2) / 10][Stage 65:=============================================>           (8 + 2) / 10]                                                                                root
+ |-- id: string (nullable = true)
+ |-- vertex_type: string (nullable = false)
+ |-- hospital_group: string (nullable = true)
+ |-- affiliations: string (nullable = true)
+ |-- vertex_id: long (nullable = true)
+
+root
+ |-- src: string (nullable = true)
+ |-- dst: string (nullable = true)
+ |-- relationship: string (nullable = false)
+ |-- hospital_group: string (nullable = true)
+ |-- visit_id: string (nullable = true)
+ |-- patient_id: string (nullable = true)
+ |-- event_time: timestamp (nullable = true)
+
+
+=== graph_vertices_counts ===
++--------------+-----------+-----+
+|hospital_group|vertex_type|count|
++--------------+-----------+-----+
+|GHT-Atlantique|DEPARTMENT |80   |
+|GHT-Atlantique|FACILITY   |20   |
+|GHT-Atlantique|PATIENT    |4442 |
+|GHT-Nord      |DEPARTMENT |40   |
+|GHT-Nord      |FACILITY   |10   |
+|GHT-Nord      |PATIENT    |1341 |
+|GHT-Sud       |DEPARTMENT |40   |
+|GHT-Sud       |FACILITY   |10   |
+|GHT-Sud       |PATIENT    |922  |
++--------------+-----------+-----+
+
+
+=== graph_edges_counts ===
++--------------+--------------+-----+
+|hospital_group|relationship  |count|
++--------------+--------------+-----+
+|GHT-Atlantique|ADMITTED_AT   |6094 |
+|GHT-Atlantique|HAS_DEPARTMENT|80   |
+|GHT-Atlantique|TRANSFERRED_TO|923  |
+|GHT-Atlantique|TREATED_IN    |6094 |
+|GHT-Nord      |ADMITTED_AT   |3115 |
+|GHT-Nord      |HAS_DEPARTMENT|40   |
+|GHT-Nord      |TRANSFERRED_TO|453  |
+|GHT-Nord      |TREATED_IN    |3115 |
+|GHT-Sud       |ADMITTED_AT   |3041 |
+|GHT-Sud       |HAS_DEPARTMENT|40   |
+|GHT-Sud       |TRANSFERRED_TO|472  |
+|GHT-Sud       |TREATED_IN    |3041 |
++--------------+--------------+-----+
+
+
+=== graph_transfer_controls ===
++---------+-------------------+-------------+----------+---------+
+|transfers|unknown_destination|self_transfer|intergroup|forbidden|
++---------+-------------------+-------------+----------+---------+
+|1848     |0                  |0            |685       |0        |
++---------+-------------------+-------------+----------+---------+
+
+[Stage 102:>                                                        (0 + 2) / 2][Stage 102:============================>                            (1 + 1) / 2]                                                                                
+=== graph_multiple_admissions ===
++----------+----------+----------+--------------+
+|patient_id|facility_a|facility_b|hospital_group|
++----------+----------+----------+--------------+
+|P-00002   |F-024     |F-030     |GHT-Sud       |
+|P-00009   |F-012     |F-014     |GHT-Atlantique|
+|P-00014   |F-022     |F-031     |GHT-Sud       |
+|P-00015   |F-014     |F-018     |GHT-Atlantique|
+|P-00015   |F-005     |F-014     |GHT-Atlantique|
+|P-00015   |F-014     |F-030     |GHT-Atlantique|
+|P-00015   |F-005     |F-018     |GHT-Atlantique|
+|P-00015   |F-005     |F-030     |GHT-Atlantique|
+|P-00015   |F-018     |F-030     |GHT-Atlantique|
+|P-00017   |F-021     |F-022     |GHT-Sud       |
+|P-00017   |F-018     |F-022     |GHT-Atlantique|
+|P-00017   |F-005     |F-018     |GHT-Atlantique|
+|P-00017   |F-018     |F-021     |GHT-Atlantique|
+|P-00017   |F-005     |F-021     |GHT-Atlantique|
+|P-00017   |F-005     |F-022     |GHT-Atlantique|
+|P-00018   |F-007     |F-022     |GHT-Atlantique|
+|P-00018   |F-015     |F-022     |GHT-Atlantique|
+|P-00018   |F-007     |F-015     |GHT-Atlantique|
+|P-00020   |F-018     |F-024     |GHT-Atlantique|
+|P-00022   |F-018     |F-038     |GHT-Atlantique|
+|P-00022   |F-013     |F-038     |GHT-Atlantique|
+|P-00022   |F-013     |F-018     |GHT-Atlantique|
+|P-00022   |F-008     |F-018     |GHT-Atlantique|
+|P-00022   |F-008     |F-013     |GHT-Atlantique|
+|P-00022   |F-008     |F-038     |GHT-Atlantique|
+|P-00024   |F-002     |F-034     |GHT-Atlantique|
+|P-00024   |F-002     |F-026     |GHT-Atlantique|
+|P-00024   |F-026     |F-034     |GHT-Sud       |
+|P-00024   |F-002     |F-004     |GHT-Atlantique|
+|P-00024   |F-004     |F-034     |GHT-Atlantique|
++----------+----------+----------+--------------+
+only showing top 30 rows
+
+26/12/13 19:06:10 WARN DAGScheduler: Broadcasting large task binary with size 3.1 MiB
+26/12/13 19:06:10 WARN DAGScheduler: Broadcasting large task binary with size 3.1 MiB
+26/12/13 19:06:10 WARN DAGScheduler: Broadcasting large task binary with size 2.1 MiB
+26/12/13 19:06:10 WARN DAGScheduler: Broadcasting large task binary with size 2.1 MiB
+[Stage 175:============================>                            (2 + 1) / 4]                                                                                
+=== graph_degrees_GHT-Atlantique ===
++-----+--------------+--------+---------+------+
+|id   |hospital_group|inDegree|outDegree|degree|
++-----+--------------+--------+---------+------+
+|F-019|GHT-Atlantique|46      |40       |86    |
+|F-015|GHT-Atlantique|49      |25       |74    |
+|F-002|GHT-Atlantique|32      |41       |73    |
+|F-008|GHT-Atlantique|34      |38       |72    |
+|F-020|GHT-Atlantique|30      |41       |71    |
+|F-005|GHT-Atlantique|36      |34       |70    |
+|F-009|GHT-Atlantique|36      |33       |69    |
+|F-001|GHT-Atlantique|39      |29       |68    |
+|F-007|GHT-Atlantique|34      |34       |68    |
+|F-016|GHT-Atlantique|28      |40       |68    |
+|F-017|GHT-Atlantique|29      |39       |68    |
+|F-011|GHT-Atlantique|35      |32       |67    |
+|F-012|GHT-Atlantique|29      |38       |67    |
+|F-006|GHT-Atlantique|30      |36       |66    |
+|F-013|GHT-Atlantique|32      |34       |66    |
+|F-004|GHT-Atlantique|36      |29       |65    |
+|F-010|GHT-Atlantique|31      |33       |64    |
+|F-014|GHT-Atlantique|33      |29       |62    |
+|F-018|GHT-Atlantique|26      |35       |61    |
+|F-003|GHT-Atlantique|36      |21       |57    |
++-----+--------------+--------+---------+------+
+
+
+=== graph_chains_GHT-Atlantique ===
++-----+-----+-----+
+|a    |b    |c    |
++-----+-----+-----+
+|F-001|F-002|F-003|
+|F-001|F-002|F-004|
+|F-001|F-002|F-006|
+|F-001|F-002|F-007|
+|F-001|F-002|F-009|
+|F-001|F-002|F-010|
+|F-001|F-002|F-011|
+|F-001|F-002|F-012|
+|F-001|F-002|F-013|
+|F-001|F-002|F-014|
+|F-001|F-002|F-015|
+|F-001|F-002|F-019|
+|F-001|F-002|F-020|
+|F-001|F-003|F-004|
+|F-001|F-003|F-005|
+|F-001|F-003|F-006|
+|F-001|F-003|F-007|
+|F-001|F-003|F-008|
+|F-001|F-003|F-009|
+|F-001|F-003|F-011|
+|F-001|F-003|F-015|
+|F-001|F-003|F-016|
+|F-001|F-003|F-019|
+|F-001|F-003|F-020|
+|F-001|F-005|F-002|
+|F-001|F-005|F-003|
+|F-001|F-005|F-004|
+|F-001|F-005|F-006|
+|F-001|F-005|F-008|
+|F-001|F-005|F-009|
++-----+-----+-----+
+only showing top 30 rows
+
+
+=== graph_loops_GHT-Atlantique ===
++-----+-----+
+|a    |b    |
++-----+-----+
+|F-001|F-002|
+|F-001|F-003|
+|F-001|F-005|
+|F-001|F-009|
+|F-001|F-010|
+|F-001|F-012|
+|F-001|F-013|
+|F-001|F-015|
+|F-001|F-017|
+|F-001|F-019|
+|F-001|F-020|
+|F-002|F-007|
+|F-002|F-009|
+|F-002|F-010|
+|F-002|F-011|
+|F-002|F-012|
+|F-002|F-013|
+|F-002|F-014|
+|F-002|F-015|
+|F-002|F-019|
+|F-002|F-020|
+|F-003|F-004|
+|F-003|F-005|
+|F-003|F-006|
+|F-003|F-007|
+|F-003|F-011|
+|F-003|F-015|
+|F-003|F-019|
+|F-003|F-020|
+|F-004|F-005|
++-----+-----+
+only showing top 30 rows
+
+[Stage 233:============================>                            (2 + 1) / 4]                                                                                
+=== graph_concentration_GHT-Atlantique ===
++-----+--------------+--------+---------+------+--------------------+----------+
+|id   |hospital_group|inDegree|outDegree|degree|received_share      |high_share|
++-----+--------------+--------+---------+------+--------------------+----------+
+|F-015|GHT-Atlantique|49      |25       |74    |0.07195301027900147 |false     |
+|F-019|GHT-Atlantique|46      |40       |86    |0.06754772393538913 |false     |
+|F-001|GHT-Atlantique|39      |29       |68    |0.05726872246696035 |false     |
+|F-003|GHT-Atlantique|36      |21       |57    |0.05286343612334802 |false     |
+|F-004|GHT-Atlantique|36      |29       |65    |0.05286343612334802 |false     |
+|F-005|GHT-Atlantique|36      |34       |70    |0.05286343612334802 |false     |
+|F-009|GHT-Atlantique|36      |33       |69    |0.05286343612334802 |false     |
+|F-011|GHT-Atlantique|35      |32       |67    |0.0513950073421439  |false     |
+|F-008|GHT-Atlantique|34      |38       |72    |0.049926578560939794|false     |
+|F-007|GHT-Atlantique|34      |34       |68    |0.049926578560939794|false     |
+|F-014|GHT-Atlantique|33      |29       |62    |0.048458149779735685|false     |
+|F-002|GHT-Atlantique|32      |41       |73    |0.04698972099853157 |false     |
+|F-013|GHT-Atlantique|32      |34       |66    |0.04698972099853157 |false     |
+|F-010|GHT-Atlantique|31      |33       |64    |0.04552129221732746 |false     |
+|F-006|GHT-Atlantique|30      |36       |66    |0.04405286343612335 |false     |
+|F-020|GHT-Atlantique|30      |41       |71    |0.04405286343612335 |false     |
+|F-017|GHT-Atlantique|29      |39       |68    |0.042584434654919234|false     |
+|F-012|GHT-Atlantique|29      |38       |67    |0.042584434654919234|false     |
+|F-016|GHT-Atlantique|28      |40       |68    |0.041116005873715125|false     |
+|F-018|GHT-Atlantique|26      |35       |61    |0.0381791483113069  |false     |
++-----+--------------+--------+---------+------+--------------------+----------+
+
+26/12/13 19:06:27 WARN DAGScheduler: Broadcasting large task binary with size 3.1 MiB
+26/12/13 19:06:27 WARN DAGScheduler: Broadcasting large task binary with size 3.1 MiB
+26/12/13 19:06:27 WARN DAGScheduler: Broadcasting large task binary with size 2.1 MiB
+26/12/13 19:06:27 WARN DAGScheduler: Broadcasting large task binary with size 2.1 MiB
+[Stage 270:============================>                            (2 + 1) / 4][Stage 270:==========================================>              (3 + 1) / 4]                                                                                
+=== graph_degrees_GHT-Nord ===
++-----+--------------+--------+---------+------+
+|id   |hospital_group|inDegree|outDegree|degree|
++-----+--------------+--------+---------+------+
+|F-035|GHT-Nord      |26      |29       |55    |
+|F-037|GHT-Nord      |26      |25       |51    |
+|F-038|GHT-Nord      |23      |26       |49    |
+|F-033|GHT-Nord      |26      |22       |48    |
+|F-034|GHT-Nord      |25      |22       |47    |
+|F-039|GHT-Nord      |21      |26       |47    |
+|F-031|GHT-Nord      |21      |25       |46    |
+|F-040|GHT-Nord      |27      |18       |45    |
+|F-036|GHT-Nord      |17      |24       |41    |
+|F-032|GHT-Nord      |21      |16       |37    |
++-----+--------------+--------+---------+------+
+
+
+=== graph_chains_GHT-Nord ===
++-----+-----+-----+
+|a    |b    |c    |
++-----+-----+-----+
+|F-031|F-032|F-033|
+|F-031|F-032|F-034|
+|F-031|F-032|F-035|
+|F-031|F-032|F-036|
+|F-031|F-032|F-037|
+|F-031|F-032|F-038|
+|F-031|F-032|F-040|
+|F-031|F-033|F-032|
+|F-031|F-033|F-034|
+|F-031|F-033|F-035|
+|F-031|F-033|F-036|
+|F-031|F-033|F-037|
+|F-031|F-033|F-038|
+|F-031|F-033|F-039|
+|F-031|F-033|F-040|
+|F-031|F-034|F-032|
+|F-031|F-034|F-033|
+|F-031|F-034|F-035|
+|F-031|F-034|F-036|
+|F-031|F-034|F-037|
+|F-031|F-034|F-038|
+|F-031|F-034|F-039|
+|F-031|F-034|F-040|
+|F-031|F-035|F-032|
+|F-031|F-035|F-033|
+|F-031|F-035|F-034|
+|F-031|F-035|F-036|
+|F-031|F-035|F-038|
+|F-031|F-035|F-039|
+|F-031|F-035|F-040|
++-----+-----+-----+
+only showing top 30 rows
+
+
+=== graph_loops_GHT-Nord ===
++-----+-----+
+|a    |b    |
++-----+-----+
+|F-031|F-032|
+|F-031|F-033|
+|F-031|F-034|
+|F-031|F-035|
+|F-031|F-036|
+|F-031|F-037|
+|F-031|F-038|
+|F-031|F-039|
+|F-031|F-040|
+|F-032|F-033|
+|F-032|F-034|
+|F-032|F-035|
+|F-032|F-036|
+|F-032|F-037|
+|F-032|F-038|
+|F-032|F-040|
+|F-033|F-034|
+|F-033|F-035|
+|F-033|F-036|
+|F-033|F-037|
+|F-033|F-038|
+|F-033|F-039|
+|F-033|F-040|
+|F-034|F-035|
+|F-034|F-036|
+|F-034|F-037|
+|F-034|F-038|
+|F-034|F-039|
+|F-034|F-040|
+|F-035|F-038|
++-----+-----+
+only showing top 30 rows
+
+
+=== graph_concentration_GHT-Nord ===
++-----+--------------+--------+---------+------+-------------------+----------+
+|id   |hospital_group|inDegree|outDegree|degree|received_share     |high_share|
++-----+--------------+--------+---------+------+-------------------+----------+
+|F-040|GHT-Nord      |27      |18       |45    |0.11587982832618025|false     |
+|F-035|GHT-Nord      |26      |29       |55    |0.11158798283261803|false     |
+|F-033|GHT-Nord      |26      |22       |48    |0.11158798283261803|false     |
+|F-037|GHT-Nord      |26      |25       |51    |0.11158798283261803|false     |
+|F-034|GHT-Nord      |25      |22       |47    |0.1072961373390558 |false     |
+|F-038|GHT-Nord      |23      |26       |49    |0.09871244635193133|false     |
+|F-031|GHT-Nord      |21      |25       |46    |0.09012875536480687|false     |
+|F-032|GHT-Nord      |21      |16       |37    |0.09012875536480687|false     |
+|F-039|GHT-Nord      |21      |26       |47    |0.09012875536480687|false     |
+|F-036|GHT-Nord      |17      |24       |41    |0.07296137339055794|false     |
++-----+--------------+--------+---------+------+-------------------+----------+
+
+26/12/13 19:06:37 WARN DAGScheduler: Broadcasting large task binary with size 3.1 MiB
+26/12/13 19:06:37 WARN DAGScheduler: Broadcasting large task binary with size 3.1 MiB
+26/12/13 19:06:37 WARN DAGScheduler: Broadcasting large task binary with size 2.1 MiB
+26/12/13 19:06:37 WARN DAGScheduler: Broadcasting large task binary with size 2.1 MiB
+[Stage 365:============================>                            (2 + 1) / 4]                                                                                
+=== graph_degrees_GHT-Sud ===
++-----+--------------+--------+---------+------+
+|id   |hospital_group|inDegree|outDegree|degree|
++-----+--------------+--------+---------+------+
+|F-026|GHT-Sud       |25      |33       |58    |
+|F-027|GHT-Sud       |28      |28       |56    |
+|F-030|GHT-Sud       |26      |30       |56    |
+|F-028|GHT-Sud       |27      |27       |54    |
+|F-022|GHT-Sud       |25      |28       |53    |
+|F-021|GHT-Sud       |21      |27       |48    |
+|F-029|GHT-Sud       |24      |23       |47    |
+|F-024|GHT-Sud       |28      |16       |44    |
+|F-023|GHT-Sud       |22      |19       |41    |
+|F-025|GHT-Sud       |23      |18       |41    |
++-----+--------------+--------+---------+------+
+
+
+=== graph_chains_GHT-Sud ===
++-----+-----+-----+
+|a    |b    |c    |
++-----+-----+-----+
+|F-021|F-022|F-023|
+|F-021|F-022|F-024|
+|F-021|F-022|F-025|
+|F-021|F-022|F-026|
+|F-021|F-022|F-027|
+|F-021|F-022|F-028|
+|F-021|F-022|F-029|
+|F-021|F-022|F-030|
+|F-021|F-023|F-022|
+|F-021|F-023|F-024|
+|F-021|F-023|F-025|
+|F-021|F-023|F-026|
+|F-021|F-023|F-027|
+|F-021|F-023|F-029|
+|F-021|F-023|F-030|
+|F-021|F-024|F-022|
+|F-021|F-024|F-023|
+|F-021|F-024|F-025|
+|F-021|F-024|F-026|
+|F-021|F-024|F-027|
+|F-021|F-024|F-028|
+|F-021|F-024|F-030|
+|F-021|F-025|F-022|
+|F-021|F-025|F-023|
+|F-021|F-025|F-024|
+|F-021|F-025|F-026|
+|F-021|F-025|F-028|
+|F-021|F-025|F-029|
+|F-021|F-025|F-030|
+|F-021|F-026|F-022|
++-----+-----+-----+
+only showing top 30 rows
+
+
+=== graph_loops_GHT-Sud ===
++-----+-----+
+|a    |b    |
++-----+-----+
+|F-021|F-022|
+|F-021|F-023|
+|F-021|F-024|
+|F-021|F-025|
+|F-021|F-026|
+|F-021|F-027|
+|F-021|F-028|
+|F-021|F-029|
+|F-021|F-030|
+|F-022|F-023|
+|F-022|F-024|
+|F-022|F-025|
+|F-022|F-026|
+|F-022|F-027|
+|F-022|F-028|
+|F-022|F-029|
+|F-022|F-030|
+|F-023|F-024|
+|F-023|F-025|
+|F-023|F-026|
+|F-023|F-027|
+|F-023|F-030|
+|F-024|F-025|
+|F-024|F-026|
+|F-024|F-027|
+|F-024|F-028|
+|F-025|F-026|
+|F-025|F-028|
+|F-025|F-029|
+|F-025|F-030|
++-----+-----+
+only showing top 30 rows
+
+
+=== graph_concentration_GHT-Sud ===
++-----+--------------+--------+---------+------+-------------------+----------+
+|id   |hospital_group|inDegree|outDegree|degree|received_share     |high_share|
++-----+--------------+--------+---------+------+-------------------+----------+
+|F-024|GHT-Sud       |28      |16       |44    |0.11244979919678715|false     |
+|F-027|GHT-Sud       |28      |28       |56    |0.11244979919678715|false     |
+|F-028|GHT-Sud       |27      |27       |54    |0.10843373493975904|false     |
+|F-030|GHT-Sud       |26      |30       |56    |0.10441767068273092|false     |
+|F-026|GHT-Sud       |25      |33       |58    |0.10040160642570281|false     |
+|F-022|GHT-Sud       |25      |28       |53    |0.10040160642570281|false     |
+|F-029|GHT-Sud       |24      |23       |47    |0.0963855421686747 |false     |
+|F-025|GHT-Sud       |23      |18       |41    |0.09236947791164658|false     |
+|F-023|GHT-Sud       |22      |19       |41    |0.08835341365461848|false     |
+|F-021|GHT-Sud       |21      |27       |48    |0.08433734939759036|false     |
++-----+--------------+--------+---------+------+-------------------+----------+
+
+
+=== graph_patients_ge4 ===
++----------+--------------+-----+
+|patient_id|hospital_group|count|
++----------+--------------+-----+
++----------+--------------+-----+
+
+GRAPHFRAMES TERMINE

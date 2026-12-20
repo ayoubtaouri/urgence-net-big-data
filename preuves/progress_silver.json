@@ -1,0 +1,241 @@
+[
+  {
+    "query": "silver_clean",
+    "id": "ed5f95fe-0e94-4d57-982b-8fa57bc46f91",
+    "runId": "a2821981-5f80-46ad-8b7a-7c73562912fc",
+    "name": "silver_clean",
+    "timestamp": "2026-12-13T18:56:04.302Z",
+    "batchId": 10,
+    "numInputRows": 205,
+    "inputRowsPerSecond": 0.0,
+    "processedRowsPerSecond": 12.175565718358378,
+    "durationMs": {
+      "addBatch": 14031,
+      "commitOffsets": 144,
+      "getBatch": 14,
+      "queryPlanning": 2249,
+      "triggerExecution": 16836
+    },
+    "eventTime": {
+      "avg": "2026-12-14T10:28:20.556Z",
+      "max": "2026-12-14T10:38:06.274Z",
+      "min": "2026-12-14T10:12:06.274Z",
+      "watermark": "2026-12-14T10:08:06.274Z"
+    },
+    "stateOperators": [
+      {
+        "operatorName": "dedupe",
+        "numRowsTotal": 9056,
+        "numRowsUpdated": 203,
+        "allUpdatesTimeMs": 1006,
+        "numRowsRemoved": 0,
+        "allRemovalsTimeMs": 2,
+        "commitTimeMs": 1200,
+        "memoryUsedBytes": 3520672,
+        "numRowsDroppedByWatermark": 0,
+        "numShufflePartitions": 4,
+        "numStateStoreInstances": 4,
+        "customMetrics": {
+          "loadedMapCacheHitCount": 0,
+          "loadedMapCacheMissCount": 4,
+          "numDroppedDuplicateRows": 2,
+          "stateOnCurrentVersionSizeBytes": 1633640
+        }
+      }
+    ],
+    "sources": [
+      {
+        "description": "KafkaV2[Subscribe[urgences]]",
+        "startOffset": {
+          "urgences": {
+            "2": 3005,
+            "1": 3075,
+            "0": 2945
+          }
+        },
+        "endOffset": {
+          "urgences": {
+            "2": 3064,
+            "1": 3159,
+            "0": 3007
+          }
+        },
+        "latestOffset": null,
+        "numInputRows": 205,
+        "inputRowsPerSecond": 0.0,
+        "processedRowsPerSecond": 12.175565718358378
+      }
+    ],
+    "sink": {
+      "description": "FileSink[s3a://lake/silver/urgences_clean/]",
+      "numOutputRows": -1
+    }
+  },
+  {
+    "query": "silver_clean",
+    "id": "ed5f95fe-0e94-4d57-982b-8fa57bc46f91",
+    "runId": "a2821981-5f80-46ad-8b7a-7c73562912fc",
+    "name": "silver_clean",
+    "timestamp": "2026-12-13T18:56:21.155Z",
+    "batchId": 11,
+    "numInputRows": 26,
+    "inputRowsPerSecond": 1.5427520322791193,
+    "processedRowsPerSecond": 7.1803369235017955,
+    "durationMs": {
+      "addBatch": 3088,
+      "commitOffsets": 214,
+      "getBatch": 0,
+      "latestOffset": 11,
+      "queryPlanning": 135,
+      "triggerExecution": 3621,
+      "walCommit": 160
+    },
+    "eventTime": {
+      "avg": "2026-12-14T10:38:48.274Z",
+      "max": "2026-12-14T10:41:06.274Z",
+      "min": "2026-12-14T10:26:42.274Z",
+      "watermark": "2026-12-14T10:28:06.274Z"
+    },
+    "stateOperators": [
+      {
+        "operatorName": "dedupe",
+        "numRowsTotal": 9082,
+        "numRowsUpdated": 26,
+        "allUpdatesTimeMs": 416,
+        "numRowsRemoved": 0,
+        "allRemovalsTimeMs": 0,
+        "commitTimeMs": 775,
+        "memoryUsedBytes": 1984680,
+        "numRowsDroppedByWatermark": 0,
+        "numShufflePartitions": 4,
+        "numStateStoreInstances": 4,
+        "customMetrics": {
+          "loadedMapCacheHitCount": 4,
+          "loadedMapCacheMissCount": 4,
+          "numDroppedDuplicateRows": 0,
+          "stateOnCurrentVersionSizeBytes": 1633640
+        }
+      }
+    ],
+    "sources": [
+      {
+        "description": "KafkaV2[Subscribe[urgences]]",
+        "startOffset": {
+          "urgences": {
+            "2": 3064,
+            "1": 3159,
+            "0": 3007
+          }
+        },
+        "endOffset": {
+          "urgences": {
+            "2": 3070,
+            "1": 3169,
+            "0": 3017
+          }
+        },
+        "latestOffset": {
+          "urgences": {
+            "2": 3070,
+            "1": 3169,
+            "0": 3017
+          }
+        },
+        "numInputRows": 26,
+        "inputRowsPerSecond": 1.5427520322791193,
+        "processedRowsPerSecond": 7.1803369235017955,
+        "metrics": {
+          "avgOffsetsBehindLatest": "0.0",
+          "maxOffsetsBehindLatest": "0",
+          "minOffsetsBehindLatest": "0"
+        }
+      }
+    ],
+    "sink": {
+      "description": "FileSink[s3a://lake/silver/urgences_clean/]",
+      "numOutputRows": -1
+    }
+  },
+  {
+    "query": "silver_clean",
+    "id": "ed5f95fe-0e94-4d57-982b-8fa57bc46f91",
+    "runId": "a2821981-5f80-46ad-8b7a-7c73562912fc",
+    "name": "silver_clean",
+    "timestamp": "2026-12-13T18:56:24.779Z",
+    "batchId": 12,
+    "numInputRows": 0,
+    "inputRowsPerSecond": 0.0,
+    "processedRowsPerSecond": 0.0,
+    "durationMs": {
+      "addBatch": 1831,
+      "commitOffsets": 163,
+      "getBatch": 0,
+      "latestOffset": 2,
+      "queryPlanning": 115,
+      "triggerExecution": 2329,
+      "walCommit": 205
+    },
+    "eventTime": {
+      "watermark": "2026-12-14T10:31:06.274Z"
+    },
+    "stateOperators": [
+      {
+        "operatorName": "dedupe",
+        "numRowsTotal": 9082,
+        "numRowsUpdated": 0,
+        "allUpdatesTimeMs": 260,
+        "numRowsRemoved": 0,
+        "allRemovalsTimeMs": 0,
+        "commitTimeMs": 824,
+        "memoryUsedBytes": 1984680,
+        "numRowsDroppedByWatermark": 0,
+        "numShufflePartitions": 4,
+        "numStateStoreInstances": 4,
+        "customMetrics": {
+          "loadedMapCacheHitCount": 8,
+          "loadedMapCacheMissCount": 4,
+          "numDroppedDuplicateRows": 0,
+          "stateOnCurrentVersionSizeBytes": 1633640
+        }
+      }
+    ],
+    "sources": [
+      {
+        "description": "KafkaV2[Subscribe[urgences]]",
+        "startOffset": {
+          "urgences": {
+            "2": 3070,
+            "1": 3169,
+            "0": 3017
+          }
+        },
+        "endOffset": {
+          "urgences": {
+            "2": 3070,
+            "1": 3169,
+            "0": 3017
+          }
+        },
+        "latestOffset": {
+          "urgences": {
+            "2": 3070,
+            "1": 3169,
+            "0": 3017
+          }
+        },
+        "numInputRows": 0,
+        "inputRowsPerSecond": 0.0,
+        "processedRowsPerSecond": 0.0,
+        "metrics": {
+          "avgOffsetsBehindLatest": "0.0",
+          "maxOffsetsBehindLatest": "0",
+          "minOffsetsBehindLatest": "0"
+        }
+      }
+    ],
+    "sink": {
+      "description": "FileSink[s3a://lake/silver/urgences_clean/]",
+      "numOutputRows": -1
+    }
+  }
+]

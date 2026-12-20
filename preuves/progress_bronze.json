@@ -1,0 +1,263 @@
+[
+  {
+    "query": "bronze_raw",
+    "id": "1b43c739-6ace-4e4e-8737-eb87ac9b3e06",
+    "runId": "0b653d70-4614-416f-882d-38be04aadd7c",
+    "name": "bronze_raw",
+    "timestamp": "2026-12-13T18:55:12.734Z",
+    "batchId": 13,
+    "numInputRows": 1848,
+    "inputRowsPerSecond": 0.0,
+    "processedRowsPerSecond": 72.05802074397566,
+    "durationMs": {
+      "addBatch": 11986,
+      "commitOffsets": 137,
+      "getBatch": 3,
+      "latestOffset": 30,
+      "queryPlanning": 152,
+      "triggerExecution": 25645,
+      "walCommit": 12783
+    },
+    "stateOperators": [],
+    "sources": [
+      {
+        "description": "KafkaV2[Subscribe[urgences]]",
+        "startOffset": {
+          "urgences": {
+            "2": 2487,
+            "1": 2516,
+            "0": 2405
+          }
+        },
+        "endOffset": {
+          "urgences": {
+            "2": 3070,
+            "1": 3169,
+            "0": 3017
+          }
+        },
+        "latestOffset": {
+          "urgences": {
+            "2": 3070,
+            "1": 3169,
+            "0": 3017
+          }
+        },
+        "numInputRows": 1848,
+        "inputRowsPerSecond": 0.0,
+        "processedRowsPerSecond": 72.05802074397566,
+        "metrics": {
+          "avgOffsetsBehindLatest": "0.0",
+          "maxOffsetsBehindLatest": "0",
+          "minOffsetsBehindLatest": "0"
+        }
+      }
+    ],
+    "sink": {
+      "description": "FileSink[s3a://lake/bronze/urgences_raw/]",
+      "numOutputRows": -1
+    }
+  },
+  {
+    "query": "console_raw",
+    "id": "00354de5-3faf-4783-8dec-f5bc89b4ce7d",
+    "runId": "4c50e48f-6135-4f86-9709-f7ce3a48d6de",
+    "name": "console_raw",
+    "timestamp": "2026-12-13T18:55:13.141Z",
+    "batchId": 13,
+    "numInputRows": 1848,
+    "inputRowsPerSecond": 0.0,
+    "processedRowsPerSecond": 74.51012015160067,
+    "durationMs": {
+      "addBatch": 11434,
+      "commitOffsets": 271,
+      "getBatch": 2,
+      "latestOffset": 25,
+      "queryPlanning": 144,
+      "triggerExecution": 24801,
+      "walCommit": 12776
+    },
+    "stateOperators": [],
+    "sources": [
+      {
+        "description": "KafkaV2[Subscribe[urgences]]",
+        "startOffset": {
+          "urgences": {
+            "2": 2487,
+            "1": 2516,
+            "0": 2405
+          }
+        },
+        "endOffset": {
+          "urgences": {
+            "2": 3070,
+            "1": 3169,
+            "0": 3017
+          }
+        },
+        "latestOffset": {
+          "urgences": {
+            "2": 3070,
+            "1": 3169,
+            "0": 3017
+          }
+        },
+        "numInputRows": 1848,
+        "inputRowsPerSecond": 0.0,
+        "processedRowsPerSecond": 74.51012015160067,
+        "metrics": {
+          "avgOffsetsBehindLatest": "0.0",
+          "maxOffsetsBehindLatest": "0",
+          "minOffsetsBehindLatest": "0"
+        }
+      }
+    ],
+    "sink": {
+      "description": "org.apache.spark.sql.execution.streaming.ConsoleTable$@402f4a2a",
+      "numOutputRows": 1848
+    }
+  },
+  {
+    "query": "console_triage",
+    "id": "8a7687f6-adcf-4457-a076-f6a11967f836",
+    "runId": "fd8d5aad-6483-4e96-8e7f-4c93b8ecc13c",
+    "name": "console_triage",
+    "timestamp": "2026-12-13T18:55:13.279Z",
+    "batchId": 11,
+    "numInputRows": 202,
+    "inputRowsPerSecond": 0.0,
+    "processedRowsPerSecond": 8.190074602659747,
+    "durationMs": {
+      "addBatch": 23463,
+      "commitOffsets": 271,
+      "getBatch": 9,
+      "queryPlanning": 749,
+      "triggerExecution": 24663
+    },
+    "stateOperators": [
+      {
+        "operatorName": "stateStoreSave",
+        "numRowsTotal": 20,
+        "numRowsUpdated": 15,
+        "allUpdatesTimeMs": 591,
+        "numRowsRemoved": 0,
+        "allRemovalsTimeMs": 0,
+        "commitTimeMs": 1087,
+        "memoryUsedBytes": 7832,
+        "numRowsDroppedByWatermark": 0,
+        "numShufflePartitions": 4,
+        "numStateStoreInstances": 4,
+        "customMetrics": {
+          "loadedMapCacheHitCount": 4,
+          "loadedMapCacheMissCount": 4,
+          "stateOnCurrentVersionSizeBytes": 4656
+        }
+      }
+    ],
+    "sources": [
+      {
+        "description": "KafkaV2[Subscribe[urgences]]",
+        "startOffset": {
+          "urgences": {
+            "2": 2419,
+            "1": 2452,
+            "0": 2335
+          }
+        },
+        "endOffset": {
+          "urgences": {
+            "2": 2487,
+            "1": 2516,
+            "0": 2405
+          }
+        },
+        "latestOffset": null,
+        "numInputRows": 202,
+        "inputRowsPerSecond": 0.0,
+        "processedRowsPerSecond": 8.190074602659747
+      }
+    ],
+    "sink": {
+      "description": "org.apache.spark.sql.execution.streaming.ConsoleTable$@402f4a2a",
+      "numOutputRows": 20
+    }
+  },
+  {
+    "query": "console_triage",
+    "id": "8a7687f6-adcf-4457-a076-f6a11967f836",
+    "runId": "fd8d5aad-6483-4e96-8e7f-4c93b8ecc13c",
+    "name": "console_triage",
+    "timestamp": "2026-12-13T18:55:37.978Z",
+    "batchId": 12,
+    "numInputRows": 1848,
+    "inputRowsPerSecond": 74.82084294910725,
+    "processedRowsPerSecond": 617.6470588235294,
+    "durationMs": {
+      "addBatch": 2475,
+      "commitOffsets": 150,
+      "getBatch": 1,
+      "latestOffset": 3,
+      "queryPlanning": 101,
+      "triggerExecution": 2992,
+      "walCommit": 257
+    },
+    "stateOperators": [
+      {
+        "operatorName": "stateStoreSave",
+        "numRowsTotal": 20,
+        "numRowsUpdated": 20,
+        "allUpdatesTimeMs": 214,
+        "numRowsRemoved": 0,
+        "allRemovalsTimeMs": 0,
+        "commitTimeMs": 561,
+        "memoryUsedBytes": 8368,
+        "numRowsDroppedByWatermark": 0,
+        "numShufflePartitions": 4,
+        "numStateStoreInstances": 4,
+        "customMetrics": {
+          "loadedMapCacheHitCount": 12,
+          "loadedMapCacheMissCount": 4,
+          "stateOnCurrentVersionSizeBytes": 4656
+        }
+      }
+    ],
+    "sources": [
+      {
+        "description": "KafkaV2[Subscribe[urgences]]",
+        "startOffset": {
+          "urgences": {
+            "2": 2487,
+            "1": 2516,
+            "0": 2405
+          }
+        },
+        "endOffset": {
+          "urgences": {
+            "2": 3070,
+            "1": 3169,
+            "0": 3017
+          }
+        },
+        "latestOffset": {
+          "urgences": {
+            "2": 3070,
+            "1": 3169,
+            "0": 3017
+          }
+        },
+        "numInputRows": 1848,
+        "inputRowsPerSecond": 74.82084294910725,
+        "processedRowsPerSecond": 617.6470588235294,
+        "metrics": {
+          "avgOffsetsBehindLatest": "0.0",
+          "maxOffsetsBehindLatest": "0",
+          "minOffsetsBehindLatest": "0"
+        }
+      }
+    ],
+    "sink": {
+      "description": "org.apache.spark.sql.execution.streaming.ConsoleTable$@402f4a2a",
+      "numOutputRows": 20
+    }
+  }
+]

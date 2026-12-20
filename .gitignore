@@ -1,0 +1,30 @@
+.git/
+tmp/
+.venv/
+**/__pycache__/
+**/.ipynb_checkpoints/
+*.py[cod]
+.env
+*.zip
+
+# Documents locaux
+output/
+rapport/
+DEMARRAGE.txt
+scripts/export_evidence.py
+scripts/export_dags.py
+scripts/package_report.py
+scripts/report_notes.py
+
+# Fichiers temporaires et preparation des documents
+preuves/spark-events/
+preuves/attempts/
+preuves/producer_clock.json
+preuves/verification_*.json
+preuves/captures_*.json
+preuves/dags_exports.json
+captures/*_export*.png
+captures/*_journal_spark.png
+captures/index.html
+captures/manifest.json
+captures/PRISES_DE_VUE.txt

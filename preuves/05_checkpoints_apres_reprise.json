@@ -1,0 +1,10 @@
+{
+  "bronze_raw": {
+    "key": "checkpoints/bronze_raw/offsets/13",
+    "contents": "v1\n{\"batchWatermarkMs\":0,\"batchTimestampMs\":1797188113304,\"conf\":{\"spark.sql.streaming.stateStore.providerClass\":\"org.apache.spark.sql.execution.streaming.state.HDFSBackedStateStoreProvider\",\"spark.sql.streaming.join.stateFormatVersion\":\"2\",\"spark.sql.streaming.stateStore.compression.codec\":\"lz4\",\"spark.sql.streaming.stateStore.rocksdb.formatVersion\":\"5\",\"spark.sql.streaming.statefulOperator.useStrictDistribution\":\"true\",\"spark.sql.streaming.flatMapGroupsWithState.stateFormatVersion\":\"2\",\"spark.sql.streaming.multipleWatermarkPolicy\":\"min\",\"spark.sql.streaming.aggregation.stateFormatVersion\":\"2\",\"spark.sql.shuffle.partitions\":\"4\"}}\n{\"urgences\":{\"2\":3070,\"1\":3169,\"0\":3017}}"
+  },
+  "silver_clean": {
+    "key": "checkpoints/silver_clean/offsets/12",
+    "contents": "v1\n{\"batchWatermarkMs\":1797244266274,\"batchTimestampMs\":1797188184781,\"conf\":{\"spark.sql.streaming.stateStore.providerClass\":\"org.apache.spark.sql.execution.streaming.state.HDFSBackedStateStoreProvider\",\"spark.sql.streaming.join.stateFormatVersion\":\"2\",\"spark.sql.streaming.stateStore.compression.codec\":\"lz4\",\"spark.sql.streaming.stateStore.rocksdb.formatVersion\":\"5\",\"spark.sql.streaming.statefulOperator.useStrictDistribution\":\"true\",\"spark.sql.streaming.flatMapGroupsWithState.stateFormatVersion\":\"2\",\"spark.sql.streaming.multipleWatermarkPolicy\":\"min\",\"spark.sql.streaming.aggregation.stateFormatVersion\":\"2\",\"spark.sql.shuffle.partitions\":\"4\"}}\n{\"urgences\":{\"2\":3070,\"1\":3169,\"0\":3017}}"
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "before": 50000,
+  "after": 49000,
+  "duplicates": 1000,
+  "rdd_seconds": 45.80784194700004,
+  "df_seconds": 4.548133572999973
+}

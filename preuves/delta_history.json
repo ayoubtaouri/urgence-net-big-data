@@ -1,0 +1,54 @@
+[
+  {
+    "version": 1,
+    "timestamp": "2026-12-13 19:00:30",
+    "userId": null,
+    "userName": null,
+    "operation": "STREAMING UPDATE",
+    "operationParameters": {
+      "epochId": "1",
+      "outputMode": "Append",
+      "queryId": "352bc0b4-419a-4b88-a660-9cbf1d982f56"
+    },
+    "job": null,
+    "notebook": null,
+    "clusterId": null,
+    "readVersion": 0,
+    "isolationLevel": "Serializable",
+    "isBlindAppend": true,
+    "operationMetrics": {
+      "numOutputRows": "3161",
+      "numRemovedFiles": "0",
+      "numAddedFiles": "4",
+      "numOutputBytes": "34148"
+    },
+    "userMetadata": null,
+    "engineInfo": "Apache-Spark/3.5.3 Delta-Lake/3.2.0"
+  },
+  {
+    "version": 0,
+    "timestamp": "2026-12-13 19:00:14",
+    "userId": null,
+    "userName": null,
+    "operation": "STREAMING UPDATE",
+    "operationParameters": {
+      "epochId": "0",
+      "outputMode": "Append",
+      "queryId": "352bc0b4-419a-4b88-a660-9cbf1d982f56"
+    },
+    "job": null,
+    "notebook": null,
+    "clusterId": null,
+    "readVersion": null,
+    "isolationLevel": "Serializable",
+    "isBlindAppend": true,
+    "operationMetrics": {
+      "numOutputRows": "0",
+      "numRemovedFiles": "0",
+      "numAddedFiles": "0",
+      "numOutputBytes": "1095"
+    },
+    "userMetadata": null,
+    "engineInfo": "Apache-Spark/3.5.3 Delta-Lake/3.2.0"
+  }
+]

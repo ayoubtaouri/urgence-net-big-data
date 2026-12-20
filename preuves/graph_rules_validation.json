@@ -1,0 +1,66 @@
+{
+  "fixture": "Cinq transferts artificiels distincts du jeu analysé",
+  "passed": true,
+  "cases": {
+    "same_group": {
+      "dst": "F-002",
+      "case": "same_group",
+      "src": "F-001",
+      "hospital_group": "GHT-Atlantique",
+      "destination_type": "HOPITAL_REGIONAL",
+      "destination_group": "GHT-Atlantique",
+      "unknown_destination": false,
+      "self_transfer": false,
+      "intergroup": false,
+      "forbidden": false
+    },
+    "cross_chu": {
+      "dst": "F-021",
+      "case": "cross_chu",
+      "src": "F-001",
+      "hospital_group": "GHT-Atlantique",
+      "destination_type": "CHU",
+      "destination_group": "GHT-Sud",
+      "unknown_destination": false,
+      "self_transfer": false,
+      "intergroup": true,
+      "forbidden": false
+    },
+    "cross_forbidden": {
+      "dst": "F-022",
+      "case": "cross_forbidden",
+      "src": "F-001",
+      "hospital_group": "GHT-Atlantique",
+      "destination_type": "HOPITAL_REGIONAL",
+      "destination_group": "GHT-Sud",
+      "unknown_destination": false,
+      "self_transfer": false,
+      "intergroup": true,
+      "forbidden": true
+    },
+    "self": {
+      "dst": "F-001",
+      "case": "self",
+      "src": "F-001",
+      "hospital_group": "GHT-Atlantique",
+      "destination_type": "CHU",
+      "destination_group": "GHT-Atlantique",
+      "unknown_destination": false,
+      "self_transfer": true,
+      "intergroup": false,
+      "forbidden": false
+    },
+    "unknown": {
+      "dst": "F-999",
+      "case": "unknown",
+      "src": "F-001",
+      "hospital_group": "GHT-Atlantique",
+      "destination_type": null,
+      "destination_group": null,
+      "unknown_destination": true,
+      "self_transfer": false,
+      "intergroup": false,
+      "forbidden": false
+    }
+  }
+}

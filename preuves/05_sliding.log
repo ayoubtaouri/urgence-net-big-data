@@ -1,0 +1,65 @@
+https://repo.maven.apache.org/maven2 added as a remote repository with the name: repo-1
+:: loading settings :: url = jar:file:/usr/local/lib/python3.11/site-packages/pyspark/jars/ivy-2.5.1.jar!/org/apache/ivy/core/settings/ivysettings.xml
+Ivy Default Cache set to: /root/.ivy2/cache
+The jars for the packages stored in: /root/.ivy2/jars
+org.apache.hadoop#hadoop-aws added as a dependency
+org.apache.spark#spark-sql-kafka-0-10_2.12 added as a dependency
+io.delta#delta-spark_2.12 added as a dependency
+io.graphframes#graphframes-spark3_2.12 added as a dependency
+:: resolving dependencies :: org.apache.spark#spark-submit-parent-bed56ed7-aef2-4234-805b-7950ccd9b5b5;1.0
+	confs: [default]
+	found org.apache.hadoop#hadoop-aws;3.3.4 in central
+	found com.amazonaws#aws-java-sdk-bundle;1.12.262 in central
+	found org.wildfly.openssl#wildfly-openssl;1.0.7.Final in central
+	found org.apache.spark#spark-sql-kafka-0-10_2.12;3.5.3 in central
+	found org.apache.spark#spark-token-provider-kafka-0-10_2.12;3.5.3 in central
+	found org.apache.kafka#kafka-clients;3.4.1 in central
+	found org.lz4#lz4-java;1.8.0 in central
+	found org.xerial.snappy#snappy-java;1.1.10.5 in central
+	found org.slf4j#slf4j-api;2.0.7 in central
+	found org.apache.hadoop#hadoop-client-runtime;3.3.4 in central
+	found org.apache.hadoop#hadoop-client-api;3.3.4 in central
+	found commons-logging#commons-logging;1.1.3 in central
+	found com.google.code.findbugs#jsr305;3.0.0 in central
+	found org.apache.commons#commons-pool2;2.11.1 in central
+	found io.delta#delta-spark_2.12;3.2.0 in central
+	found io.delta#delta-storage;3.2.0 in central
+	found org.antlr#antlr4-runtime;4.9.3 in central
+	found io.graphframes#graphframes-spark3_2.12;0.9.3 in central
+:: resolution report :: resolve 1608ms :: artifacts dl 47ms
+	:: modules in use:
+	com.amazonaws#aws-java-sdk-bundle;1.12.262 from central in [default]
+	com.google.code.findbugs#jsr305;3.0.0 from central in [default]
+	commons-logging#commons-logging;1.1.3 from central in [default]
+	io.delta#delta-spark_2.12;3.2.0 from central in [default]
+	io.delta#delta-storage;3.2.0 from central in [default]
+	io.graphframes#graphframes-spark3_2.12;0.9.3 from central in [default]
+	org.antlr#antlr4-runtime;4.9.3 from central in [default]
+	org.apache.commons#commons-pool2;2.11.1 from central in [default]
+	org.apache.hadoop#hadoop-aws;3.3.4 from central in [default]
+	org.apache.hadoop#hadoop-client-api;3.3.4 from central in [default]
+	org.apache.hadoop#hadoop-client-runtime;3.3.4 from central in [default]
+	org.apache.kafka#kafka-clients;3.4.1 from central in [default]
+	org.apache.spark#spark-sql-kafka-0-10_2.12;3.5.3 from central in [default]
+	org.apache.spark#spark-token-provider-kafka-0-10_2.12;3.5.3 from central in [default]
+	org.lz4#lz4-java;1.8.0 from central in [default]
+	org.slf4j#slf4j-api;2.0.7 from central in [default]
+	org.wildfly.openssl#wildfly-openssl;1.0.7.Final from central in [default]
+	org.xerial.snappy#snappy-java;1.1.10.5 from central in [default]
+	---------------------------------------------------------------------
+	|                  |            modules            ||   artifacts   |
+	|       conf       | number| search|dwnlded|evicted|| number|dwnlded|
+	---------------------------------------------------------------------
+	|      default     |   18  |   0   |   0   |   0   ||   18  |   0   |
+	---------------------------------------------------------------------
+:: retrieving :: org.apache.spark#spark-submit-parent-bed56ed7-aef2-4234-805b-7950ccd9b5b5
+	confs: [default]
+	0 artifacts copied, 18 already retrieved (0kB/18ms)
+26/12/13 19:00:40 WARN NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+Setting default log level to "WARN".
+To adjust logging level use sc.setLogLevel(newLevel). For SparkR, use setLogLevel(newLevel).
+26/12/13 19:00:45 WARN MetricsConfig: Cannot locate configuration: tried hadoop-metrics2-s3a-file-system.properties,hadoop-metrics2.properties
+{"spark": "3.5.3", "scala": "2.12.18", "master": "spark://spark-master:7077", "app": "UrgenceNet-sliding", "parallelism": 2}
+[Stage 0:>                                                          (0 + 0) / 1][Stage 0:>                                                          (0 + 1) / 1]                                                                                26/12/13 19:01:04 WARN ResolveWriteToStream: spark.sql.adaptive.enabled is not supported in streaming DataFrames/Datasets and will be disabled.
+[Stage 1:>                                                        (1 + 2) / 199][Stage 1:=>                                                       (4 + 2) / 199][Stage 1:=>                                                       (6 + 2) / 199][Stage 1:==>                                                      (8 + 2) / 199][Stage 1:===>                                                    (11 + 2) / 199][Stage 1:===>                                                    (14 + 2) / 199][Stage 1:====>                                                   (17 + 2) / 199][Stage 1:=====>                                                  (20 + 2) / 199][Stage 1:======>                                                 (23 + 3) / 199][Stage 1:=======>                                                (26 + 2) / 199][Stage 1:=======>                                                (28 + 2) / 199][Stage 1:========>                                               (30 + 2) / 199][Stage 1:=========>                                              (32 + 3) / 199][Stage 1:=========>                                              (35 + 2) / 199][Stage 1:==========>                                             (38 + 2) / 199][Stage 1:===========>                                            (42 + 2) / 199][Stage 1:============>                                           (45 + 2) / 199][Stage 1:=============>                                          (48 + 2) / 199][Stage 1:==============>                                         (52 + 3) / 199][Stage 1:===============>                                        (56 + 2) / 199][Stage 1:================>                                       (60 + 2) / 199][Stage 1:==================>                                     (64 + 2) / 199][Stage 1:===================>                                    (68 + 2) / 199][Stage 1:====================>                                   (72 + 2) / 199][Stage 1:=====================>                                  (77 + 2) / 199][Stage 1:=======================>                                (82 + 2) / 199][Stage 1:========================>                               (88 + 2) / 199][Stage 1:==========================>                             (94 + 2) / 199][Stage 1:===========================>                           (101 + 2) / 199][Stage 1:==============================>                        (109 + 2) / 199][Stage 1:================================>                      (119 + 2) / 199][Stage 1:===================================>                   (128 + 2) / 199][Stage 1:=====================================>                 (136 + 2) / 199][Stage 1:=======================================>               (144 + 2) / 199][Stage 1:=========================================>             (150 + 2) / 199][Stage 1:===========================================>           (159 + 2) / 199][Stage 1:=============================================>         (165 + 2) / 199][Stage 1:===============================================>       (171 + 2) / 199][Stage 1:================================================>      (177 + 2) / 199][Stage 1:===================================================>   (186 + 2) / 199][Stage 1:=====================================================> (194 + 2) / 199]                                                                                [Stage 2:>                                                          (0 + 2) / 7][Stage 2:========>                                                  (1 + 2) / 7][Stage 2:================>                                          (2 + 2) / 7][Stage 2:=========================>                                 (3 + 2) / 7][Stage 2:=================================>                         (4 + 2) / 7][Stage 2:==========================================>                (5 + 2) / 7][Stage 2:==================================================>        (6 + 1) / 7][Stage 3:>                                                          (0 + 2) / 4][Stage 3:>                                                          (0 + 3) / 4][Stage 3:==============>                                            (1 + 2) / 4][Stage 3:============================================>              (3 + 1) / 4]                                                                                PROGRESS {"query": "gold_sliding", "id": "54602a5e-dace-44aa-a585-953a0b1b395c", "runId": "28390c49-7aaf-4d06-a3d8-4a9995c464ca", "name": "gold_sliding", "timestamp": "2026-12-13T19:01:05.121Z", "batchId": 0, "numInputRows": 9028, "inputRowsPerSecond": 0.0, "processedRowsPerSecond": 378.7548246350059, "durationMs": {"addBatch": 13397, "commitOffsets": 118, "getBatch": 8913, "latestOffset": 182, "queryPlanning": 1041, "triggerExecution": 23836, "walCommit": 127}, "eventTime": {"avg": "2026-12-14T02:44:53.930Z", "max": "2026-12-14T10:40:42.274Z", "min": "2026-12-13T18:48:18.274Z", "watermark": "1970-01-01T00:00:00.000Z"}, "stateOperators": [{"operatorName": "stateStoreSave", "numRowsTotal": 3548, "numRowsUpdated": 3548, "allUpdatesTimeMs": 411, "numRowsRemoved": 0, "allRemovalsTimeMs": 529, "commitTimeMs": 528, "memoryUsedBytes": 830448, "numRowsDroppedByWatermark": 0, "numShufflePartitions": 4, "numStateStoreInstances": 4, "customMetrics": {"loadedMapCacheHitCount": 0, "loadedMapCacheMissCount": 0, "stateOnCurrentVersionSizeBytes": 829872}}], "sources": [{"description": "FileStreamSource[s3a://lake/silver/urgences_clean]", "startOffset": null, "endOffset": {"logOffset": 0}, "latestOffset": null, "numInputRows": 9028, "inputRowsPerSecond": 0.0, "processedRowsPerSecond": 378.7548246350059}], "sink": {"description": "FileSink[s3a://lake/gold/priority_sliding/]", "numOutputRows": -1}}
+[Stage 5:>                                                          (0 + 2) / 4][Stage 5:==============>                                            (1 + 1) / 4][Stage 5:=============================>                             (2 + 1) / 4][Stage 5:============================================>              (3 + 1) / 4]                                                                                

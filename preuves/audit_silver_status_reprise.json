@@ -1,0 +1,22 @@
+[
+  {
+    "status": "ARRIVED",
+    "count": 2385
+  },
+  {
+    "status": "CARE_STARTED",
+    "count": 2276
+  },
+  {
+    "status": "DISCHARGED",
+    "count": 1727
+  },
+  {
+    "status": "TRANSFERRED",
+    "count": 318
+  },
+  {
+    "status": "TRIAGED",
+    "count": 2376
+  }
+]

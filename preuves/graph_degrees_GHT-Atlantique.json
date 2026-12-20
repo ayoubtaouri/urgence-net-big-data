@@ -1,0 +1,142 @@
+[
+  {
+    "id": "F-019",
+    "hospital_group": "GHT-Atlantique",
+    "inDegree": 46,
+    "outDegree": 40,
+    "degree": 86
+  },
+  {
+    "id": "F-015",
+    "hospital_group": "GHT-Atlantique",
+    "inDegree": 49,
+    "outDegree": 25,
+    "degree": 74
+  },
+  {
+    "id": "F-002",
+    "hospital_group": "GHT-Atlantique",
+    "inDegree": 32,
+    "outDegree": 41,
+    "degree": 73
+  },
+  {
+    "id": "F-008",
+    "hospital_group": "GHT-Atlantique",
+    "inDegree": 34,
+    "outDegree": 38,
+    "degree": 72
+  },
+  {
+    "id": "F-020",
+    "hospital_group": "GHT-Atlantique",
+    "inDegree": 30,
+    "outDegree": 41,
+    "degree": 71
+  },
+  {
+    "id": "F-005",
+    "hospital_group": "GHT-Atlantique",
+    "inDegree": 36,
+    "outDegree": 34,
+    "degree": 70
+  },
+  {
+    "id": "F-009",
+    "hospital_group": "GHT-Atlantique",
+    "inDegree": 36,
+    "outDegree": 33,
+    "degree": 69
+  },
+  {
+    "id": "F-001",
+    "hospital_group": "GHT-Atlantique",
+    "inDegree": 39,
+    "outDegree": 29,
+    "degree": 68
+  },
+  {
+    "id": "F-007",
+    "hospital_group": "GHT-Atlantique",
+    "inDegree": 34,
+    "outDegree": 34,
+    "degree": 68
+  },
+  {
+    "id": "F-016",
+    "hospital_group": "GHT-Atlantique",
+    "inDegree": 28,
+    "outDegree": 40,
+    "degree": 68
+  },
+  {
+    "id": "F-017",
+    "hospital_group": "GHT-Atlantique",
+    "inDegree": 29,
+    "outDegree": 39,
+    "degree": 68
+  },
+  {
+    "id": "F-011",
+    "hospital_group": "GHT-Atlantique",
+    "inDegree": 35,
+    "outDegree": 32,
+    "degree": 67
+  },
+  {
+    "id": "F-012",
+    "hospital_group": "GHT-Atlantique",
+    "inDegree": 29,
+    "outDegree": 38,
+    "degree": 67
+  },
+  {
+    "id": "F-006",
+    "hospital_group": "GHT-Atlantique",
+    "inDegree": 30,
+    "outDegree": 36,
+    "degree": 66
+  },
+  {
+    "id": "F-013",
+    "hospital_group": "GHT-Atlantique",
+    "inDegree": 32,
+    "outDegree": 34,
+    "degree": 66
+  },
+  {
+    "id": "F-004",
+    "hospital_group": "GHT-Atlantique",
+    "inDegree": 36,
+    "outDegree": 29,
+    "degree": 65
+  },
+  {
+    "id": "F-010",
+    "hospital_group": "GHT-Atlantique",
+    "inDegree": 31,
+    "outDegree": 33,
+    "degree": 64
+  },
+  {
+    "id": "F-014",
+    "hospital_group": "GHT-Atlantique",
+    "inDegree": 33,
+    "outDegree": 29,
+    "degree": 62
+  },
+  {
+    "id": "F-018",
+    "hospital_group": "GHT-Atlantique",
+    "inDegree": 26,
+    "outDegree": 35,
+    "degree": 61
+  },
+  {
+    "id": "F-003",
+    "hospital_group": "GHT-Atlantique",
+    "inDegree": 36,
+    "outDegree": 21,
+    "degree": 57
+  }
+]

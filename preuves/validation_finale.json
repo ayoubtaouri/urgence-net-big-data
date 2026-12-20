@@ -1,0 +1,14 @@
+{
+  "state": "passed",
+  "bronze_messages": 9256,
+  "silver_events": 9082,
+  "duplicates_removed": 174,
+  "unexplained_missing_unique_keys": 0,
+  "gold_closed_windows": 3161,
+  "graph_degree_mismatches": 0,
+  "max_pagerank_error": 1.8509013766099258e-11,
+  "png_count": 44,
+  "interface_screenshots": "Complétées : 7 captures réelles JPG ; provenance dans captures_interfaces.json",
+  "report_main_pages": 10,
+  "report_annex_pages": 37
+}

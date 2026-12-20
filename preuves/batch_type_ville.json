@@ -1,0 +1,98 @@
+[
+  {
+    "city": "Casablanca",
+    "facility_type": "CENTRE_SANTE",
+    "n": 603,
+    "attente": 41.42951907131012
+  },
+  {
+    "city": "Casablanca",
+    "facility_type": "CHU",
+    "n": 918,
+    "attente": 41.3235294117647
+  },
+  {
+    "city": "Casablanca",
+    "facility_type": "CLINIQUE",
+    "n": 628,
+    "attente": 38.390127388535035
+  },
+  {
+    "city": "Casablanca",
+    "facility_type": "HOPITAL_REGIONAL",
+    "n": 967,
+    "attente": 39.60082730093071
+  },
+  {
+    "city": "Marrakech",
+    "facility_type": "CENTRE_SANTE",
+    "n": 618,
+    "attente": 39.967637540453076
+  },
+  {
+    "city": "Marrakech",
+    "facility_type": "CHU",
+    "n": 932,
+    "attente": 40.61909871244635
+  },
+  {
+    "city": "Marrakech",
+    "facility_type": "CLINIQUE",
+    "n": 603,
+    "attente": 40.60364842454395
+  },
+  {
+    "city": "Marrakech",
+    "facility_type": "HOPITAL_REGIONAL",
+    "n": 949,
+    "attente": 41.01896733403583
+  },
+  {
+    "city": "Rabat",
+    "facility_type": "CENTRE_SANTE",
+    "n": 633,
+    "attente": 41.71563981042654
+  },
+  {
+    "city": "Rabat",
+    "facility_type": "CHU",
+    "n": 959,
+    "attente": 40.1689259645464
+  },
+  {
+    "city": "Rabat",
+    "facility_type": "CLINIQUE",
+    "n": 634,
+    "attente": 39.75236593059937
+  },
+  {
+    "city": "Rabat",
+    "facility_type": "HOPITAL_REGIONAL",
+    "n": 879,
+    "attente": 40.26848691695108
+  },
+  {
+    "city": "Tanger",
+    "facility_type": "CENTRE_SANTE",
+    "n": 608,
+    "attente": 40.14309210526316
+  },
+  {
+    "city": "Tanger",
+    "facility_type": "CHU",
+    "n": 942,
+    "attente": 41.609341825902334
+  },
+  {
+    "city": "Tanger",
+    "facility_type": "CLINIQUE",
+    "n": 686,
+    "attente": 38.75364431486881
+  },
+  {
+    "city": "Tanger",
+    "facility_type": "HOPITAL_REGIONAL",
+    "n": 935,
+    "attente": 38.772192513368985
+  }
+]

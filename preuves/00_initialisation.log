@@ -1,0 +1,89 @@
+[
+  {
+    "error_code": 0,
+    "topic": "urgences",
+    "is_internal": false,
+    "partitions": [
+      {
+        "error_code": 0,
+        "partition": 1,
+        "leader": 1,
+        "replicas": [
+          1
+        ],
+        "isr": [
+          1
+        ],
+        "offline_replicas": []
+      },
+      {
+        "error_code": 0,
+        "partition": 2,
+        "leader": 1,
+        "replicas": [
+          1
+        ],
+        "isr": [
+          1
+        ],
+        "offline_replicas": []
+      },
+      {
+        "error_code": 0,
+        "partition": 0,
+        "leader": 1,
+        "replicas": [
+          1
+        ],
+        "isr": [
+          1
+        ],
+        "offline_replicas": []
+      }
+    ]
+  },
+  {
+    "error_code": 0,
+    "topic": "urgences-watermark-demo",
+    "is_internal": false,
+    "partitions": [
+      {
+        "error_code": 0,
+        "partition": 1,
+        "leader": 1,
+        "replicas": [
+          1
+        ],
+        "isr": [
+          1
+        ],
+        "offline_replicas": []
+      },
+      {
+        "error_code": 0,
+        "partition": 2,
+        "leader": 1,
+        "replicas": [
+          1
+        ],
+        "isr": [
+          1
+        ],
+        "offline_replicas": []
+      },
+      {
+        "error_code": 0,
+        "partition": 0,
+        "leader": 1,
+        "replicas": [
+          1
+        ],
+        "isr": [
+          1
+        ],
+        "offline_replicas": []
+      }
+    ]
+  }
+]
+Initialisation OK : lake, historique Bronze, topics à trois partitions.

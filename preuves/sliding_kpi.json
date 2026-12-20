@@ -1,0 +1,2402 @@
+[
+  {
+    "window": {
+      "start": "2026-12-13 18:40:00",
+      "end": "2026-12-13 18:50:00"
+    },
+    "facility_id": "F-004",
+    "city": "Casablanca",
+    "hospital_group": "GHT-Atlantique",
+    "triages": 1,
+    "prioritaires": 0,
+    "taux_prioritaires": 0.0
+  },
+  {
+    "window": {
+      "start": "2026-12-13 18:40:00",
+      "end": "2026-12-13 18:50:00"
+    },
+    "facility_id": "F-008",
+    "city": "Casablanca",
+    "hospital_group": "GHT-Atlantique",
+    "triages": 1,
+    "prioritaires": 1,
+    "taux_prioritaires": 1.0
+  },
+  {
+    "window": {
+      "start": "2026-12-13 18:40:00",
+      "end": "2026-12-13 18:50:00"
+    },
+    "facility_id": "F-029",
+    "city": "Marrakech",
+    "hospital_group": "GHT-Sud",
+    "triages": 1,
+    "prioritaires": 0,
+    "taux_prioritaires": 0.0
+  },
+  {
+    "window": {
+      "start": "2026-12-13 18:45:00",
+      "end": "2026-12-13 18:55:00"
+    },
+    "facility_id": "F-004",
+    "city": "Casablanca",
+    "hospital_group": "GHT-Atlantique",
+    "triages": 2,
+    "prioritaires": 0,
+    "taux_prioritaires": 0.0
+  },
+  {
+    "window": {
+      "start": "2026-12-13 18:45:00",
+      "end": "2026-12-13 18:55:00"
+    },
+    "facility_id": "F-008",
+    "city": "Casablanca",
+    "hospital_group": "GHT-Atlantique",
+    "triages": 1,
+    "prioritaires": 1,
+    "taux_prioritaires": 1.0
+  },
+  {
+    "window": {
+      "start": "2026-12-13 18:45:00",
+      "end": "2026-12-13 18:55:00"
+    },
+    "facility_id": "F-017",
+    "city": "Rabat",
+    "hospital_group": "GHT-Atlantique",
+    "triages": 1,
+    "prioritaires": 0,
+    "taux_prioritaires": 0.0
+  },
+  {
+    "window": {
+      "start": "2026-12-13 18:45:00",
+      "end": "2026-12-13 18:55:00"
+    },
+    "facility_id": "F-024",
+    "city": "Marrakech",
+    "hospital_group": "GHT-Sud",
+    "triages": 2,
+    "prioritaires": 1,
+    "taux_prioritaires": 0.5
+  },
+  {
+    "window": {
+      "start": "2026-12-13 18:45:00",
+      "end": "2026-12-13 18:55:00"
+    },
+    "facility_id": "F-029",
+    "city": "Marrakech",
+    "hospital_group": "GHT-Sud",
+    "triages": 1,
+    "prioritaires": 0,
+    "taux_prioritaires": 0.0
+  },
+  {
+    "window": {
+      "start": "2026-12-13 18:45:00",
+      "end": "2026-12-13 18:55:00"
+    },
+    "facility_id": "F-030",
+    "city": "Marrakech",
+    "hospital_group": "GHT-Sud",
+    "triages": 1,
+    "prioritaires": 0,
+    "taux_prioritaires": 0.0
+  },
+  {
+    "window": {
+      "start": "2026-12-13 18:45:00",
+      "end": "2026-12-13 18:55:00"
+    },
+    "facility_id": "F-036",
+    "city": "Tanger",
+    "hospital_group": "GHT-Nord",
+    "triages": 1,
+    "prioritaires": 0,
+    "taux_prioritaires": 0.0
+  },
+  {
+    "window": {
+      "start": "2026-12-13 18:45:00",
+      "end": "2026-12-13 18:55:00"
+    },
+    "facility_id": "F-039",
+    "city": "Tanger",
+    "hospital_group": "GHT-Nord",
+    "triages": 1,
+    "prioritaires": 0,
+    "taux_prioritaires": 0.0
+  },
+  {
+    "window": {
+      "start": "2026-12-13 18:50:00",
+      "end": "2026-12-13 19:00:00"
+    },
+    "facility_id": "F-001",
+    "city": "Casablanca",
+    "hospital_group": "GHT-Atlantique",
+    "triages": 1,
+    "prioritaires": 0,
+    "taux_prioritaires": 0.0
+  },
+  {
+    "window": {
+      "start": "2026-12-13 18:50:00",
+      "end": "2026-12-13 19:00:00"
+    },
+    "facility_id": "F-003",
+    "city": "Casablanca",
+    "hospital_group": "GHT-Atlantique",
+    "triages": 2,
+    "prioritaires": 1,
+    "taux_prioritaires": 0.5
+  },
+  {
+    "window": {
+      "start": "2026-12-13 18:50:00",
+      "end": "2026-12-13 19:00:00"
+    },
+    "facility_id": "F-004",
+    "city": "Casablanca",
+    "hospital_group": "GHT-Atlantique",
+    "triages": 1,
+    "prioritaires": 0,
+    "taux_prioritaires": 0.0
+  },
+  {
+    "window": {
+      "start": "2026-12-13 18:50:00",
+      "end": "2026-12-13 19:00:00"
+    },
+    "facility_id": "F-005",
+    "city": "Casablanca",
+    "hospital_group": "GHT-Atlantique",
+    "triages": 1,
+    "prioritaires": 0,
+    "taux_prioritaires": 0.0
+  },
+  {
+    "window": {
+      "start": "2026-12-13 18:50:00",
+      "end": "2026-12-13 19:00:00"
+    },
+    "facility_id": "F-007",
+    "city": "Casablanca",
+    "hospital_group": "GHT-Atlantique",
+    "triages": 1,
+    "prioritaires": 0,
+    "taux_prioritaires": 0.0
+  },
+  {
+    "window": {
+      "start": "2026-12-13 18:50:00",
+      "end": "2026-12-13 19:00:00"
+    },
+    "facility_id": "F-011",
+    "city": "Rabat",
+    "hospital_group": "GHT-Atlantique",
+    "triages": 1,
+    "prioritaires": 0,
+    "taux_prioritaires": 0.0
+  },
+  {
+    "window": {
+      "start": "2026-12-13 18:50:00",
+      "end": "2026-12-13 19:00:00"
+    },
+    "facility_id": "F-012",
+    "city": "Rabat",
+    "hospital_group": "GHT-Atlantique",
+    "triages": 1,
+    "prioritaires": 0,
+    "taux_prioritaires": 0.0
+  },
+  {
+    "window": {
+      "start": "2026-12-13 18:50:00",
+      "end": "2026-12-13 19:00:00"
+    },
+    "facility_id": "F-013",
+    "city": "Rabat",
+    "hospital_group": "GHT-Atlantique",
+    "triages": 1,
+    "prioritaires": 0,
+    "taux_prioritaires": 0.0
+  },
+  {
+    "window": {
+      "start": "2026-12-13 18:50:00",
+      "end": "2026-12-13 19:00:00"
+    },
+    "facility_id": "F-017",
+    "city": "Rabat",
+    "hospital_group": "GHT-Atlantique",
+    "triages": 2,
+    "prioritaires": 0,
+    "taux_prioritaires": 0.0
+  },
+  {
+    "window": {
+      "start": "2026-12-13 18:50:00",
+      "end": "2026-12-13 19:00:00"
+    },
+    "facility_id": "F-023",
+    "city": "Marrakech",
+    "hospital_group": "GHT-Sud",
+    "triages": 2,
+    "prioritaires": 0,
+    "taux_prioritaires": 0.0
+  },
+  {
+    "window": {
+      "start": "2026-12-13 18:50:00",
+      "end": "2026-12-13 19:00:00"
+    },
+    "facility_id": "F-024",
+    "city": "Marrakech",
+    "hospital_group": "GHT-Sud",
+    "triages": 3,
+    "prioritaires": 1,
+    "taux_prioritaires": 0.3333333333333333
+  },
+  {
+    "window": {
+      "start": "2026-12-13 18:50:00",
+      "end": "2026-12-13 19:00:00"
+    },
+    "facility_id": "F-025",
+    "city": "Marrakech",
+    "hospital_group": "GHT-Sud",
+    "triages": 1,
+    "prioritaires": 0,
+    "taux_prioritaires": 0.0
+  },
+  {
+    "window": {
+      "start": "2026-12-13 18:50:00",
+      "end": "2026-12-13 19:00:00"
+    },
+    "facility_id": "F-027",
+    "city": "Marrakech",
+    "hospital_group": "GHT-Sud",
+    "triages": 1,
+    "prioritaires": 0,
+    "taux_prioritaires": 0.0
+  },
+  {
+    "window": {
+      "start": "2026-12-13 18:50:00",
+      "end": "2026-12-13 19:00:00"
+    },
+    "facility_id": "F-028",
+    "city": "Marrakech",
+    "hospital_group": "GHT-Sud",
+    "triages": 1,
+    "prioritaires": 0,
+    "taux_prioritaires": 0.0
+  },
+  {
+    "window": {
+      "start": "2026-12-13 18:50:00",
+      "end": "2026-12-13 19:00:00"
+    },
+    "facility_id": "F-030",
+    "city": "Marrakech",
+    "hospital_group": "GHT-Sud",
+    "triages": 1,
+    "prioritaires": 0,
+    "taux_prioritaires": 0.0
+  },
+  {
+    "window": {
+      "start": "2026-12-13 18:50:00",
+      "end": "2026-12-13 19:00:00"
+    },
+    "facility_id": "F-034",
+    "city": "Tanger",
+    "hospital_group": "GHT-Nord",
+    "triages": 1,
+    "prioritaires": 1,
+    "taux_prioritaires": 1.0
+  },
+  {
+    "window": {
+      "start": "2026-12-13 18:50:00",
+      "end": "2026-12-13 19:00:00"
+    },
+    "facility_id": "F-036",
+    "city": "Tanger",
+    "hospital_group": "GHT-Nord",
+    "triages": 1,
+    "prioritaires": 0,
+    "taux_prioritaires": 0.0
+  },
+  {
+    "window": {
+      "start": "2026-12-13 18:50:00",
+      "end": "2026-12-13 19:00:00"
+    },
+    "facility_id": "F-039",
+    "city": "Tanger",
+    "hospital_group": "GHT-Nord",
+    "triages": 1,
+    "prioritaires": 0,
+    "taux_prioritaires": 0.0
+  },
+  {
+    "window": {
+      "start": "2026-12-13 18:55:00",
+      "end": "2026-12-13 19:05:00"
+    },
+    "facility_id": "F-001",
+    "city": "Casablanca",
+    "hospital_group": "GHT-Atlantique",
+    "triages": 1,
+    "prioritaires": 0,
+    "taux_prioritaires": 0.0
+  },
+  {
+    "window": {
+      "start": "2026-12-13 18:55:00",
+      "end": "2026-12-13 19:05:00"
+    },
+    "facility_id": "F-003",
+    "city": "Casablanca",
+    "hospital_group": "GHT-Atlantique",
+    "triages": 2,
+    "prioritaires": 1,
+    "taux_prioritaires": 0.5
+  },
+  {
+    "window": {
+      "start": "2026-12-13 18:55:00",
+      "end": "2026-12-13 19:05:00"
+    },
+    "facility_id": "F-005",
+    "city": "Casablanca",
+    "hospital_group": "GHT-Atlantique",
+    "triages": 1,
+    "prioritaires": 0,
+    "taux_prioritaires": 0.0
+  },
+  {
+    "window": {
+      "start": "2026-12-13 18:55:00",
+      "end": "2026-12-13 19:05:00"
+    },
+    "facility_id": "F-007",
+    "city": "Casablanca",
+    "hospital_group": "GHT-Atlantique",
+    "triages": 1,
+    "prioritaires": 0,
+    "taux_prioritaires": 0.0
+  },
+  {
+    "window": {
+      "start": "2026-12-13 18:55:00",
+      "end": "2026-12-13 19:05:00"
+    },
+    "facility_id": "F-008",
+    "city": "Casablanca",
+    "hospital_group": "GHT-Atlantique",
+    "triages": 2,
+    "prioritaires": 0,
+    "taux_prioritaires": 0.0
+  },
+  {
+    "window": {
+      "start": "2026-12-13 18:55:00",
+      "end": "2026-12-13 19:05:00"
+    },
+    "facility_id": "F-011",
+    "city": "Rabat",
+    "hospital_group": "GHT-Atlantique",
+    "triages": 1,
+    "prioritaires": 0,
+    "taux_prioritaires": 0.0
+  },
+  {
+    "window": {
+      "start": "2026-12-13 18:55:00",
+      "end": "2026-12-13 19:05:00"
+    },
+    "facility_id": "F-012",
+    "city": "Rabat",
+    "hospital_group": "GHT-Atlantique",
+    "triages": 1,
+    "prioritaires": 0,
+    "taux_prioritaires": 0.0
+  },
+  {
+    "window": {
+      "start": "2026-12-13 18:55:00",
+      "end": "2026-12-13 19:05:00"
+    },
+    "facility_id": "F-013",
+    "city": "Rabat",
+    "hospital_group": "GHT-Atlantique",
+    "triages": 2,
+    "prioritaires": 1,
+    "taux_prioritaires": 0.5
+  },
+  {
+    "window": {
+      "start": "2026-12-13 18:55:00",
+      "end": "2026-12-13 19:05:00"
+    },
+    "facility_id": "F-014",
+    "city": "Rabat",
+    "hospital_group": "GHT-Atlantique",
+    "triages": 1,
+    "prioritaires": 1,
+    "taux_prioritaires": 1.0
+  },
+  {
+    "window": {
+      "start": "2026-12-13 18:55:00",
+      "end": "2026-12-13 19:05:00"
+    },
+    "facility_id": "F-016",
+    "city": "Rabat",
+    "hospital_group": "GHT-Atlantique",
+    "triages": 1,
+    "prioritaires": 0,
+    "taux_prioritaires": 0.0
+  },
+  {
+    "window": {
+      "start": "2026-12-13 18:55:00",
+      "end": "2026-12-13 19:05:00"
+    },
+    "facility_id": "F-017",
+    "city": "Rabat",
+    "hospital_group": "GHT-Atlantique",
+    "triages": 1,
+    "prioritaires": 0,
+    "taux_prioritaires": 0.0
+  },
+  {
+    "window": {
+      "start": "2026-12-13 18:55:00",
+      "end": "2026-12-13 19:05:00"
+    },
+    "facility_id": "F-023",
+    "city": "Marrakech",
+    "hospital_group": "GHT-Sud",
+    "triages": 2,
+    "prioritaires": 0,
+    "taux_prioritaires": 0.0
+  },
+  {
+    "window": {
+      "start": "2026-12-13 18:55:00",
+      "end": "2026-12-13 19:05:00"
+    },
+    "facility_id": "F-024",
+    "city": "Marrakech",
+    "hospital_group": "GHT-Sud",
+    "triages": 1,
+    "prioritaires": 0,
+    "taux_prioritaires": 0.0
+  },
+  {
+    "window": {
+      "start": "2026-12-13 18:55:00",
+      "end": "2026-12-13 19:05:00"
+    },
+    "facility_id": "F-025",
+    "city": "Marrakech",
+    "hospital_group": "GHT-Sud",
+    "triages": 2,
+    "prioritaires": 0,
+    "taux_prioritaires": 0.0
+  },
+  {
+    "window": {
+      "start": "2026-12-13 18:55:00",
+      "end": "2026-12-13 19:05:00"
+    },
+    "facility_id": "F-027",
+    "city": "Marrakech",
+    "hospital_group": "GHT-Sud",
+    "triages": 3,
+    "prioritaires": 0,
+    "taux_prioritaires": 0.0
+  },
+  {
+    "window": {
+      "start": "2026-12-13 18:55:00",
+      "end": "2026-12-13 19:05:00"
+    },
+    "facility_id": "F-028",
+    "city": "Marrakech",
+    "hospital_group": "GHT-Sud",
+    "triages": 1,
+    "prioritaires": 0,
+    "taux_prioritaires": 0.0
+  },
+  {
+    "window": {
+      "start": "2026-12-13 18:55:00",
+      "end": "2026-12-13 19:05:00"
+    },
+    "facility_id": "F-030",
+    "city": "Marrakech",
+    "hospital_group": "GHT-Sud",
+    "triages": 2,
+    "prioritaires": 0,
+    "taux_prioritaires": 0.0
+  },
+  {
+    "window": {
+      "start": "2026-12-13 18:55:00",
+      "end": "2026-12-13 19:05:00"
+    },
+    "facility_id": "F-031",
+    "city": "Tanger",
+    "hospital_group": "GHT-Nord",
+    "triages": 1,
+    "prioritaires": 0,
+    "taux_prioritaires": 0.0
+  },
+  {
+    "window": {
+      "start": "2026-12-13 18:55:00",
+      "end": "2026-12-13 19:05:00"
+    },
+    "facility_id": "F-034",
+    "city": "Tanger",
+    "hospital_group": "GHT-Nord",
+    "triages": 1,
+    "prioritaires": 1,
+    "taux_prioritaires": 1.0
+  },
+  {
+    "window": {
+      "start": "2026-12-13 18:55:00",
+      "end": "2026-12-13 19:05:00"
+    },
+    "facility_id": "F-040",
+    "city": "Tanger",
+    "hospital_group": "GHT-Nord",
+    "triages": 1,
+    "prioritaires": 0,
+    "taux_prioritaires": 0.0
+  },
+  {
+    "window": {
+      "start": "2026-12-13 19:00:00",
+      "end": "2026-12-13 19:10:00"
+    },
+    "facility_id": "F-007",
+    "city": "Casablanca",
+    "hospital_group": "GHT-Atlantique",
+    "triages": 1,
+    "prioritaires": 0,
+    "taux_prioritaires": 0.0
+  },
+  {
+    "window": {
+      "start": "2026-12-13 19:00:00",
+      "end": "2026-12-13 19:10:00"
+    },
+    "facility_id": "F-008",
+    "city": "Casablanca",
+    "hospital_group": "GHT-Atlantique",
+    "triages": 2,
+    "prioritaires": 0,
+    "taux_prioritaires": 0.0
+  },
+  {
+    "window": {
+      "start": "2026-12-13 19:00:00",
+      "end": "2026-12-13 19:10:00"
+    },
+    "facility_id": "F-011",
+    "city": "Rabat",
+    "hospital_group": "GHT-Atlantique",
+    "triages": 1,
+    "prioritaires": 0,
+    "taux_prioritaires": 0.0
+  },
+  {
+    "window": {
+      "start": "2026-12-13 19:00:00",
+      "end": "2026-12-13 19:10:00"
+    },
+    "facility_id": "F-012",
+    "city": "Rabat",
+    "hospital_group": "GHT-Atlantique",
+    "triages": 1,
+    "prioritaires": 1,
+    "taux_prioritaires": 1.0
+  },
+  {
+    "window": {
+      "start": "2026-12-13 19:00:00",
+      "end": "2026-12-13 19:10:00"
+    },
+    "facility_id": "F-013",
+    "city": "Rabat",
+    "hospital_group": "GHT-Atlantique",
+    "triages": 1,
+    "prioritaires": 1,
+    "taux_prioritaires": 1.0
+  },
+  {
+    "window": {
+      "start": "2026-12-13 19:00:00",
+      "end": "2026-12-13 19:10:00"
+    },
+    "facility_id": "F-014",
+    "city": "Rabat",
+    "hospital_group": "GHT-Atlantique",
+    "triages": 2,
+    "prioritaires": 1,
+    "taux_prioritaires": 0.5
+  },
+  {
+    "window": {
+      "start": "2026-12-13 19:00:00",
+      "end": "2026-12-13 19:10:00"
+    },
+    "facility_id": "F-015",
+    "city": "Rabat",
+    "hospital_group": "GHT-Atlantique",
+    "triages": 1,
+    "prioritaires": 0,
+    "taux_prioritaires": 0.0
+  },
+  {
+    "window": {
+      "start": "2026-12-13 19:00:00",
+      "end": "2026-12-13 19:10:00"
+    },
+    "facility_id": "F-016",
+    "city": "Rabat",
+    "hospital_group": "GHT-Atlantique",
+    "triages": 2,
+    "prioritaires": 1,
+    "taux_prioritaires": 0.5
+  },
+  {
+    "window": {
+      "start": "2026-12-13 19:00:00",
+      "end": "2026-12-13 19:10:00"
+    },
+    "facility_id": "F-018",
+    "city": "Rabat",
+    "hospital_group": "GHT-Atlantique",
+    "triages": 1,
+    "prioritaires": 0,
+    "taux_prioritaires": 0.0
+  },
+  {
+    "window": {
+      "start": "2026-12-13 19:00:00",
+      "end": "2026-12-13 19:10:00"
+    },
+    "facility_id": "F-020",
+    "city": "Rabat",
+    "hospital_group": "GHT-Atlantique",
+    "triages": 1,
+    "prioritaires": 0,
+    "taux_prioritaires": 0.0
+  },
+  {
+    "window": {
+      "start": "2026-12-13 19:00:00",
+      "end": "2026-12-13 19:10:00"
+    },
+    "facility_id": "F-025",
+    "city": "Marrakech",
+    "hospital_group": "GHT-Sud",
+    "triages": 1,
+    "prioritaires": 0,
+    "taux_prioritaires": 0.0
+  },
+  {
+    "window": {
+      "start": "2026-12-13 19:00:00",
+      "end": "2026-12-13 19:10:00"
+    },
+    "facility_id": "F-027",
+    "city": "Marrakech",
+    "hospital_group": "GHT-Sud",
+    "triages": 3,
+    "prioritaires": 0,
+    "taux_prioritaires": 0.0
+  },
+  {
+    "window": {
+      "start": "2026-12-13 19:00:00",
+      "end": "2026-12-13 19:10:00"
+    },
+    "facility_id": "F-030",
+    "city": "Marrakech",
+    "hospital_group": "GHT-Sud",
+    "triages": 3,
+    "prioritaires": 0,
+    "taux_prioritaires": 0.0
+  },
+  {
+    "window": {
+      "start": "2026-12-13 19:00:00",
+      "end": "2026-12-13 19:10:00"
+    },
+    "facility_id": "F-031",
+    "city": "Tanger",
+    "hospital_group": "GHT-Nord",
+    "triages": 1,
+    "prioritaires": 0,
+    "taux_prioritaires": 0.0
+  },
+  {
+    "window": {
+      "start": "2026-12-13 19:00:00",
+      "end": "2026-12-13 19:10:00"
+    },
+    "facility_id": "F-036",
+    "city": "Tanger",
+    "hospital_group": "GHT-Nord",
+    "triages": 1,
+    "prioritaires": 0,
+    "taux_prioritaires": 0.0
+  },
+  {
+    "window": {
+      "start": "2026-12-13 19:00:00",
+      "end": "2026-12-13 19:10:00"
+    },
+    "facility_id": "F-040",
+    "city": "Tanger",
+    "hospital_group": "GHT-Nord",
+    "triages": 1,
+    "prioritaires": 0,
+    "taux_prioritaires": 0.0
+  },
+  {
+    "window": {
+      "start": "2026-12-13 19:05:00",
+      "end": "2026-12-13 19:15:00"
+    },
+    "facility_id": "F-002",
+    "city": "Casablanca",
+    "hospital_group": "GHT-Atlantique",
+    "triages": 1,
+    "prioritaires": 0,
+    "taux_prioritaires": 0.0
+  },
+  {
+    "window": {
+      "start": "2026-12-13 19:05:00",
+      "end": "2026-12-13 19:15:00"
+    },
+    "facility_id": "F-005",
+    "city": "Casablanca",
+    "hospital_group": "GHT-Atlantique",
+    "triages": 1,
+    "prioritaires": 0,
+    "taux_prioritaires": 0.0
+  },
+  {
+    "window": {
+      "start": "2026-12-13 19:05:00",
+      "end": "2026-12-13 19:15:00"
+    },
+    "facility_id": "F-007",
+    "city": "Casablanca",
+    "hospital_group": "GHT-Atlantique",
+    "triages": 1,
+    "prioritaires": 0,
+    "taux_prioritaires": 0.0
+  },
+  {
+    "window": {
+      "start": "2026-12-13 19:05:00",
+      "end": "2026-12-13 19:15:00"
+    },
+    "facility_id": "F-009",
+    "city": "Casablanca",
+    "hospital_group": "GHT-Atlantique",
+    "triages": 1,
+    "prioritaires": 0,
+    "taux_prioritaires": 0.0
+  },
+  {
+    "window": {
+      "start": "2026-12-13 19:05:00",
+      "end": "2026-12-13 19:15:00"
+    },
+    "facility_id": "F-010",
+    "city": "Casablanca",
+    "hospital_group": "GHT-Atlantique",
+    "triages": 2,
+    "prioritaires": 1,
+    "taux_prioritaires": 0.5
+  },
+  {
+    "window": {
+      "start": "2026-12-13 19:05:00",
+      "end": "2026-12-13 19:15:00"
+    },
+    "facility_id": "F-011",
+    "city": "Rabat",
+    "hospital_group": "GHT-Atlantique",
+    "triages": 2,
+    "prioritaires": 0,
+    "taux_prioritaires": 0.0
+  },
+  {
+    "window": {
+      "start": "2026-12-13 19:05:00",
+      "end": "2026-12-13 19:15:00"
+    },
+    "facility_id": "F-012",
+    "city": "Rabat",
+    "hospital_group": "GHT-Atlantique",
+    "triages": 1,
+    "prioritaires": 1,
+    "taux_prioritaires": 1.0
+  },
+  {
+    "window": {
+      "start": "2026-12-13 19:05:00",
+      "end": "2026-12-13 19:15:00"
+    },
+    "facility_id": "F-014",
+    "city": "Rabat",
+    "hospital_group": "GHT-Atlantique",
+    "triages": 1,
+    "prioritaires": 0,
+    "taux_prioritaires": 0.0
+  },
+  {
+    "window": {
+      "start": "2026-12-13 19:05:00",
+      "end": "2026-12-13 19:15:00"
+    },
+    "facility_id": "F-015",
+    "city": "Rabat",
+    "hospital_group": "GHT-Atlantique",
+    "triages": 1,
+    "prioritaires": 0,
+    "taux_prioritaires": 0.0
+  },
+  {
+    "window": {
+      "start": "2026-12-13 19:05:00",
+      "end": "2026-12-13 19:15:00"
+    },
+    "facility_id": "F-016",
+    "city": "Rabat",
+    "hospital_group": "GHT-Atlantique",
+    "triages": 3,
+    "prioritaires": 1,
+    "taux_prioritaires": 0.3333333333333333
+  },
+  {
+    "window": {
+      "start": "2026-12-13 19:05:00",
+      "end": "2026-12-13 19:15:00"
+    },
+    "facility_id": "F-018",
+    "city": "Rabat",
+    "hospital_group": "GHT-Atlantique",
+    "triages": 1,
+    "prioritaires": 0,
+    "taux_prioritaires": 0.0
+  },
+  {
+    "window": {
+      "start": "2026-12-13 19:05:00",
+      "end": "2026-12-13 19:15:00"
+    },
+    "facility_id": "F-020",
+    "city": "Rabat",
+    "hospital_group": "GHT-Atlantique",
+    "triages": 1,
+    "prioritaires": 0,
+    "taux_prioritaires": 0.0
+  },
+  {
+    "window": {
+      "start": "2026-12-13 19:05:00",
+      "end": "2026-12-13 19:15:00"
+    },
+    "facility_id": "F-023",
+    "city": "Marrakech",
+    "hospital_group": "GHT-Sud",
+    "triages": 1,
+    "prioritaires": 1,
+    "taux_prioritaires": 1.0
+  },
+  {
+    "window": {
+      "start": "2026-12-13 19:05:00",
+      "end": "2026-12-13 19:15:00"
+    },
+    "facility_id": "F-025",
+    "city": "Marrakech",
+    "hospital_group": "GHT-Sud",
+    "triages": 1,
+    "prioritaires": 1,
+    "taux_prioritaires": 1.0
+  },
+  {
+    "window": {
+      "start": "2026-12-13 19:05:00",
+      "end": "2026-12-13 19:15:00"
+    },
+    "facility_id": "F-027",
+    "city": "Marrakech",
+    "hospital_group": "GHT-Sud",
+    "triages": 2,
+    "prioritaires": 1,
+    "taux_prioritaires": 0.5
+  },
+  {
+    "window": {
+      "start": "2026-12-13 19:05:00",
+      "end": "2026-12-13 19:15:00"
+    },
+    "facility_id": "F-030",
+    "city": "Marrakech",
+    "hospital_group": "GHT-Sud",
+    "triages": 1,
+    "prioritaires": 0,
+    "taux_prioritaires": 0.0
+  },
+  {
+    "window": {
+      "start": "2026-12-13 19:05:00",
+      "end": "2026-12-13 19:15:00"
+    },
+    "facility_id": "F-031",
+    "city": "Tanger",
+    "hospital_group": "GHT-Nord",
+    "triages": 1,
+    "prioritaires": 0,
+    "taux_prioritaires": 0.0
+  },
+  {
+    "window": {
+      "start": "2026-12-13 19:05:00",
+      "end": "2026-12-13 19:15:00"
+    },
+    "facility_id": "F-034",
+    "city": "Tanger",
+    "hospital_group": "GHT-Nord",
+    "triages": 1,
+    "prioritaires": 0,
+    "taux_prioritaires": 0.0
+  },
+  {
+    "window": {
+      "start": "2026-12-13 19:05:00",
+      "end": "2026-12-13 19:15:00"
+    },
+    "facility_id": "F-035",
+    "city": "Tanger",
+    "hospital_group": "GHT-Nord",
+    "triages": 2,
+    "prioritaires": 1,
+    "taux_prioritaires": 0.5
+  },
+  {
+    "window": {
+      "start": "2026-12-13 19:05:00",
+      "end": "2026-12-13 19:15:00"
+    },
+    "facility_id": "F-036",
+    "city": "Tanger",
+    "hospital_group": "GHT-Nord",
+    "triages": 2,
+    "prioritaires": 0,
+    "taux_prioritaires": 0.0
+  },
+  {
+    "window": {
+      "start": "2026-12-13 19:10:00",
+      "end": "2026-12-13 19:20:00"
+    },
+    "facility_id": "F-002",
+    "city": "Casablanca",
+    "hospital_group": "GHT-Atlantique",
+    "triages": 3,
+    "prioritaires": 1,
+    "taux_prioritaires": 0.3333333333333333
+  },
+  {
+    "window": {
+      "start": "2026-12-13 19:10:00",
+      "end": "2026-12-13 19:20:00"
+    },
+    "facility_id": "F-005",
+    "city": "Casablanca",
+    "hospital_group": "GHT-Atlantique",
+    "triages": 1,
+    "prioritaires": 0,
+    "taux_prioritaires": 0.0
+  },
+  {
+    "window": {
+      "start": "2026-12-13 19:10:00",
+      "end": "2026-12-13 19:20:00"
+    },
+    "facility_id": "F-009",
+    "city": "Casablanca",
+    "hospital_group": "GHT-Atlantique",
+    "triages": 1,
+    "prioritaires": 0,
+    "taux_prioritaires": 0.0
+  },
+  {
+    "window": {
+      "start": "2026-12-13 19:10:00",
+      "end": "2026-12-13 19:20:00"
+    },
+    "facility_id": "F-010",
+    "city": "Casablanca",
+    "hospital_group": "GHT-Atlantique",
+    "triages": 3,
+    "prioritaires": 1,
+    "taux_prioritaires": 0.3333333333333333
+  },
+  {
+    "window": {
+      "start": "2026-12-13 19:10:00",
+      "end": "2026-12-13 19:20:00"
+    },
+    "facility_id": "F-011",
+    "city": "Rabat",
+    "hospital_group": "GHT-Atlantique",
+    "triages": 1,
+    "prioritaires": 0,
+    "taux_prioritaires": 0.0
+  },
+  {
+    "window": {
+      "start": "2026-12-13 19:10:00",
+      "end": "2026-12-13 19:20:00"
+    },
+    "facility_id": "F-014",
+    "city": "Rabat",
+    "hospital_group": "GHT-Atlantique",
+    "triages": 1,
+    "prioritaires": 0,
+    "taux_prioritaires": 0.0
+  },
+  {
+    "window": {
+      "start": "2026-12-13 19:10:00",
+      "end": "2026-12-13 19:20:00"
+    },
+    "facility_id": "F-016",
+    "city": "Rabat",
+    "hospital_group": "GHT-Atlantique",
+    "triages": 2,
+    "prioritaires": 0,
+    "taux_prioritaires": 0.0
+  },
+  {
+    "window": {
+      "start": "2026-12-13 19:10:00",
+      "end": "2026-12-13 19:20:00"
+    },
+    "facility_id": "F-021",
+    "city": "Marrakech",
+    "hospital_group": "GHT-Sud",
+    "triages": 1,
+    "prioritaires": 0,
+    "taux_prioritaires": 0.0
+  },
+  {
+    "window": {
+      "start": "2026-12-13 19:10:00",
+      "end": "2026-12-13 19:20:00"
+    },
+    "facility_id": "F-022",
+    "city": "Marrakech",
+    "hospital_group": "GHT-Sud",
+    "triages": 2,
+    "prioritaires": 1,
+    "taux_prioritaires": 0.5
+  },
+  {
+    "window": {
+      "start": "2026-12-13 19:10:00",
+      "end": "2026-12-13 19:20:00"
+    },
+    "facility_id": "F-023",
+    "city": "Marrakech",
+    "hospital_group": "GHT-Sud",
+    "triages": 1,
+    "prioritaires": 1,
+    "taux_prioritaires": 1.0
+  },
+  {
+    "window": {
+      "start": "2026-12-13 19:10:00",
+      "end": "2026-12-13 19:20:00"
+    },
+    "facility_id": "F-025",
+    "city": "Marrakech",
+    "hospital_group": "GHT-Sud",
+    "triages": 1,
+    "prioritaires": 1,
+    "taux_prioritaires": 1.0
+  },
+  {
+    "window": {
+      "start": "2026-12-13 19:10:00",
+      "end": "2026-12-13 19:20:00"
+    },
+    "facility_id": "F-026",
+    "city": "Marrakech",
+    "hospital_group": "GHT-Sud",
+    "triages": 1,
+    "prioritaires": 1,
+    "taux_prioritaires": 1.0
+  },
+  {
+    "window": {
+      "start": "2026-12-13 19:10:00",
+      "end": "2026-12-13 19:20:00"
+    },
+    "facility_id": "F-027",
+    "city": "Marrakech",
+    "hospital_group": "GHT-Sud",
+    "triages": 2,
+    "prioritaires": 1,
+    "taux_prioritaires": 0.5
+  },
+  {
+    "window": {
+      "start": "2026-12-13 19:10:00",
+      "end": "2026-12-13 19:20:00"
+    },
+    "facility_id": "F-028",
+    "city": "Marrakech",
+    "hospital_group": "GHT-Sud",
+    "triages": 1,
+    "prioritaires": 0,
+    "taux_prioritaires": 0.0
+  },
+  {
+    "window": {
+      "start": "2026-12-13 19:10:00",
+      "end": "2026-12-13 19:20:00"
+    },
+    "facility_id": "F-031",
+    "city": "Tanger",
+    "hospital_group": "GHT-Nord",
+    "triages": 1,
+    "prioritaires": 0,
+    "taux_prioritaires": 0.0
+  },
+  {
+    "window": {
+      "start": "2026-12-13 19:10:00",
+      "end": "2026-12-13 19:20:00"
+    },
+    "facility_id": "F-034",
+    "city": "Tanger",
+    "hospital_group": "GHT-Nord",
+    "triages": 1,
+    "prioritaires": 0,
+    "taux_prioritaires": 0.0
+  },
+  {
+    "window": {
+      "start": "2026-12-13 19:10:00",
+      "end": "2026-12-13 19:20:00"
+    },
+    "facility_id": "F-035",
+    "city": "Tanger",
+    "hospital_group": "GHT-Nord",
+    "triages": 2,
+    "prioritaires": 1,
+    "taux_prioritaires": 0.5
+  },
+  {
+    "window": {
+      "start": "2026-12-13 19:10:00",
+      "end": "2026-12-13 19:20:00"
+    },
+    "facility_id": "F-036",
+    "city": "Tanger",
+    "hospital_group": "GHT-Nord",
+    "triages": 2,
+    "prioritaires": 0,
+    "taux_prioritaires": 0.0
+  },
+  {
+    "window": {
+      "start": "2026-12-13 19:10:00",
+      "end": "2026-12-13 19:20:00"
+    },
+    "facility_id": "F-038",
+    "city": "Tanger",
+    "hospital_group": "GHT-Nord",
+    "triages": 1,
+    "prioritaires": 0,
+    "taux_prioritaires": 0.0
+  },
+  {
+    "window": {
+      "start": "2026-12-13 19:15:00",
+      "end": "2026-12-13 19:25:00"
+    },
+    "facility_id": "F-002",
+    "city": "Casablanca",
+    "hospital_group": "GHT-Atlantique",
+    "triages": 2,
+    "prioritaires": 1,
+    "taux_prioritaires": 0.5
+  },
+  {
+    "window": {
+      "start": "2026-12-13 19:15:00",
+      "end": "2026-12-13 19:25:00"
+    },
+    "facility_id": "F-003",
+    "city": "Casablanca",
+    "hospital_group": "GHT-Atlantique",
+    "triages": 1,
+    "prioritaires": 0,
+    "taux_prioritaires": 0.0
+  },
+  {
+    "window": {
+      "start": "2026-12-13 19:15:00",
+      "end": "2026-12-13 19:25:00"
+    },
+    "facility_id": "F-006",
+    "city": "Casablanca",
+    "hospital_group": "GHT-Atlantique",
+    "triages": 2,
+    "prioritaires": 1,
+    "taux_prioritaires": 0.5
+  },
+  {
+    "window": {
+      "start": "2026-12-13 19:15:00",
+      "end": "2026-12-13 19:25:00"
+    },
+    "facility_id": "F-007",
+    "city": "Casablanca",
+    "hospital_group": "GHT-Atlantique",
+    "triages": 1,
+    "prioritaires": 0,
+    "taux_prioritaires": 0.0
+  },
+  {
+    "window": {
+      "start": "2026-12-13 19:15:00",
+      "end": "2026-12-13 19:25:00"
+    },
+    "facility_id": "F-009",
+    "city": "Casablanca",
+    "hospital_group": "GHT-Atlantique",
+    "triages": 1,
+    "prioritaires": 1,
+    "taux_prioritaires": 1.0
+  },
+  {
+    "window": {
+      "start": "2026-12-13 19:15:00",
+      "end": "2026-12-13 19:25:00"
+    },
+    "facility_id": "F-010",
+    "city": "Casablanca",
+    "hospital_group": "GHT-Atlantique",
+    "triages": 1,
+    "prioritaires": 0,
+    "taux_prioritaires": 0.0
+  },
+  {
+    "window": {
+      "start": "2026-12-13 19:15:00",
+      "end": "2026-12-13 19:25:00"
+    },
+    "facility_id": "F-011",
+    "city": "Rabat",
+    "hospital_group": "GHT-Atlantique",
+    "triages": 1,
+    "prioritaires": 0,
+    "taux_prioritaires": 0.0
+  },
+  {
+    "window": {
+      "start": "2026-12-13 19:15:00",
+      "end": "2026-12-13 19:25:00"
+    },
+    "facility_id": "F-014",
+    "city": "Rabat",
+    "hospital_group": "GHT-Atlantique",
+    "triages": 1,
+    "prioritaires": 0,
+    "taux_prioritaires": 0.0
+  },
+  {
+    "window": {
+      "start": "2026-12-13 19:15:00",
+      "end": "2026-12-13 19:25:00"
+    },
+    "facility_id": "F-021",
+    "city": "Marrakech",
+    "hospital_group": "GHT-Sud",
+    "triages": 1,
+    "prioritaires": 0,
+    "taux_prioritaires": 0.0
+  },
+  {
+    "window": {
+      "start": "2026-12-13 19:15:00",
+      "end": "2026-12-13 19:25:00"
+    },
+    "facility_id": "F-022",
+    "city": "Marrakech",
+    "hospital_group": "GHT-Sud",
+    "triages": 2,
+    "prioritaires": 1,
+    "taux_prioritaires": 0.5
+  },
+  {
+    "window": {
+      "start": "2026-12-13 19:15:00",
+      "end": "2026-12-13 19:25:00"
+    },
+    "facility_id": "F-025",
+    "city": "Marrakech",
+    "hospital_group": "GHT-Sud",
+    "triages": 1,
+    "prioritaires": 0,
+    "taux_prioritaires": 0.0
+  },
+  {
+    "window": {
+      "start": "2026-12-13 19:15:00",
+      "end": "2026-12-13 19:25:00"
+    },
+    "facility_id": "F-026",
+    "city": "Marrakech",
+    "hospital_group": "GHT-Sud",
+    "triages": 1,
+    "prioritaires": 1,
+    "taux_prioritaires": 1.0
+  },
+  {
+    "window": {
+      "start": "2026-12-13 19:15:00",
+      "end": "2026-12-13 19:25:00"
+    },
+    "facility_id": "F-027",
+    "city": "Marrakech",
+    "hospital_group": "GHT-Sud",
+    "triages": 1,
+    "prioritaires": 0,
+    "taux_prioritaires": 0.0
+  },
+  {
+    "window": {
+      "start": "2026-12-13 19:15:00",
+      "end": "2026-12-13 19:25:00"
+    },
+    "facility_id": "F-028",
+    "city": "Marrakech",
+    "hospital_group": "GHT-Sud",
+    "triages": 1,
+    "prioritaires": 0,
+    "taux_prioritaires": 0.0
+  },
+  {
+    "window": {
+      "start": "2026-12-13 19:15:00",
+      "end": "2026-12-13 19:25:00"
+    },
+    "facility_id": "F-032",
+    "city": "Tanger",
+    "hospital_group": "GHT-Nord",
+    "triages": 1,
+    "prioritaires": 0,
+    "taux_prioritaires": 0.0
+  },
+  {
+    "window": {
+      "start": "2026-12-13 19:15:00",
+      "end": "2026-12-13 19:25:00"
+    },
+    "facility_id": "F-034",
+    "city": "Tanger",
+    "hospital_group": "GHT-Nord",
+    "triages": 1,
+    "prioritaires": 0,
+    "taux_prioritaires": 0.0
+  },
+  {
+    "window": {
+      "start": "2026-12-13 19:15:00",
+      "end": "2026-12-13 19:25:00"
+    },
+    "facility_id": "F-036",
+    "city": "Tanger",
+    "hospital_group": "GHT-Nord",
+    "triages": 2,
+    "prioritaires": 0,
+    "taux_prioritaires": 0.0
+  },
+  {
+    "window": {
+      "start": "2026-12-13 19:15:00",
+      "end": "2026-12-13 19:25:00"
+    },
+    "facility_id": "F-037",
+    "city": "Tanger",
+    "hospital_group": "GHT-Nord",
+    "triages": 1,
+    "prioritaires": 0,
+    "taux_prioritaires": 0.0
+  },
+  {
+    "window": {
+      "start": "2026-12-13 19:15:00",
+      "end": "2026-12-13 19:25:00"
+    },
+    "facility_id": "F-038",
+    "city": "Tanger",
+    "hospital_group": "GHT-Nord",
+    "triages": 1,
+    "prioritaires": 0,
+    "taux_prioritaires": 0.0
+  },
+  {
+    "window": {
+      "start": "2026-12-13 19:15:00",
+      "end": "2026-12-13 19:25:00"
+    },
+    "facility_id": "F-040",
+    "city": "Tanger",
+    "hospital_group": "GHT-Nord",
+    "triages": 1,
+    "prioritaires": 0,
+    "taux_prioritaires": 0.0
+  },
+  {
+    "window": {
+      "start": "2026-12-13 19:20:00",
+      "end": "2026-12-13 19:30:00"
+    },
+    "facility_id": "F-003",
+    "city": "Casablanca",
+    "hospital_group": "GHT-Atlantique",
+    "triages": 1,
+    "prioritaires": 0,
+    "taux_prioritaires": 0.0
+  },
+  {
+    "window": {
+      "start": "2026-12-13 19:20:00",
+      "end": "2026-12-13 19:30:00"
+    },
+    "facility_id": "F-004",
+    "city": "Casablanca",
+    "hospital_group": "GHT-Atlantique",
+    "triages": 1,
+    "prioritaires": 1,
+    "taux_prioritaires": 1.0
+  },
+  {
+    "window": {
+      "start": "2026-12-13 19:20:00",
+      "end": "2026-12-13 19:30:00"
+    },
+    "facility_id": "F-005",
+    "city": "Casablanca",
+    "hospital_group": "GHT-Atlantique",
+    "triages": 1,
+    "prioritaires": 0,
+    "taux_prioritaires": 0.0
+  },
+  {
+    "window": {
+      "start": "2026-12-13 19:20:00",
+      "end": "2026-12-13 19:30:00"
+    },
+    "facility_id": "F-006",
+    "city": "Casablanca",
+    "hospital_group": "GHT-Atlantique",
+    "triages": 3,
+    "prioritaires": 1,
+    "taux_prioritaires": 0.3333333333333333
+  },
+  {
+    "window": {
+      "start": "2026-12-13 19:20:00",
+      "end": "2026-12-13 19:30:00"
+    },
+    "facility_id": "F-007",
+    "city": "Casablanca",
+    "hospital_group": "GHT-Atlantique",
+    "triages": 1,
+    "prioritaires": 0,
+    "taux_prioritaires": 0.0
+  },
+  {
+    "window": {
+      "start": "2026-12-13 19:20:00",
+      "end": "2026-12-13 19:30:00"
+    },
+    "facility_id": "F-009",
+    "city": "Casablanca",
+    "hospital_group": "GHT-Atlantique",
+    "triages": 1,
+    "prioritaires": 1,
+    "taux_prioritaires": 1.0
+  },
+  {
+    "window": {
+      "start": "2026-12-13 19:20:00",
+      "end": "2026-12-13 19:30:00"
+    },
+    "facility_id": "F-010",
+    "city": "Casablanca",
+    "hospital_group": "GHT-Atlantique",
+    "triages": 1,
+    "prioritaires": 0,
+    "taux_prioritaires": 0.0
+  },
+  {
+    "window": {
+      "start": "2026-12-13 19:20:00",
+      "end": "2026-12-13 19:30:00"
+    },
+    "facility_id": "F-011",
+    "city": "Rabat",
+    "hospital_group": "GHT-Atlantique",
+    "triages": 1,
+    "prioritaires": 0,
+    "taux_prioritaires": 0.0
+  },
+  {
+    "window": {
+      "start": "2026-12-13 19:20:00",
+      "end": "2026-12-13 19:30:00"
+    },
+    "facility_id": "F-017",
+    "city": "Rabat",
+    "hospital_group": "GHT-Atlantique",
+    "triages": 1,
+    "prioritaires": 0,
+    "taux_prioritaires": 0.0
+  },
+  {
+    "window": {
+      "start": "2026-12-13 19:20:00",
+      "end": "2026-12-13 19:30:00"
+    },
+    "facility_id": "F-021",
+    "city": "Marrakech",
+    "hospital_group": "GHT-Sud",
+    "triages": 1,
+    "prioritaires": 0,
+    "taux_prioritaires": 0.0
+  },
+  {
+    "window": {
+      "start": "2026-12-13 19:20:00",
+      "end": "2026-12-13 19:30:00"
+    },
+    "facility_id": "F-025",
+    "city": "Marrakech",
+    "hospital_group": "GHT-Sud",
+    "triages": 1,
+    "prioritaires": 0,
+    "taux_prioritaires": 0.0
+  },
+  {
+    "window": {
+      "start": "2026-12-13 19:20:00",
+      "end": "2026-12-13 19:30:00"
+    },
+    "facility_id": "F-026",
+    "city": "Marrakech",
+    "hospital_group": "GHT-Sud",
+    "triages": 1,
+    "prioritaires": 0,
+    "taux_prioritaires": 0.0
+  },
+  {
+    "window": {
+      "start": "2026-12-13 19:20:00",
+      "end": "2026-12-13 19:30:00"
+    },
+    "facility_id": "F-031",
+    "city": "Tanger",
+    "hospital_group": "GHT-Nord",
+    "triages": 1,
+    "prioritaires": 0,
+    "taux_prioritaires": 0.0
+  },
+  {
+    "window": {
+      "start": "2026-12-13 19:20:00",
+      "end": "2026-12-13 19:30:00"
+    },
+    "facility_id": "F-032",
+    "city": "Tanger",
+    "hospital_group": "GHT-Nord",
+    "triages": 1,
+    "prioritaires": 0,
+    "taux_prioritaires": 0.0
+  },
+  {
+    "window": {
+      "start": "2026-12-13 19:20:00",
+      "end": "2026-12-13 19:30:00"
+    },
+    "facility_id": "F-034",
+    "city": "Tanger",
+    "hospital_group": "GHT-Nord",
+    "triages": 2,
+    "prioritaires": 0,
+    "taux_prioritaires": 0.0
+  },
+  {
+    "window": {
+      "start": "2026-12-13 19:20:00",
+      "end": "2026-12-13 19:30:00"
+    },
+    "facility_id": "F-035",
+    "city": "Tanger",
+    "hospital_group": "GHT-Nord",
+    "triages": 1,
+    "prioritaires": 0,
+    "taux_prioritaires": 0.0
+  },
+  {
+    "window": {
+      "start": "2026-12-13 19:20:00",
+      "end": "2026-12-13 19:30:00"
+    },
+    "facility_id": "F-036",
+    "city": "Tanger",
+    "hospital_group": "GHT-Nord",
+    "triages": 1,
+    "prioritaires": 0,
+    "taux_prioritaires": 0.0
+  },
+  {
+    "window": {
+      "start": "2026-12-13 19:20:00",
+      "end": "2026-12-13 19:30:00"
+    },
+    "facility_id": "F-037",
+    "city": "Tanger",
+    "hospital_group": "GHT-Nord",
+    "triages": 1,
+    "prioritaires": 0,
+    "taux_prioritaires": 0.0
+  },
+  {
+    "window": {
+      "start": "2026-12-13 19:20:00",
+      "end": "2026-12-13 19:30:00"
+    },
+    "facility_id": "F-038",
+    "city": "Tanger",
+    "hospital_group": "GHT-Nord",
+    "triages": 1,
+    "prioritaires": 0,
+    "taux_prioritaires": 0.0
+  },
+  {
+    "window": {
+      "start": "2026-12-13 19:20:00",
+      "end": "2026-12-13 19:30:00"
+    },
+    "facility_id": "F-040",
+    "city": "Tanger",
+    "hospital_group": "GHT-Nord",
+    "triages": 1,
+    "prioritaires": 0,
+    "taux_prioritaires": 0.0
+  },
+  {
+    "window": {
+      "start": "2026-12-13 19:25:00",
+      "end": "2026-12-13 19:35:00"
+    },
+    "facility_id": "F-002",
+    "city": "Casablanca",
+    "hospital_group": "GHT-Atlantique",
+    "triages": 1,
+    "prioritaires": 0,
+    "taux_prioritaires": 0.0
+  },
+  {
+    "window": {
+      "start": "2026-12-13 19:25:00",
+      "end": "2026-12-13 19:35:00"
+    },
+    "facility_id": "F-004",
+    "city": "Casablanca",
+    "hospital_group": "GHT-Atlantique",
+    "triages": 1,
+    "prioritaires": 1,
+    "taux_prioritaires": 1.0
+  },
+  {
+    "window": {
+      "start": "2026-12-13 19:25:00",
+      "end": "2026-12-13 19:35:00"
+    },
+    "facility_id": "F-005",
+    "city": "Casablanca",
+    "hospital_group": "GHT-Atlantique",
+    "triages": 1,
+    "prioritaires": 0,
+    "taux_prioritaires": 0.0
+  },
+  {
+    "window": {
+      "start": "2026-12-13 19:25:00",
+      "end": "2026-12-13 19:35:00"
+    },
+    "facility_id": "F-006",
+    "city": "Casablanca",
+    "hospital_group": "GHT-Atlantique",
+    "triages": 1,
+    "prioritaires": 0,
+    "taux_prioritaires": 0.0
+  },
+  {
+    "window": {
+      "start": "2026-12-13 19:25:00",
+      "end": "2026-12-13 19:35:00"
+    },
+    "facility_id": "F-010",
+    "city": "Casablanca",
+    "hospital_group": "GHT-Atlantique",
+    "triages": 1,
+    "prioritaires": 0,
+    "taux_prioritaires": 0.0
+  },
+  {
+    "window": {
+      "start": "2026-12-13 19:25:00",
+      "end": "2026-12-13 19:35:00"
+    },
+    "facility_id": "F-012",
+    "city": "Rabat",
+    "hospital_group": "GHT-Atlantique",
+    "triages": 1,
+    "prioritaires": 0,
+    "taux_prioritaires": 0.0
+  },
+  {
+    "window": {
+      "start": "2026-12-13 19:25:00",
+      "end": "2026-12-13 19:35:00"
+    },
+    "facility_id": "F-013",
+    "city": "Rabat",
+    "hospital_group": "GHT-Atlantique",
+    "triages": 1,
+    "prioritaires": 0,
+    "taux_prioritaires": 0.0
+  },
+  {
+    "window": {
+      "start": "2026-12-13 19:25:00",
+      "end": "2026-12-13 19:35:00"
+    },
+    "facility_id": "F-017",
+    "city": "Rabat",
+    "hospital_group": "GHT-Atlantique",
+    "triages": 1,
+    "prioritaires": 0,
+    "taux_prioritaires": 0.0
+  },
+  {
+    "window": {
+      "start": "2026-12-13 19:25:00",
+      "end": "2026-12-13 19:35:00"
+    },
+    "facility_id": "F-021",
+    "city": "Marrakech",
+    "hospital_group": "GHT-Sud",
+    "triages": 2,
+    "prioritaires": 1,
+    "taux_prioritaires": 0.5
+  },
+  {
+    "window": {
+      "start": "2026-12-13 19:25:00",
+      "end": "2026-12-13 19:35:00"
+    },
+    "facility_id": "F-023",
+    "city": "Marrakech",
+    "hospital_group": "GHT-Sud",
+    "triages": 1,
+    "prioritaires": 0,
+    "taux_prioritaires": 0.0
+  },
+  {
+    "window": {
+      "start": "2026-12-13 19:25:00",
+      "end": "2026-12-13 19:35:00"
+    },
+    "facility_id": "F-025",
+    "city": "Marrakech",
+    "hospital_group": "GHT-Sud",
+    "triages": 1,
+    "prioritaires": 1,
+    "taux_prioritaires": 1.0
+  },
+  {
+    "window": {
+      "start": "2026-12-13 19:25:00",
+      "end": "2026-12-13 19:35:00"
+    },
+    "facility_id": "F-026",
+    "city": "Marrakech",
+    "hospital_group": "GHT-Sud",
+    "triages": 1,
+    "prioritaires": 0,
+    "taux_prioritaires": 0.0
+  },
+  {
+    "window": {
+      "start": "2026-12-13 19:25:00",
+      "end": "2026-12-13 19:35:00"
+    },
+    "facility_id": "F-029",
+    "city": "Marrakech",
+    "hospital_group": "GHT-Sud",
+    "triages": 1,
+    "prioritaires": 0,
+    "taux_prioritaires": 0.0
+  },
+  {
+    "window": {
+      "start": "2026-12-13 19:25:00",
+      "end": "2026-12-13 19:35:00"
+    },
+    "facility_id": "F-030",
+    "city": "Marrakech",
+    "hospital_group": "GHT-Sud",
+    "triages": 2,
+    "prioritaires": 0,
+    "taux_prioritaires": 0.0
+  },
+  {
+    "window": {
+      "start": "2026-12-13 19:25:00",
+      "end": "2026-12-13 19:35:00"
+    },
+    "facility_id": "F-031",
+    "city": "Tanger",
+    "hospital_group": "GHT-Nord",
+    "triages": 2,
+    "prioritaires": 0,
+    "taux_prioritaires": 0.0
+  },
+  {
+    "window": {
+      "start": "2026-12-13 19:25:00",
+      "end": "2026-12-13 19:35:00"
+    },
+    "facility_id": "F-034",
+    "city": "Tanger",
+    "hospital_group": "GHT-Nord",
+    "triages": 1,
+    "prioritaires": 0,
+    "taux_prioritaires": 0.0
+  },
+  {
+    "window": {
+      "start": "2026-12-13 19:25:00",
+      "end": "2026-12-13 19:35:00"
+    },
+    "facility_id": "F-035",
+    "city": "Tanger",
+    "hospital_group": "GHT-Nord",
+    "triages": 1,
+    "prioritaires": 0,
+    "taux_prioritaires": 0.0
+  },
+  {
+    "window": {
+      "start": "2026-12-13 19:25:00",
+      "end": "2026-12-13 19:35:00"
+    },
+    "facility_id": "F-036",
+    "city": "Tanger",
+    "hospital_group": "GHT-Nord",
+    "triages": 1,
+    "prioritaires": 0,
+    "taux_prioritaires": 0.0
+  },
+  {
+    "window": {
+      "start": "2026-12-13 19:25:00",
+      "end": "2026-12-13 19:35:00"
+    },
+    "facility_id": "F-038",
+    "city": "Tanger",
+    "hospital_group": "GHT-Nord",
+    "triages": 1,
+    "prioritaires": 0,
+    "taux_prioritaires": 0.0
+  },
+  {
+    "window": {
+      "start": "2026-12-13 19:25:00",
+      "end": "2026-12-13 19:35:00"
+    },
+    "facility_id": "F-039",
+    "city": "Tanger",
+    "hospital_group": "GHT-Nord",
+    "triages": 1,
+    "prioritaires": 0,
+    "taux_prioritaires": 0.0
+  },
+  {
+    "window": {
+      "start": "2026-12-13 19:25:00",
+      "end": "2026-12-13 19:35:00"
+    },
+    "facility_id": "F-040",
+    "city": "Tanger",
+    "hospital_group": "GHT-Nord",
+    "triages": 1,
+    "prioritaires": 0,
+    "taux_prioritaires": 0.0
+  },
+  {
+    "window": {
+      "start": "2026-12-13 19:30:00",
+      "end": "2026-12-13 19:40:00"
+    },
+    "facility_id": "F-002",
+    "city": "Casablanca",
+    "hospital_group": "GHT-Atlantique",
+    "triages": 1,
+    "prioritaires": 0,
+    "taux_prioritaires": 0.0
+  },
+  {
+    "window": {
+      "start": "2026-12-13 19:30:00",
+      "end": "2026-12-13 19:40:00"
+    },
+    "facility_id": "F-004",
+    "city": "Casablanca",
+    "hospital_group": "GHT-Atlantique",
+    "triages": 1,
+    "prioritaires": 0,
+    "taux_prioritaires": 0.0
+  },
+  {
+    "window": {
+      "start": "2026-12-13 19:30:00",
+      "end": "2026-12-13 19:40:00"
+    },
+    "facility_id": "F-008",
+    "city": "Casablanca",
+    "hospital_group": "GHT-Atlantique",
+    "triages": 1,
+    "prioritaires": 0,
+    "taux_prioritaires": 0.0
+  },
+  {
+    "window": {
+      "start": "2026-12-13 19:30:00",
+      "end": "2026-12-13 19:40:00"
+    },
+    "facility_id": "F-010",
+    "city": "Casablanca",
+    "hospital_group": "GHT-Atlantique",
+    "triages": 1,
+    "prioritaires": 0,
+    "taux_prioritaires": 0.0
+  },
+  {
+    "window": {
+      "start": "2026-12-13 19:30:00",
+      "end": "2026-12-13 19:40:00"
+    },
+    "facility_id": "F-011",
+    "city": "Rabat",
+    "hospital_group": "GHT-Atlantique",
+    "triages": 1,
+    "prioritaires": 0,
+    "taux_prioritaires": 0.0
+  },
+  {
+    "window": {
+      "start": "2026-12-13 19:30:00",
+      "end": "2026-12-13 19:40:00"
+    },
+    "facility_id": "F-012",
+    "city": "Rabat",
+    "hospital_group": "GHT-Atlantique",
+    "triages": 2,
+    "prioritaires": 0,
+    "taux_prioritaires": 0.0
+  },
+  {
+    "window": {
+      "start": "2026-12-13 19:30:00",
+      "end": "2026-12-13 19:40:00"
+    },
+    "facility_id": "F-013",
+    "city": "Rabat",
+    "hospital_group": "GHT-Atlantique",
+    "triages": 1,
+    "prioritaires": 0,
+    "taux_prioritaires": 0.0
+  },
+  {
+    "window": {
+      "start": "2026-12-13 19:30:00",
+      "end": "2026-12-13 19:40:00"
+    },
+    "facility_id": "F-014",
+    "city": "Rabat",
+    "hospital_group": "GHT-Atlantique",
+    "triages": 1,
+    "prioritaires": 0,
+    "taux_prioritaires": 0.0
+  },
+  {
+    "window": {
+      "start": "2026-12-13 19:30:00",
+      "end": "2026-12-13 19:40:00"
+    },
+    "facility_id": "F-018",
+    "city": "Rabat",
+    "hospital_group": "GHT-Atlantique",
+    "triages": 2,
+    "prioritaires": 2,
+    "taux_prioritaires": 1.0
+  },
+  {
+    "window": {
+      "start": "2026-12-13 19:30:00",
+      "end": "2026-12-13 19:40:00"
+    },
+    "facility_id": "F-021",
+    "city": "Marrakech",
+    "hospital_group": "GHT-Sud",
+    "triages": 1,
+    "prioritaires": 1,
+    "taux_prioritaires": 1.0
+  },
+  {
+    "window": {
+      "start": "2026-12-13 19:30:00",
+      "end": "2026-12-13 19:40:00"
+    },
+    "facility_id": "F-023",
+    "city": "Marrakech",
+    "hospital_group": "GHT-Sud",
+    "triages": 1,
+    "prioritaires": 0,
+    "taux_prioritaires": 0.0
+  },
+  {
+    "window": {
+      "start": "2026-12-13 19:30:00",
+      "end": "2026-12-13 19:40:00"
+    },
+    "facility_id": "F-025",
+    "city": "Marrakech",
+    "hospital_group": "GHT-Sud",
+    "triages": 1,
+    "prioritaires": 1,
+    "taux_prioritaires": 1.0
+  },
+  {
+    "window": {
+      "start": "2026-12-13 19:30:00",
+      "end": "2026-12-13 19:40:00"
+    },
+    "facility_id": "F-027",
+    "city": "Marrakech",
+    "hospital_group": "GHT-Sud",
+    "triages": 1,
+    "prioritaires": 0,
+    "taux_prioritaires": 0.0
+  },
+  {
+    "window": {
+      "start": "2026-12-13 19:30:00",
+      "end": "2026-12-13 19:40:00"
+    },
+    "facility_id": "F-029",
+    "city": "Marrakech",
+    "hospital_group": "GHT-Sud",
+    "triages": 1,
+    "prioritaires": 0,
+    "taux_prioritaires": 0.0
+  },
+  {
+    "window": {
+      "start": "2026-12-13 19:30:00",
+      "end": "2026-12-13 19:40:00"
+    },
+    "facility_id": "F-030",
+    "city": "Marrakech",
+    "hospital_group": "GHT-Sud",
+    "triages": 2,
+    "prioritaires": 0,
+    "taux_prioritaires": 0.0
+  },
+  {
+    "window": {
+      "start": "2026-12-13 19:30:00",
+      "end": "2026-12-13 19:40:00"
+    },
+    "facility_id": "F-031",
+    "city": "Tanger",
+    "hospital_group": "GHT-Nord",
+    "triages": 2,
+    "prioritaires": 1,
+    "taux_prioritaires": 0.5
+  },
+  {
+    "window": {
+      "start": "2026-12-13 19:30:00",
+      "end": "2026-12-13 19:40:00"
+    },
+    "facility_id": "F-033",
+    "city": "Tanger",
+    "hospital_group": "GHT-Nord",
+    "triages": 1,
+    "prioritaires": 0,
+    "taux_prioritaires": 0.0
+  },
+  {
+    "window": {
+      "start": "2026-12-13 19:30:00",
+      "end": "2026-12-13 19:40:00"
+    },
+    "facility_id": "F-035",
+    "city": "Tanger",
+    "hospital_group": "GHT-Nord",
+    "triages": 1,
+    "prioritaires": 0,
+    "taux_prioritaires": 0.0
+  },
+  {
+    "window": {
+      "start": "2026-12-13 19:30:00",
+      "end": "2026-12-13 19:40:00"
+    },
+    "facility_id": "F-036",
+    "city": "Tanger",
+    "hospital_group": "GHT-Nord",
+    "triages": 2,
+    "prioritaires": 0,
+    "taux_prioritaires": 0.0
+  },
+  {
+    "window": {
+      "start": "2026-12-13 19:30:00",
+      "end": "2026-12-13 19:40:00"
+    },
+    "facility_id": "F-037",
+    "city": "Tanger",
+    "hospital_group": "GHT-Nord",
+    "triages": 1,
+    "prioritaires": 1,
+    "taux_prioritaires": 1.0
+  },
+  {
+    "window": {
+      "start": "2026-12-13 19:30:00",
+      "end": "2026-12-13 19:40:00"
+    },
+    "facility_id": "F-039",
+    "city": "Tanger",
+    "hospital_group": "GHT-Nord",
+    "triages": 1,
+    "prioritaires": 0,
+    "taux_prioritaires": 0.0
+  },
+  {
+    "window": {
+      "start": "2026-12-13 19:30:00",
+      "end": "2026-12-13 19:40:00"
+    },
+    "facility_id": "F-040",
+    "city": "Tanger",
+    "hospital_group": "GHT-Nord",
+    "triages": 1,
+    "prioritaires": 0,
+    "taux_prioritaires": 0.0
+  },
+  {
+    "window": {
+      "start": "2026-12-13 19:35:00",
+      "end": "2026-12-13 19:45:00"
+    },
+    "facility_id": "F-004",
+    "city": "Casablanca",
+    "hospital_group": "GHT-Atlantique",
+    "triages": 2,
+    "prioritaires": 0,
+    "taux_prioritaires": 0.0
+  },
+  {
+    "window": {
+      "start": "2026-12-13 19:35:00",
+      "end": "2026-12-13 19:45:00"
+    },
+    "facility_id": "F-008",
+    "city": "Casablanca",
+    "hospital_group": "GHT-Atlantique",
+    "triages": 1,
+    "prioritaires": 0,
+    "taux_prioritaires": 0.0
+  },
+  {
+    "window": {
+      "start": "2026-12-13 19:35:00",
+      "end": "2026-12-13 19:45:00"
+    },
+    "facility_id": "F-010",
+    "city": "Casablanca",
+    "hospital_group": "GHT-Atlantique",
+    "triages": 1,
+    "prioritaires": 0,
+    "taux_prioritaires": 0.0
+  },
+  {
+    "window": {
+      "start": "2026-12-13 19:35:00",
+      "end": "2026-12-13 19:45:00"
+    },
+    "facility_id": "F-011",
+    "city": "Rabat",
+    "hospital_group": "GHT-Atlantique",
+    "triages": 1,
+    "prioritaires": 0,
+    "taux_prioritaires": 0.0
+  },
+  {
+    "window": {
+      "start": "2026-12-13 19:35:00",
+      "end": "2026-12-13 19:45:00"
+    },
+    "facility_id": "F-012",
+    "city": "Rabat",
+    "hospital_group": "GHT-Atlantique",
+    "triages": 1,
+    "prioritaires": 0,
+    "taux_prioritaires": 0.0
+  },
+  {
+    "window": {
+      "start": "2026-12-13 19:35:00",
+      "end": "2026-12-13 19:45:00"
+    },
+    "facility_id": "F-014",
+    "city": "Rabat",
+    "hospital_group": "GHT-Atlantique",
+    "triages": 1,
+    "prioritaires": 0,
+    "taux_prioritaires": 0.0
+  },
+  {
+    "window": {
+      "start": "2026-12-13 19:35:00",
+      "end": "2026-12-13 19:45:00"
+    },
+    "facility_id": "F-018",
+    "city": "Rabat",
+    "hospital_group": "GHT-Atlantique",
+    "triages": 3,
+    "prioritaires": 2,
+    "taux_prioritaires": 0.6666666666666666
+  },
+  {
+    "window": {
+      "start": "2026-12-13 19:35:00",
+      "end": "2026-12-13 19:45:00"
+    },
+    "facility_id": "F-021",
+    "city": "Marrakech",
+    "hospital_group": "GHT-Sud",
+    "triages": 1,
+    "prioritaires": 0,
+    "taux_prioritaires": 0.0
+  },
+  {
+    "window": {
+      "start": "2026-12-13 19:35:00",
+      "end": "2026-12-13 19:45:00"
+    },
+    "facility_id": "F-027",
+    "city": "Marrakech",
+    "hospital_group": "GHT-Sud",
+    "triages": 1,
+    "prioritaires": 0,
+    "taux_prioritaires": 0.0
+  },
+  {
+    "window": {
+      "start": "2026-12-13 19:35:00",
+      "end": "2026-12-13 19:45:00"
+    },
+    "facility_id": "F-031",
+    "city": "Tanger",
+    "hospital_group": "GHT-Nord",
+    "triages": 2,
+    "prioritaires": 1,
+    "taux_prioritaires": 0.5
+  },
+  {
+    "window": {
+      "start": "2026-12-13 19:35:00",
+      "end": "2026-12-13 19:45:00"
+    },
+    "facility_id": "F-032",
+    "city": "Tanger",
+    "hospital_group": "GHT-Nord",
+    "triages": 1,
+    "prioritaires": 1,
+    "taux_prioritaires": 1.0
+  },
+  {
+    "window": {
+      "start": "2026-12-13 19:35:00",
+      "end": "2026-12-13 19:45:00"
+    },
+    "facility_id": "F-033",
+    "city": "Tanger",
+    "hospital_group": "GHT-Nord",
+    "triages": 1,
+    "prioritaires": 0,
+    "taux_prioritaires": 0.0
+  },
+  {
+    "window": {
+      "start": "2026-12-13 19:35:00",
+      "end": "2026-12-13 19:45:00"
+    },
+    "facility_id": "F-034",
+    "city": "Tanger",
+    "hospital_group": "GHT-Nord",
+    "triages": 2,
+    "prioritaires": 1,
+    "taux_prioritaires": 0.5
+  }
+]

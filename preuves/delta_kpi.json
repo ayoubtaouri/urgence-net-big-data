@@ -1,0 +1,2402 @@
+[
+  {
+    "window": {
+      "start": "2026-12-13 18:40:00",
+      "end": "2026-12-13 18:50:00"
+    },
+    "facility_id": "F-004",
+    "city": "Casablanca",
+    "hospital_group": "GHT-Atlantique",
+    "passages": 1,
+    "attente_moyenne": null,
+    "prises_en_charge": 0
+  },
+  {
+    "window": {
+      "start": "2026-12-13 18:40:00",
+      "end": "2026-12-13 18:50:00"
+    },
+    "facility_id": "F-008",
+    "city": "Casablanca",
+    "hospital_group": "GHT-Atlantique",
+    "passages": 1,
+    "attente_moyenne": null,
+    "prises_en_charge": 0
+  },
+  {
+    "window": {
+      "start": "2026-12-13 18:40:00",
+      "end": "2026-12-13 18:50:00"
+    },
+    "facility_id": "F-017",
+    "city": "Rabat",
+    "hospital_group": "GHT-Atlantique",
+    "passages": 1,
+    "attente_moyenne": null,
+    "prises_en_charge": 0
+  },
+  {
+    "window": {
+      "start": "2026-12-13 18:40:00",
+      "end": "2026-12-13 18:50:00"
+    },
+    "facility_id": "F-024",
+    "city": "Marrakech",
+    "hospital_group": "GHT-Sud",
+    "passages": 1,
+    "attente_moyenne": null,
+    "prises_en_charge": 0
+  },
+  {
+    "window": {
+      "start": "2026-12-13 18:40:00",
+      "end": "2026-12-13 18:50:00"
+    },
+    "facility_id": "F-029",
+    "city": "Marrakech",
+    "hospital_group": "GHT-Sud",
+    "passages": 1,
+    "attente_moyenne": null,
+    "prises_en_charge": 0
+  },
+  {
+    "window": {
+      "start": "2026-12-13 18:40:00",
+      "end": "2026-12-13 18:50:00"
+    },
+    "facility_id": "F-030",
+    "city": "Marrakech",
+    "hospital_group": "GHT-Sud",
+    "passages": 1,
+    "attente_moyenne": null,
+    "prises_en_charge": 0
+  },
+  {
+    "window": {
+      "start": "2026-12-13 18:40:00",
+      "end": "2026-12-13 18:50:00"
+    },
+    "facility_id": "F-036",
+    "city": "Tanger",
+    "hospital_group": "GHT-Nord",
+    "passages": 1,
+    "attente_moyenne": null,
+    "prises_en_charge": 0
+  },
+  {
+    "window": {
+      "start": "2026-12-13 18:40:00",
+      "end": "2026-12-13 18:50:00"
+    },
+    "facility_id": "F-039",
+    "city": "Tanger",
+    "hospital_group": "GHT-Nord",
+    "passages": 1,
+    "attente_moyenne": null,
+    "prises_en_charge": 0
+  },
+  {
+    "window": {
+      "start": "2026-12-13 18:50:00",
+      "end": "2026-12-13 19:00:00"
+    },
+    "facility_id": "F-001",
+    "city": "Casablanca",
+    "hospital_group": "GHT-Atlantique",
+    "passages": 1,
+    "attente_moyenne": null,
+    "prises_en_charge": 0
+  },
+  {
+    "window": {
+      "start": "2026-12-13 18:50:00",
+      "end": "2026-12-13 19:00:00"
+    },
+    "facility_id": "F-003",
+    "city": "Casablanca",
+    "hospital_group": "GHT-Atlantique",
+    "passages": 2,
+    "attente_moyenne": null,
+    "prises_en_charge": 0
+  },
+  {
+    "window": {
+      "start": "2026-12-13 18:50:00",
+      "end": "2026-12-13 19:00:00"
+    },
+    "facility_id": "F-004",
+    "city": "Casablanca",
+    "hospital_group": "GHT-Atlantique",
+    "passages": 1,
+    "attente_moyenne": null,
+    "prises_en_charge": 0
+  },
+  {
+    "window": {
+      "start": "2026-12-13 18:50:00",
+      "end": "2026-12-13 19:00:00"
+    },
+    "facility_id": "F-005",
+    "city": "Casablanca",
+    "hospital_group": "GHT-Atlantique",
+    "passages": 1,
+    "attente_moyenne": null,
+    "prises_en_charge": 0
+  },
+  {
+    "window": {
+      "start": "2026-12-13 18:50:00",
+      "end": "2026-12-13 19:00:00"
+    },
+    "facility_id": "F-007",
+    "city": "Casablanca",
+    "hospital_group": "GHT-Atlantique",
+    "passages": 1,
+    "attente_moyenne": null,
+    "prises_en_charge": 0
+  },
+  {
+    "window": {
+      "start": "2026-12-13 18:50:00",
+      "end": "2026-12-13 19:00:00"
+    },
+    "facility_id": "F-008",
+    "city": "Casablanca",
+    "hospital_group": "GHT-Atlantique",
+    "passages": 1,
+    "attente_moyenne": 6.0,
+    "prises_en_charge": 1
+  },
+  {
+    "window": {
+      "start": "2026-12-13 18:50:00",
+      "end": "2026-12-13 19:00:00"
+    },
+    "facility_id": "F-011",
+    "city": "Rabat",
+    "hospital_group": "GHT-Atlantique",
+    "passages": 1,
+    "attente_moyenne": null,
+    "prises_en_charge": 0
+  },
+  {
+    "window": {
+      "start": "2026-12-13 18:50:00",
+      "end": "2026-12-13 19:00:00"
+    },
+    "facility_id": "F-012",
+    "city": "Rabat",
+    "hospital_group": "GHT-Atlantique",
+    "passages": 1,
+    "attente_moyenne": null,
+    "prises_en_charge": 0
+  },
+  {
+    "window": {
+      "start": "2026-12-13 18:50:00",
+      "end": "2026-12-13 19:00:00"
+    },
+    "facility_id": "F-013",
+    "city": "Rabat",
+    "hospital_group": "GHT-Atlantique",
+    "passages": 1,
+    "attente_moyenne": null,
+    "prises_en_charge": 0
+  },
+  {
+    "window": {
+      "start": "2026-12-13 18:50:00",
+      "end": "2026-12-13 19:00:00"
+    },
+    "facility_id": "F-014",
+    "city": "Rabat",
+    "hospital_group": "GHT-Atlantique",
+    "passages": 1,
+    "attente_moyenne": null,
+    "prises_en_charge": 0
+  },
+  {
+    "window": {
+      "start": "2026-12-13 18:50:00",
+      "end": "2026-12-13 19:00:00"
+    },
+    "facility_id": "F-016",
+    "city": "Rabat",
+    "hospital_group": "GHT-Atlantique",
+    "passages": 1,
+    "attente_moyenne": null,
+    "prises_en_charge": 0
+  },
+  {
+    "window": {
+      "start": "2026-12-13 18:50:00",
+      "end": "2026-12-13 19:00:00"
+    },
+    "facility_id": "F-017",
+    "city": "Rabat",
+    "hospital_group": "GHT-Atlantique",
+    "passages": 1,
+    "attente_moyenne": null,
+    "prises_en_charge": 0
+  },
+  {
+    "window": {
+      "start": "2026-12-13 18:50:00",
+      "end": "2026-12-13 19:00:00"
+    },
+    "facility_id": "F-023",
+    "city": "Marrakech",
+    "hospital_group": "GHT-Sud",
+    "passages": 2,
+    "attente_moyenne": null,
+    "prises_en_charge": 0
+  },
+  {
+    "window": {
+      "start": "2026-12-13 18:50:00",
+      "end": "2026-12-13 19:00:00"
+    },
+    "facility_id": "F-024",
+    "city": "Marrakech",
+    "hospital_group": "GHT-Sud",
+    "passages": 2,
+    "attente_moyenne": 9.0,
+    "prises_en_charge": 1
+  },
+  {
+    "window": {
+      "start": "2026-12-13 18:50:00",
+      "end": "2026-12-13 19:00:00"
+    },
+    "facility_id": "F-025",
+    "city": "Marrakech",
+    "hospital_group": "GHT-Sud",
+    "passages": 2,
+    "attente_moyenne": null,
+    "prises_en_charge": 0
+  },
+  {
+    "window": {
+      "start": "2026-12-13 18:50:00",
+      "end": "2026-12-13 19:00:00"
+    },
+    "facility_id": "F-027",
+    "city": "Marrakech",
+    "hospital_group": "GHT-Sud",
+    "passages": 2,
+    "attente_moyenne": null,
+    "prises_en_charge": 0
+  },
+  {
+    "window": {
+      "start": "2026-12-13 18:50:00",
+      "end": "2026-12-13 19:00:00"
+    },
+    "facility_id": "F-028",
+    "city": "Marrakech",
+    "hospital_group": "GHT-Sud",
+    "passages": 1,
+    "attente_moyenne": null,
+    "prises_en_charge": 0
+  },
+  {
+    "window": {
+      "start": "2026-12-13 18:50:00",
+      "end": "2026-12-13 19:00:00"
+    },
+    "facility_id": "F-030",
+    "city": "Marrakech",
+    "hospital_group": "GHT-Sud",
+    "passages": 1,
+    "attente_moyenne": 9.0,
+    "prises_en_charge": 1
+  },
+  {
+    "window": {
+      "start": "2026-12-13 18:50:00",
+      "end": "2026-12-13 19:00:00"
+    },
+    "facility_id": "F-034",
+    "city": "Tanger",
+    "hospital_group": "GHT-Nord",
+    "passages": 1,
+    "attente_moyenne": 7.0,
+    "prises_en_charge": 1
+  },
+  {
+    "window": {
+      "start": "2026-12-13 18:50:00",
+      "end": "2026-12-13 19:00:00"
+    },
+    "facility_id": "F-036",
+    "city": "Tanger",
+    "hospital_group": "GHT-Nord",
+    "passages": 0,
+    "attente_moyenne": null,
+    "prises_en_charge": 0
+  },
+  {
+    "window": {
+      "start": "2026-12-13 18:50:00",
+      "end": "2026-12-13 19:00:00"
+    },
+    "facility_id": "F-039",
+    "city": "Tanger",
+    "hospital_group": "GHT-Nord",
+    "passages": 0,
+    "attente_moyenne": null,
+    "prises_en_charge": 0
+  },
+  {
+    "window": {
+      "start": "2026-12-13 18:50:00",
+      "end": "2026-12-13 19:00:00"
+    },
+    "facility_id": "F-040",
+    "city": "Tanger",
+    "hospital_group": "GHT-Nord",
+    "passages": 1,
+    "attente_moyenne": null,
+    "prises_en_charge": 0
+  },
+  {
+    "window": {
+      "start": "2026-12-13 19:00:00",
+      "end": "2026-12-13 19:10:00"
+    },
+    "facility_id": "F-002",
+    "city": "Casablanca",
+    "hospital_group": "GHT-Atlantique",
+    "passages": 1,
+    "attente_moyenne": null,
+    "prises_en_charge": 0
+  },
+  {
+    "window": {
+      "start": "2026-12-13 19:00:00",
+      "end": "2026-12-13 19:10:00"
+    },
+    "facility_id": "F-005",
+    "city": "Casablanca",
+    "hospital_group": "GHT-Atlantique",
+    "passages": 0,
+    "attente_moyenne": 11.0,
+    "prises_en_charge": 1
+  },
+  {
+    "window": {
+      "start": "2026-12-13 19:00:00",
+      "end": "2026-12-13 19:10:00"
+    },
+    "facility_id": "F-007",
+    "city": "Casablanca",
+    "hospital_group": "GHT-Atlantique",
+    "passages": 1,
+    "attente_moyenne": null,
+    "prises_en_charge": 0
+  },
+  {
+    "window": {
+      "start": "2026-12-13 19:00:00",
+      "end": "2026-12-13 19:10:00"
+    },
+    "facility_id": "F-008",
+    "city": "Casablanca",
+    "hospital_group": "GHT-Atlantique",
+    "passages": 1,
+    "attente_moyenne": null,
+    "prises_en_charge": 0
+  },
+  {
+    "window": {
+      "start": "2026-12-13 19:00:00",
+      "end": "2026-12-13 19:10:00"
+    },
+    "facility_id": "F-009",
+    "city": "Casablanca",
+    "hospital_group": "GHT-Atlantique",
+    "passages": 1,
+    "attente_moyenne": null,
+    "prises_en_charge": 0
+  },
+  {
+    "window": {
+      "start": "2026-12-13 19:00:00",
+      "end": "2026-12-13 19:10:00"
+    },
+    "facility_id": "F-010",
+    "city": "Casablanca",
+    "hospital_group": "GHT-Atlantique",
+    "passages": 2,
+    "attente_moyenne": null,
+    "prises_en_charge": 0
+  },
+  {
+    "window": {
+      "start": "2026-12-13 19:00:00",
+      "end": "2026-12-13 19:10:00"
+    },
+    "facility_id": "F-011",
+    "city": "Rabat",
+    "hospital_group": "GHT-Atlantique",
+    "passages": 1,
+    "attente_moyenne": null,
+    "prises_en_charge": 0
+  },
+  {
+    "window": {
+      "start": "2026-12-13 19:00:00",
+      "end": "2026-12-13 19:10:00"
+    },
+    "facility_id": "F-012",
+    "city": "Rabat",
+    "hospital_group": "GHT-Atlantique",
+    "passages": 1,
+    "attente_moyenne": null,
+    "prises_en_charge": 0
+  },
+  {
+    "window": {
+      "start": "2026-12-13 19:00:00",
+      "end": "2026-12-13 19:10:00"
+    },
+    "facility_id": "F-013",
+    "city": "Rabat",
+    "hospital_group": "GHT-Atlantique",
+    "passages": 1,
+    "attente_moyenne": 5.0,
+    "prises_en_charge": 1
+  },
+  {
+    "window": {
+      "start": "2026-12-13 19:00:00",
+      "end": "2026-12-13 19:10:00"
+    },
+    "facility_id": "F-014",
+    "city": "Rabat",
+    "hospital_group": "GHT-Atlantique",
+    "passages": 1,
+    "attente_moyenne": null,
+    "prises_en_charge": 0
+  },
+  {
+    "window": {
+      "start": "2026-12-13 19:00:00",
+      "end": "2026-12-13 19:10:00"
+    },
+    "facility_id": "F-015",
+    "city": "Rabat",
+    "hospital_group": "GHT-Atlantique",
+    "passages": 1,
+    "attente_moyenne": null,
+    "prises_en_charge": 0
+  },
+  {
+    "window": {
+      "start": "2026-12-13 19:00:00",
+      "end": "2026-12-13 19:10:00"
+    },
+    "facility_id": "F-016",
+    "city": "Rabat",
+    "hospital_group": "GHT-Atlantique",
+    "passages": 2,
+    "attente_moyenne": null,
+    "prises_en_charge": 0
+  },
+  {
+    "window": {
+      "start": "2026-12-13 19:00:00",
+      "end": "2026-12-13 19:10:00"
+    },
+    "facility_id": "F-018",
+    "city": "Rabat",
+    "hospital_group": "GHT-Atlantique",
+    "passages": 1,
+    "attente_moyenne": null,
+    "prises_en_charge": 0
+  },
+  {
+    "window": {
+      "start": "2026-12-13 19:00:00",
+      "end": "2026-12-13 19:10:00"
+    },
+    "facility_id": "F-020",
+    "city": "Rabat",
+    "hospital_group": "GHT-Atlantique",
+    "passages": 1,
+    "attente_moyenne": null,
+    "prises_en_charge": 0
+  },
+  {
+    "window": {
+      "start": "2026-12-13 19:00:00",
+      "end": "2026-12-13 19:10:00"
+    },
+    "facility_id": "F-025",
+    "city": "Marrakech",
+    "hospital_group": "GHT-Sud",
+    "passages": 1,
+    "attente_moyenne": null,
+    "prises_en_charge": 0
+  },
+  {
+    "window": {
+      "start": "2026-12-13 19:00:00",
+      "end": "2026-12-13 19:10:00"
+    },
+    "facility_id": "F-027",
+    "city": "Marrakech",
+    "hospital_group": "GHT-Sud",
+    "passages": 3,
+    "attente_moyenne": null,
+    "prises_en_charge": 0
+  },
+  {
+    "window": {
+      "start": "2026-12-13 19:00:00",
+      "end": "2026-12-13 19:10:00"
+    },
+    "facility_id": "F-030",
+    "city": "Marrakech",
+    "hospital_group": "GHT-Sud",
+    "passages": 2,
+    "attente_moyenne": null,
+    "prises_en_charge": 0
+  },
+  {
+    "window": {
+      "start": "2026-12-13 19:00:00",
+      "end": "2026-12-13 19:10:00"
+    },
+    "facility_id": "F-031",
+    "city": "Tanger",
+    "hospital_group": "GHT-Nord",
+    "passages": 2,
+    "attente_moyenne": 5.0,
+    "prises_en_charge": 1
+  },
+  {
+    "window": {
+      "start": "2026-12-13 19:00:00",
+      "end": "2026-12-13 19:10:00"
+    },
+    "facility_id": "F-035",
+    "city": "Tanger",
+    "hospital_group": "GHT-Nord",
+    "passages": 1,
+    "attente_moyenne": null,
+    "prises_en_charge": 0
+  },
+  {
+    "window": {
+      "start": "2026-12-13 19:00:00",
+      "end": "2026-12-13 19:10:00"
+    },
+    "facility_id": "F-036",
+    "city": "Tanger",
+    "hospital_group": "GHT-Nord",
+    "passages": 1,
+    "attente_moyenne": null,
+    "prises_en_charge": 0
+  },
+  {
+    "window": {
+      "start": "2026-12-13 19:00:00",
+      "end": "2026-12-13 19:10:00"
+    },
+    "facility_id": "F-040",
+    "city": "Tanger",
+    "hospital_group": "GHT-Nord",
+    "passages": 0,
+    "attente_moyenne": null,
+    "prises_en_charge": 0
+  },
+  {
+    "window": {
+      "start": "2026-12-13 19:10:00",
+      "end": "2026-12-13 19:20:00"
+    },
+    "facility_id": "F-002",
+    "city": "Casablanca",
+    "hospital_group": "GHT-Atlantique",
+    "passages": 2,
+    "attente_moyenne": null,
+    "prises_en_charge": 0
+  },
+  {
+    "window": {
+      "start": "2026-12-13 19:10:00",
+      "end": "2026-12-13 19:20:00"
+    },
+    "facility_id": "F-003",
+    "city": "Casablanca",
+    "hospital_group": "GHT-Atlantique",
+    "passages": 0,
+    "attente_moyenne": 15.0,
+    "prises_en_charge": 1
+  },
+  {
+    "window": {
+      "start": "2026-12-13 19:10:00",
+      "end": "2026-12-13 19:20:00"
+    },
+    "facility_id": "F-005",
+    "city": "Casablanca",
+    "hospital_group": "GHT-Atlantique",
+    "passages": 1,
+    "attente_moyenne": null,
+    "prises_en_charge": 0
+  },
+  {
+    "window": {
+      "start": "2026-12-13 19:10:00",
+      "end": "2026-12-13 19:20:00"
+    },
+    "facility_id": "F-006",
+    "city": "Casablanca",
+    "hospital_group": "GHT-Atlantique",
+    "passages": 1,
+    "attente_moyenne": null,
+    "prises_en_charge": 0
+  },
+  {
+    "window": {
+      "start": "2026-12-13 19:10:00",
+      "end": "2026-12-13 19:20:00"
+    },
+    "facility_id": "F-007",
+    "city": "Casablanca",
+    "hospital_group": "GHT-Atlantique",
+    "passages": 1,
+    "attente_moyenne": null,
+    "prises_en_charge": 0
+  },
+  {
+    "window": {
+      "start": "2026-12-13 19:10:00",
+      "end": "2026-12-13 19:20:00"
+    },
+    "facility_id": "F-009",
+    "city": "Casablanca",
+    "hospital_group": "GHT-Atlantique",
+    "passages": 1,
+    "attente_moyenne": null,
+    "prises_en_charge": 0
+  },
+  {
+    "window": {
+      "start": "2026-12-13 19:10:00",
+      "end": "2026-12-13 19:20:00"
+    },
+    "facility_id": "F-010",
+    "city": "Casablanca",
+    "hospital_group": "GHT-Atlantique",
+    "passages": 1,
+    "attente_moyenne": null,
+    "prises_en_charge": 0
+  },
+  {
+    "window": {
+      "start": "2026-12-13 19:10:00",
+      "end": "2026-12-13 19:20:00"
+    },
+    "facility_id": "F-011",
+    "city": "Rabat",
+    "hospital_group": "GHT-Atlantique",
+    "passages": 2,
+    "attente_moyenne": null,
+    "prises_en_charge": 0
+  },
+  {
+    "window": {
+      "start": "2026-12-13 19:10:00",
+      "end": "2026-12-13 19:20:00"
+    },
+    "facility_id": "F-014",
+    "city": "Rabat",
+    "hospital_group": "GHT-Atlantique",
+    "passages": 1,
+    "attente_moyenne": 14.0,
+    "prises_en_charge": 1
+  },
+  {
+    "window": {
+      "start": "2026-12-13 19:10:00",
+      "end": "2026-12-13 19:20:00"
+    },
+    "facility_id": "F-016",
+    "city": "Rabat",
+    "hospital_group": "GHT-Atlantique",
+    "passages": 1,
+    "attente_moyenne": null,
+    "prises_en_charge": 0
+  },
+  {
+    "window": {
+      "start": "2026-12-13 19:10:00",
+      "end": "2026-12-13 19:20:00"
+    },
+    "facility_id": "F-017",
+    "city": "Rabat",
+    "hospital_group": "GHT-Atlantique",
+    "passages": 0,
+    "attente_moyenne": 18.0,
+    "prises_en_charge": 1
+  },
+  {
+    "window": {
+      "start": "2026-12-13 19:10:00",
+      "end": "2026-12-13 19:20:00"
+    },
+    "facility_id": "F-021",
+    "city": "Marrakech",
+    "hospital_group": "GHT-Sud",
+    "passages": 1,
+    "attente_moyenne": null,
+    "prises_en_charge": 0
+  },
+  {
+    "window": {
+      "start": "2026-12-13 19:10:00",
+      "end": "2026-12-13 19:20:00"
+    },
+    "facility_id": "F-022",
+    "city": "Marrakech",
+    "hospital_group": "GHT-Sud",
+    "passages": 2,
+    "attente_moyenne": null,
+    "prises_en_charge": 0
+  },
+  {
+    "window": {
+      "start": "2026-12-13 19:10:00",
+      "end": "2026-12-13 19:20:00"
+    },
+    "facility_id": "F-023",
+    "city": "Marrakech",
+    "hospital_group": "GHT-Sud",
+    "passages": 1,
+    "attente_moyenne": null,
+    "prises_en_charge": 0
+  },
+  {
+    "window": {
+      "start": "2026-12-13 19:10:00",
+      "end": "2026-12-13 19:20:00"
+    },
+    "facility_id": "F-025",
+    "city": "Marrakech",
+    "hospital_group": "GHT-Sud",
+    "passages": 0,
+    "attente_moyenne": 22.0,
+    "prises_en_charge": 1
+  },
+  {
+    "window": {
+      "start": "2026-12-13 19:10:00",
+      "end": "2026-12-13 19:20:00"
+    },
+    "facility_id": "F-026",
+    "city": "Marrakech",
+    "hospital_group": "GHT-Sud",
+    "passages": 1,
+    "attente_moyenne": 6.0,
+    "prises_en_charge": 1
+  },
+  {
+    "window": {
+      "start": "2026-12-13 19:10:00",
+      "end": "2026-12-13 19:20:00"
+    },
+    "facility_id": "F-027",
+    "city": "Marrakech",
+    "hospital_group": "GHT-Sud",
+    "passages": 1,
+    "attente_moyenne": null,
+    "prises_en_charge": 0
+  },
+  {
+    "window": {
+      "start": "2026-12-13 19:10:00",
+      "end": "2026-12-13 19:20:00"
+    },
+    "facility_id": "F-028",
+    "city": "Marrakech",
+    "hospital_group": "GHT-Sud",
+    "passages": 1,
+    "attente_moyenne": null,
+    "prises_en_charge": 0
+  },
+  {
+    "window": {
+      "start": "2026-12-13 19:10:00",
+      "end": "2026-12-13 19:20:00"
+    },
+    "facility_id": "F-030",
+    "city": "Marrakech",
+    "hospital_group": "GHT-Sud",
+    "passages": 0,
+    "attente_moyenne": 17.0,
+    "prises_en_charge": 1
+  },
+  {
+    "window": {
+      "start": "2026-12-13 19:10:00",
+      "end": "2026-12-13 19:20:00"
+    },
+    "facility_id": "F-031",
+    "city": "Tanger",
+    "hospital_group": "GHT-Nord",
+    "passages": 0,
+    "attente_moyenne": null,
+    "prises_en_charge": 0
+  },
+  {
+    "window": {
+      "start": "2026-12-13 19:10:00",
+      "end": "2026-12-13 19:20:00"
+    },
+    "facility_id": "F-034",
+    "city": "Tanger",
+    "hospital_group": "GHT-Nord",
+    "passages": 1,
+    "attente_moyenne": 4.0,
+    "prises_en_charge": 1
+  },
+  {
+    "window": {
+      "start": "2026-12-13 19:10:00",
+      "end": "2026-12-13 19:20:00"
+    },
+    "facility_id": "F-035",
+    "city": "Tanger",
+    "hospital_group": "GHT-Nord",
+    "passages": 1,
+    "attente_moyenne": null,
+    "prises_en_charge": 0
+  },
+  {
+    "window": {
+      "start": "2026-12-13 19:10:00",
+      "end": "2026-12-13 19:20:00"
+    },
+    "facility_id": "F-036",
+    "city": "Tanger",
+    "hospital_group": "GHT-Nord",
+    "passages": 3,
+    "attente_moyenne": null,
+    "prises_en_charge": 0
+  },
+  {
+    "window": {
+      "start": "2026-12-13 19:10:00",
+      "end": "2026-12-13 19:20:00"
+    },
+    "facility_id": "F-038",
+    "city": "Tanger",
+    "hospital_group": "GHT-Nord",
+    "passages": 1,
+    "attente_moyenne": null,
+    "prises_en_charge": 0
+  },
+  {
+    "window": {
+      "start": "2026-12-13 19:10:00",
+      "end": "2026-12-13 19:20:00"
+    },
+    "facility_id": "F-040",
+    "city": "Tanger",
+    "hospital_group": "GHT-Nord",
+    "passages": 1,
+    "attente_moyenne": null,
+    "prises_en_charge": 0
+  },
+  {
+    "window": {
+      "start": "2026-12-13 19:20:00",
+      "end": "2026-12-13 19:30:00"
+    },
+    "facility_id": "F-002",
+    "city": "Casablanca",
+    "hospital_group": "GHT-Atlantique",
+    "passages": 1,
+    "attente_moyenne": 11.0,
+    "prises_en_charge": 1
+  },
+  {
+    "window": {
+      "start": "2026-12-13 19:20:00",
+      "end": "2026-12-13 19:30:00"
+    },
+    "facility_id": "F-003",
+    "city": "Casablanca",
+    "hospital_group": "GHT-Atlantique",
+    "passages": 1,
+    "attente_moyenne": null,
+    "prises_en_charge": 0
+  },
+  {
+    "window": {
+      "start": "2026-12-13 19:20:00",
+      "end": "2026-12-13 19:30:00"
+    },
+    "facility_id": "F-004",
+    "city": "Casablanca",
+    "hospital_group": "GHT-Atlantique",
+    "passages": 1,
+    "attente_moyenne": null,
+    "prises_en_charge": 0
+  },
+  {
+    "window": {
+      "start": "2026-12-13 19:20:00",
+      "end": "2026-12-13 19:30:00"
+    },
+    "facility_id": "F-005",
+    "city": "Casablanca",
+    "hospital_group": "GHT-Atlantique",
+    "passages": 1,
+    "attente_moyenne": null,
+    "prises_en_charge": 0
+  },
+  {
+    "window": {
+      "start": "2026-12-13 19:20:00",
+      "end": "2026-12-13 19:30:00"
+    },
+    "facility_id": "F-006",
+    "city": "Casablanca",
+    "hospital_group": "GHT-Atlantique",
+    "passages": 2,
+    "attente_moyenne": 4.0,
+    "prises_en_charge": 1
+  },
+  {
+    "window": {
+      "start": "2026-12-13 19:20:00",
+      "end": "2026-12-13 19:30:00"
+    },
+    "facility_id": "F-007",
+    "city": "Casablanca",
+    "hospital_group": "GHT-Atlantique",
+    "passages": 0,
+    "attente_moyenne": 36.0,
+    "prises_en_charge": 1
+  },
+  {
+    "window": {
+      "start": "2026-12-13 19:20:00",
+      "end": "2026-12-13 19:30:00"
+    },
+    "facility_id": "F-009",
+    "city": "Casablanca",
+    "hospital_group": "GHT-Atlantique",
+    "passages": 0,
+    "attente_moyenne": 6.0,
+    "prises_en_charge": 1
+  },
+  {
+    "window": {
+      "start": "2026-12-13 19:20:00",
+      "end": "2026-12-13 19:30:00"
+    },
+    "facility_id": "F-010",
+    "city": "Casablanca",
+    "hospital_group": "GHT-Atlantique",
+    "passages": 1,
+    "attente_moyenne": 13.0,
+    "prises_en_charge": 1
+  },
+  {
+    "window": {
+      "start": "2026-12-13 19:20:00",
+      "end": "2026-12-13 19:30:00"
+    },
+    "facility_id": "F-011",
+    "city": "Rabat",
+    "hospital_group": "GHT-Atlantique",
+    "passages": 0,
+    "attente_moyenne": null,
+    "prises_en_charge": 0
+  },
+  {
+    "window": {
+      "start": "2026-12-13 19:20:00",
+      "end": "2026-12-13 19:30:00"
+    },
+    "facility_id": "F-012",
+    "city": "Rabat",
+    "hospital_group": "GHT-Atlantique",
+    "passages": 0,
+    "attente_moyenne": 20.0,
+    "prises_en_charge": 1
+  },
+  {
+    "window": {
+      "start": "2026-12-13 19:20:00",
+      "end": "2026-12-13 19:30:00"
+    },
+    "facility_id": "F-013",
+    "city": "Rabat",
+    "hospital_group": "GHT-Atlantique",
+    "passages": 1,
+    "attente_moyenne": null,
+    "prises_en_charge": 0
+  },
+  {
+    "window": {
+      "start": "2026-12-13 19:20:00",
+      "end": "2026-12-13 19:30:00"
+    },
+    "facility_id": "F-016",
+    "city": "Rabat",
+    "hospital_group": "GHT-Atlantique",
+    "passages": 0,
+    "attente_moyenne": 23.0,
+    "prises_en_charge": 1
+  },
+  {
+    "window": {
+      "start": "2026-12-13 19:20:00",
+      "end": "2026-12-13 19:30:00"
+    },
+    "facility_id": "F-017",
+    "city": "Rabat",
+    "hospital_group": "GHT-Atlantique",
+    "passages": 1,
+    "attente_moyenne": null,
+    "prises_en_charge": 0
+  },
+  {
+    "window": {
+      "start": "2026-12-13 19:20:00",
+      "end": "2026-12-13 19:30:00"
+    },
+    "facility_id": "F-021",
+    "city": "Marrakech",
+    "hospital_group": "GHT-Sud",
+    "passages": 1,
+    "attente_moyenne": null,
+    "prises_en_charge": 0
+  },
+  {
+    "window": {
+      "start": "2026-12-13 19:20:00",
+      "end": "2026-12-13 19:30:00"
+    },
+    "facility_id": "F-023",
+    "city": "Marrakech",
+    "hospital_group": "GHT-Sud",
+    "passages": 1,
+    "attente_moyenne": 9.0,
+    "prises_en_charge": 1
+  },
+  {
+    "window": {
+      "start": "2026-12-13 19:20:00",
+      "end": "2026-12-13 19:30:00"
+    },
+    "facility_id": "F-025",
+    "city": "Marrakech",
+    "hospital_group": "GHT-Sud",
+    "passages": 1,
+    "attente_moyenne": 21.0,
+    "prises_en_charge": 1
+  },
+  {
+    "window": {
+      "start": "2026-12-13 19:20:00",
+      "end": "2026-12-13 19:30:00"
+    },
+    "facility_id": "F-026",
+    "city": "Marrakech",
+    "hospital_group": "GHT-Sud",
+    "passages": 1,
+    "attente_moyenne": null,
+    "prises_en_charge": 0
+  },
+  {
+    "window": {
+      "start": "2026-12-13 19:20:00",
+      "end": "2026-12-13 19:30:00"
+    },
+    "facility_id": "F-027",
+    "city": "Marrakech",
+    "hospital_group": "GHT-Sud",
+    "passages": 0,
+    "attente_moyenne": 16.0,
+    "prises_en_charge": 1
+  },
+  {
+    "window": {
+      "start": "2026-12-13 19:20:00",
+      "end": "2026-12-13 19:30:00"
+    },
+    "facility_id": "F-029",
+    "city": "Marrakech",
+    "hospital_group": "GHT-Sud",
+    "passages": 1,
+    "attente_moyenne": null,
+    "prises_en_charge": 0
+  },
+  {
+    "window": {
+      "start": "2026-12-13 19:20:00",
+      "end": "2026-12-13 19:30:00"
+    },
+    "facility_id": "F-030",
+    "city": "Marrakech",
+    "hospital_group": "GHT-Sud",
+    "passages": 1,
+    "attente_moyenne": 26.0,
+    "prises_en_charge": 1
+  },
+  {
+    "window": {
+      "start": "2026-12-13 19:20:00",
+      "end": "2026-12-13 19:30:00"
+    },
+    "facility_id": "F-031",
+    "city": "Tanger",
+    "hospital_group": "GHT-Nord",
+    "passages": 2,
+    "attente_moyenne": null,
+    "prises_en_charge": 0
+  },
+  {
+    "window": {
+      "start": "2026-12-13 19:20:00",
+      "end": "2026-12-13 19:30:00"
+    },
+    "facility_id": "F-032",
+    "city": "Tanger",
+    "hospital_group": "GHT-Nord",
+    "passages": 1,
+    "attente_moyenne": null,
+    "prises_en_charge": 0
+  },
+  {
+    "window": {
+      "start": "2026-12-13 19:20:00",
+      "end": "2026-12-13 19:30:00"
+    },
+    "facility_id": "F-034",
+    "city": "Tanger",
+    "hospital_group": "GHT-Nord",
+    "passages": 2,
+    "attente_moyenne": null,
+    "prises_en_charge": 0
+  },
+  {
+    "window": {
+      "start": "2026-12-13 19:20:00",
+      "end": "2026-12-13 19:30:00"
+    },
+    "facility_id": "F-035",
+    "city": "Tanger",
+    "hospital_group": "GHT-Nord",
+    "passages": 1,
+    "attente_moyenne": 15.0,
+    "prises_en_charge": 1
+  },
+  {
+    "window": {
+      "start": "2026-12-13 19:20:00",
+      "end": "2026-12-13 19:30:00"
+    },
+    "facility_id": "F-036",
+    "city": "Tanger",
+    "hospital_group": "GHT-Nord",
+    "passages": 1,
+    "attente_moyenne": 26.5,
+    "prises_en_charge": 2
+  },
+  {
+    "window": {
+      "start": "2026-12-13 19:20:00",
+      "end": "2026-12-13 19:30:00"
+    },
+    "facility_id": "F-037",
+    "city": "Tanger",
+    "hospital_group": "GHT-Nord",
+    "passages": 1,
+    "attente_moyenne": null,
+    "prises_en_charge": 0
+  },
+  {
+    "window": {
+      "start": "2026-12-13 19:20:00",
+      "end": "2026-12-13 19:30:00"
+    },
+    "facility_id": "F-038",
+    "city": "Tanger",
+    "hospital_group": "GHT-Nord",
+    "passages": 1,
+    "attente_moyenne": null,
+    "prises_en_charge": 0
+  },
+  {
+    "window": {
+      "start": "2026-12-13 19:20:00",
+      "end": "2026-12-13 19:30:00"
+    },
+    "facility_id": "F-039",
+    "city": "Tanger",
+    "hospital_group": "GHT-Nord",
+    "passages": 1,
+    "attente_moyenne": null,
+    "prises_en_charge": 0
+  },
+  {
+    "window": {
+      "start": "2026-12-13 19:20:00",
+      "end": "2026-12-13 19:30:00"
+    },
+    "facility_id": "F-040",
+    "city": "Tanger",
+    "hospital_group": "GHT-Nord",
+    "passages": 0,
+    "attente_moyenne": 12.0,
+    "prises_en_charge": 1
+  },
+  {
+    "window": {
+      "start": "2026-12-13 19:30:00",
+      "end": "2026-12-13 19:40:00"
+    },
+    "facility_id": "F-001",
+    "city": "Casablanca",
+    "hospital_group": "GHT-Atlantique",
+    "passages": 0,
+    "attente_moyenne": 42.0,
+    "prises_en_charge": 1
+  },
+  {
+    "window": {
+      "start": "2026-12-13 19:30:00",
+      "end": "2026-12-13 19:40:00"
+    },
+    "facility_id": "F-002",
+    "city": "Casablanca",
+    "hospital_group": "GHT-Atlantique",
+    "passages": 0,
+    "attente_moyenne": null,
+    "prises_en_charge": 0
+  },
+  {
+    "window": {
+      "start": "2026-12-13 19:30:00",
+      "end": "2026-12-13 19:40:00"
+    },
+    "facility_id": "F-004",
+    "city": "Casablanca",
+    "hospital_group": "GHT-Atlantique",
+    "passages": 1,
+    "attente_moyenne": 15.0,
+    "prises_en_charge": 1
+  },
+  {
+    "window": {
+      "start": "2026-12-13 19:30:00",
+      "end": "2026-12-13 19:40:00"
+    },
+    "facility_id": "F-007",
+    "city": "Casablanca",
+    "hospital_group": "GHT-Atlantique",
+    "passages": 0,
+    "attente_moyenne": 32.0,
+    "prises_en_charge": 1
+  },
+  {
+    "window": {
+      "start": "2026-12-13 19:30:00",
+      "end": "2026-12-13 19:40:00"
+    },
+    "facility_id": "F-008",
+    "city": "Casablanca",
+    "hospital_group": "GHT-Atlantique",
+    "passages": 1,
+    "attente_moyenne": null,
+    "prises_en_charge": 0
+  },
+  {
+    "window": {
+      "start": "2026-12-13 19:30:00",
+      "end": "2026-12-13 19:40:00"
+    },
+    "facility_id": "F-010",
+    "city": "Casablanca",
+    "hospital_group": "GHT-Atlantique",
+    "passages": 1,
+    "attente_moyenne": 22.0,
+    "prises_en_charge": 2
+  },
+  {
+    "window": {
+      "start": "2026-12-13 19:30:00",
+      "end": "2026-12-13 19:40:00"
+    },
+    "facility_id": "F-011",
+    "city": "Rabat",
+    "hospital_group": "GHT-Atlantique",
+    "passages": 1,
+    "attente_moyenne": null,
+    "prises_en_charge": 0
+  },
+  {
+    "window": {
+      "start": "2026-12-13 19:30:00",
+      "end": "2026-12-13 19:40:00"
+    },
+    "facility_id": "F-012",
+    "city": "Rabat",
+    "hospital_group": "GHT-Atlantique",
+    "passages": 2,
+    "attente_moyenne": null,
+    "prises_en_charge": 0
+  },
+  {
+    "window": {
+      "start": "2026-12-13 19:30:00",
+      "end": "2026-12-13 19:40:00"
+    },
+    "facility_id": "F-013",
+    "city": "Rabat",
+    "hospital_group": "GHT-Atlantique",
+    "passages": 0,
+    "attente_moyenne": null,
+    "prises_en_charge": 0
+  },
+  {
+    "window": {
+      "start": "2026-12-13 19:30:00",
+      "end": "2026-12-13 19:40:00"
+    },
+    "facility_id": "F-014",
+    "city": "Rabat",
+    "hospital_group": "GHT-Atlantique",
+    "passages": 1,
+    "attente_moyenne": null,
+    "prises_en_charge": 0
+  },
+  {
+    "window": {
+      "start": "2026-12-13 19:30:00",
+      "end": "2026-12-13 19:40:00"
+    },
+    "facility_id": "F-016",
+    "city": "Rabat",
+    "hospital_group": "GHT-Atlantique",
+    "passages": 0,
+    "attente_moyenne": 23.0,
+    "prises_en_charge": 1
+  },
+  {
+    "window": {
+      "start": "2026-12-13 19:30:00",
+      "end": "2026-12-13 19:40:00"
+    },
+    "facility_id": "F-018",
+    "city": "Rabat",
+    "hospital_group": "GHT-Atlantique",
+    "passages": 3,
+    "attente_moyenne": 2.0,
+    "prises_en_charge": 1
+  },
+  {
+    "window": {
+      "start": "2026-12-13 19:30:00",
+      "end": "2026-12-13 19:40:00"
+    },
+    "facility_id": "F-021",
+    "city": "Marrakech",
+    "hospital_group": "GHT-Sud",
+    "passages": 2,
+    "attente_moyenne": 6.0,
+    "prises_en_charge": 1
+  },
+  {
+    "window": {
+      "start": "2026-12-13 19:30:00",
+      "end": "2026-12-13 19:40:00"
+    },
+    "facility_id": "F-022",
+    "city": "Marrakech",
+    "hospital_group": "GHT-Sud",
+    "passages": 0,
+    "attente_moyenne": 18.0,
+    "prises_en_charge": 1
+  },
+  {
+    "window": {
+      "start": "2026-12-13 19:30:00",
+      "end": "2026-12-13 19:40:00"
+    },
+    "facility_id": "F-023",
+    "city": "Marrakech",
+    "hospital_group": "GHT-Sud",
+    "passages": 0,
+    "attente_moyenne": null,
+    "prises_en_charge": 0
+  },
+  {
+    "window": {
+      "start": "2026-12-13 19:30:00",
+      "end": "2026-12-13 19:40:00"
+    },
+    "facility_id": "F-024",
+    "city": "Marrakech",
+    "hospital_group": "GHT-Sud",
+    "passages": 0,
+    "attente_moyenne": 42.0,
+    "prises_en_charge": 1
+  },
+  {
+    "window": {
+      "start": "2026-12-13 19:30:00",
+      "end": "2026-12-13 19:40:00"
+    },
+    "facility_id": "F-025",
+    "city": "Marrakech",
+    "hospital_group": "GHT-Sud",
+    "passages": 1,
+    "attente_moyenne": 3.0,
+    "prises_en_charge": 1
+  },
+  {
+    "window": {
+      "start": "2026-12-13 19:30:00",
+      "end": "2026-12-13 19:40:00"
+    },
+    "facility_id": "F-027",
+    "city": "Marrakech",
+    "hospital_group": "GHT-Sud",
+    "passages": 1,
+    "attente_moyenne": 33.5,
+    "prises_en_charge": 2
+  },
+  {
+    "window": {
+      "start": "2026-12-13 19:30:00",
+      "end": "2026-12-13 19:40:00"
+    },
+    "facility_id": "F-029",
+    "city": "Marrakech",
+    "hospital_group": "GHT-Sud",
+    "passages": 0,
+    "attente_moyenne": null,
+    "prises_en_charge": 0
+  },
+  {
+    "window": {
+      "start": "2026-12-13 19:30:00",
+      "end": "2026-12-13 19:40:00"
+    },
+    "facility_id": "F-030",
+    "city": "Marrakech",
+    "hospital_group": "GHT-Sud",
+    "passages": 1,
+    "attente_moyenne": null,
+    "prises_en_charge": 0
+  },
+  {
+    "window": {
+      "start": "2026-12-13 19:30:00",
+      "end": "2026-12-13 19:40:00"
+    },
+    "facility_id": "F-031",
+    "city": "Tanger",
+    "hospital_group": "GHT-Nord",
+    "passages": 2,
+    "attente_moyenne": null,
+    "prises_en_charge": 0
+  },
+  {
+    "window": {
+      "start": "2026-12-13 19:30:00",
+      "end": "2026-12-13 19:40:00"
+    },
+    "facility_id": "F-032",
+    "city": "Tanger",
+    "hospital_group": "GHT-Nord",
+    "passages": 1,
+    "attente_moyenne": null,
+    "prises_en_charge": 0
+  },
+  {
+    "window": {
+      "start": "2026-12-13 19:30:00",
+      "end": "2026-12-13 19:40:00"
+    },
+    "facility_id": "F-033",
+    "city": "Tanger",
+    "hospital_group": "GHT-Nord",
+    "passages": 1,
+    "attente_moyenne": null,
+    "prises_en_charge": 0
+  },
+  {
+    "window": {
+      "start": "2026-12-13 19:30:00",
+      "end": "2026-12-13 19:40:00"
+    },
+    "facility_id": "F-034",
+    "city": "Tanger",
+    "hospital_group": "GHT-Nord",
+    "passages": 1,
+    "attente_moyenne": null,
+    "prises_en_charge": 0
+  },
+  {
+    "window": {
+      "start": "2026-12-13 19:30:00",
+      "end": "2026-12-13 19:40:00"
+    },
+    "facility_id": "F-035",
+    "city": "Tanger",
+    "hospital_group": "GHT-Nord",
+    "passages": 1,
+    "attente_moyenne": null,
+    "prises_en_charge": 0
+  },
+  {
+    "window": {
+      "start": "2026-12-13 19:30:00",
+      "end": "2026-12-13 19:40:00"
+    },
+    "facility_id": "F-036",
+    "city": "Tanger",
+    "hospital_group": "GHT-Nord",
+    "passages": 2,
+    "attente_moyenne": null,
+    "prises_en_charge": 0
+  },
+  {
+    "window": {
+      "start": "2026-12-13 19:30:00",
+      "end": "2026-12-13 19:40:00"
+    },
+    "facility_id": "F-037",
+    "city": "Tanger",
+    "hospital_group": "GHT-Nord",
+    "passages": 1,
+    "attente_moyenne": null,
+    "prises_en_charge": 0
+  },
+  {
+    "window": {
+      "start": "2026-12-13 19:30:00",
+      "end": "2026-12-13 19:40:00"
+    },
+    "facility_id": "F-039",
+    "city": "Tanger",
+    "hospital_group": "GHT-Nord",
+    "passages": 0,
+    "attente_moyenne": 7.0,
+    "prises_en_charge": 1
+  },
+  {
+    "window": {
+      "start": "2026-12-13 19:30:00",
+      "end": "2026-12-13 19:40:00"
+    },
+    "facility_id": "F-040",
+    "city": "Tanger",
+    "hospital_group": "GHT-Nord",
+    "passages": 1,
+    "attente_moyenne": null,
+    "prises_en_charge": 0
+  },
+  {
+    "window": {
+      "start": "2026-12-13 19:40:00",
+      "end": "2026-12-13 19:50:00"
+    },
+    "facility_id": "F-004",
+    "city": "Casablanca",
+    "hospital_group": "GHT-Atlantique",
+    "passages": 1,
+    "attente_moyenne": 54.0,
+    "prises_en_charge": 2
+  },
+  {
+    "window": {
+      "start": "2026-12-13 19:40:00",
+      "end": "2026-12-13 19:50:00"
+    },
+    "facility_id": "F-005",
+    "city": "Casablanca",
+    "hospital_group": "GHT-Atlantique",
+    "passages": 1,
+    "attente_moyenne": null,
+    "prises_en_charge": 0
+  },
+  {
+    "window": {
+      "start": "2026-12-13 19:40:00",
+      "end": "2026-12-13 19:50:00"
+    },
+    "facility_id": "F-006",
+    "city": "Casablanca",
+    "hospital_group": "GHT-Atlantique",
+    "passages": 2,
+    "attente_moyenne": 22.0,
+    "prises_en_charge": 1
+  },
+  {
+    "window": {
+      "start": "2026-12-13 19:40:00",
+      "end": "2026-12-13 19:50:00"
+    },
+    "facility_id": "F-007",
+    "city": "Casablanca",
+    "hospital_group": "GHT-Atlantique",
+    "passages": 0,
+    "attente_moyenne": 30.0,
+    "prises_en_charge": 1
+  },
+  {
+    "window": {
+      "start": "2026-12-13 19:40:00",
+      "end": "2026-12-13 19:50:00"
+    },
+    "facility_id": "F-008",
+    "city": "Casablanca",
+    "hospital_group": "GHT-Atlantique",
+    "passages": 0,
+    "attente_moyenne": 46.0,
+    "prises_en_charge": 1
+  },
+  {
+    "window": {
+      "start": "2026-12-13 19:40:00",
+      "end": "2026-12-13 19:50:00"
+    },
+    "facility_id": "F-009",
+    "city": "Casablanca",
+    "hospital_group": "GHT-Atlantique",
+    "passages": 0,
+    "attente_moyenne": 40.0,
+    "prises_en_charge": 1
+  },
+  {
+    "window": {
+      "start": "2026-12-13 19:40:00",
+      "end": "2026-12-13 19:50:00"
+    },
+    "facility_id": "F-010",
+    "city": "Casablanca",
+    "hospital_group": "GHT-Atlantique",
+    "passages": 1,
+    "attente_moyenne": null,
+    "prises_en_charge": 0
+  },
+  {
+    "window": {
+      "start": "2026-12-13 19:40:00",
+      "end": "2026-12-13 19:50:00"
+    },
+    "facility_id": "F-011",
+    "city": "Rabat",
+    "hospital_group": "GHT-Atlantique",
+    "passages": 2,
+    "attente_moyenne": 36.0,
+    "prises_en_charge": 1
+  },
+  {
+    "window": {
+      "start": "2026-12-13 19:40:00",
+      "end": "2026-12-13 19:50:00"
+    },
+    "facility_id": "F-014",
+    "city": "Rabat",
+    "hospital_group": "GHT-Atlantique",
+    "passages": 2,
+    "attente_moyenne": null,
+    "prises_en_charge": 0
+  },
+  {
+    "window": {
+      "start": "2026-12-13 19:40:00",
+      "end": "2026-12-13 19:50:00"
+    },
+    "facility_id": "F-016",
+    "city": "Rabat",
+    "hospital_group": "GHT-Atlantique",
+    "passages": 1,
+    "attente_moyenne": 32.0,
+    "prises_en_charge": 1
+  },
+  {
+    "window": {
+      "start": "2026-12-13 19:40:00",
+      "end": "2026-12-13 19:50:00"
+    },
+    "facility_id": "F-018",
+    "city": "Rabat",
+    "hospital_group": "GHT-Atlantique",
+    "passages": 2,
+    "attente_moyenne": null,
+    "prises_en_charge": 0
+  },
+  {
+    "window": {
+      "start": "2026-12-13 19:40:00",
+      "end": "2026-12-13 19:50:00"
+    },
+    "facility_id": "F-021",
+    "city": "Marrakech",
+    "hospital_group": "GHT-Sud",
+    "passages": 0,
+    "attente_moyenne": 18.0,
+    "prises_en_charge": 1
+  },
+  {
+    "window": {
+      "start": "2026-12-13 19:40:00",
+      "end": "2026-12-13 19:50:00"
+    },
+    "facility_id": "F-022",
+    "city": "Marrakech",
+    "hospital_group": "GHT-Sud",
+    "passages": 1,
+    "attente_moyenne": null,
+    "prises_en_charge": 0
+  },
+  {
+    "window": {
+      "start": "2026-12-13 19:40:00",
+      "end": "2026-12-13 19:50:00"
+    },
+    "facility_id": "F-023",
+    "city": "Marrakech",
+    "hospital_group": "GHT-Sud",
+    "passages": 1,
+    "attente_moyenne": null,
+    "prises_en_charge": 0
+  },
+  {
+    "window": {
+      "start": "2026-12-13 19:40:00",
+      "end": "2026-12-13 19:50:00"
+    },
+    "facility_id": "F-024",
+    "city": "Marrakech",
+    "hospital_group": "GHT-Sud",
+    "passages": 1,
+    "attente_moyenne": null,
+    "prises_en_charge": 0
+  },
+  {
+    "window": {
+      "start": "2026-12-13 19:40:00",
+      "end": "2026-12-13 19:50:00"
+    },
+    "facility_id": "F-026",
+    "city": "Marrakech",
+    "hospital_group": "GHT-Sud",
+    "passages": 1,
+    "attente_moyenne": null,
+    "prises_en_charge": 0
+  },
+  {
+    "window": {
+      "start": "2026-12-13 19:40:00",
+      "end": "2026-12-13 19:50:00"
+    },
+    "facility_id": "F-027",
+    "city": "Marrakech",
+    "hospital_group": "GHT-Sud",
+    "passages": 1,
+    "attente_moyenne": 46.0,
+    "prises_en_charge": 1
+  },
+  {
+    "window": {
+      "start": "2026-12-13 19:40:00",
+      "end": "2026-12-13 19:50:00"
+    },
+    "facility_id": "F-028",
+    "city": "Marrakech",
+    "hospital_group": "GHT-Sud",
+    "passages": 0,
+    "attente_moyenne": 43.0,
+    "prises_en_charge": 2
+  },
+  {
+    "window": {
+      "start": "2026-12-13 19:40:00",
+      "end": "2026-12-13 19:50:00"
+    },
+    "facility_id": "F-029",
+    "city": "Marrakech",
+    "hospital_group": "GHT-Sud",
+    "passages": 1,
+    "attente_moyenne": null,
+    "prises_en_charge": 0
+  },
+  {
+    "window": {
+      "start": "2026-12-13 19:40:00",
+      "end": "2026-12-13 19:50:00"
+    },
+    "facility_id": "F-030",
+    "city": "Marrakech",
+    "hospital_group": "GHT-Sud",
+    "passages": 0,
+    "attente_moyenne": 34.0,
+    "prises_en_charge": 2
+  },
+  {
+    "window": {
+      "start": "2026-12-13 19:40:00",
+      "end": "2026-12-13 19:50:00"
+    },
+    "facility_id": "F-031",
+    "city": "Tanger",
+    "hospital_group": "GHT-Nord",
+    "passages": 0,
+    "attente_moyenne": 6.0,
+    "prises_en_charge": 1
+  },
+  {
+    "window": {
+      "start": "2026-12-13 19:40:00",
+      "end": "2026-12-13 19:50:00"
+    },
+    "facility_id": "F-032",
+    "city": "Tanger",
+    "hospital_group": "GHT-Nord",
+    "passages": 0,
+    "attente_moyenne": null,
+    "prises_en_charge": 0
+  },
+  {
+    "window": {
+      "start": "2026-12-13 19:40:00",
+      "end": "2026-12-13 19:50:00"
+    },
+    "facility_id": "F-033",
+    "city": "Tanger",
+    "hospital_group": "GHT-Nord",
+    "passages": 0,
+    "attente_moyenne": 14.0,
+    "prises_en_charge": 1
+  },
+  {
+    "window": {
+      "start": "2026-12-13 19:40:00",
+      "end": "2026-12-13 19:50:00"
+    },
+    "facility_id": "F-034",
+    "city": "Tanger",
+    "hospital_group": "GHT-Nord",
+    "passages": 1,
+    "attente_moyenne": 24.0,
+    "prises_en_charge": 1
+  },
+  {
+    "window": {
+      "start": "2026-12-13 19:40:00",
+      "end": "2026-12-13 19:50:00"
+    },
+    "facility_id": "F-035",
+    "city": "Tanger",
+    "hospital_group": "GHT-Nord",
+    "passages": 1,
+    "attente_moyenne": null,
+    "prises_en_charge": 0
+  },
+  {
+    "window": {
+      "start": "2026-12-13 19:40:00",
+      "end": "2026-12-13 19:50:00"
+    },
+    "facility_id": "F-036",
+    "city": "Tanger",
+    "hospital_group": "GHT-Nord",
+    "passages": 0,
+    "attente_moyenne": null,
+    "prises_en_charge": 0
+  },
+  {
+    "window": {
+      "start": "2026-12-13 19:40:00",
+      "end": "2026-12-13 19:50:00"
+    },
+    "facility_id": "F-037",
+    "city": "Tanger",
+    "hospital_group": "GHT-Nord",
+    "passages": 1,
+    "attente_moyenne": null,
+    "prises_en_charge": 0
+  },
+  {
+    "window": {
+      "start": "2026-12-13 19:40:00",
+      "end": "2026-12-13 19:50:00"
+    },
+    "facility_id": "F-038",
+    "city": "Tanger",
+    "hospital_group": "GHT-Nord",
+    "passages": 0,
+    "attente_moyenne": 20.0,
+    "prises_en_charge": 1
+  },
+  {
+    "window": {
+      "start": "2026-12-13 19:40:00",
+      "end": "2026-12-13 19:50:00"
+    },
+    "facility_id": "F-039",
+    "city": "Tanger",
+    "hospital_group": "GHT-Nord",
+    "passages": 2,
+    "attente_moyenne": null,
+    "prises_en_charge": 0
+  },
+  {
+    "window": {
+      "start": "2026-12-13 19:40:00",
+      "end": "2026-12-13 19:50:00"
+    },
+    "facility_id": "F-040",
+    "city": "Tanger",
+    "hospital_group": "GHT-Nord",
+    "passages": 2,
+    "attente_moyenne": 30.0,
+    "prises_en_charge": 2
+  },
+  {
+    "window": {
+      "start": "2026-12-13 19:50:00",
+      "end": "2026-12-13 20:00:00"
+    },
+    "facility_id": "F-001",
+    "city": "Casablanca",
+    "hospital_group": "GHT-Atlantique",
+    "passages": 1,
+    "attente_moyenne": null,
+    "prises_en_charge": 0
+  },
+  {
+    "window": {
+      "start": "2026-12-13 19:50:00",
+      "end": "2026-12-13 20:00:00"
+    },
+    "facility_id": "F-002",
+    "city": "Casablanca",
+    "hospital_group": "GHT-Atlantique",
+    "passages": 1,
+    "attente_moyenne": 27.0,
+    "prises_en_charge": 1
+  },
+  {
+    "window": {
+      "start": "2026-12-13 19:50:00",
+      "end": "2026-12-13 20:00:00"
+    },
+    "facility_id": "F-003",
+    "city": "Casablanca",
+    "hospital_group": "GHT-Atlantique",
+    "passages": 0,
+    "attente_moyenne": 65.0,
+    "prises_en_charge": 1
+  },
+  {
+    "window": {
+      "start": "2026-12-13 19:50:00",
+      "end": "2026-12-13 20:00:00"
+    },
+    "facility_id": "F-004",
+    "city": "Casablanca",
+    "hospital_group": "GHT-Atlantique",
+    "passages": 0,
+    "attente_moyenne": 12.0,
+    "prises_en_charge": 1
+  },
+  {
+    "window": {
+      "start": "2026-12-13 19:50:00",
+      "end": "2026-12-13 20:00:00"
+    },
+    "facility_id": "F-005",
+    "city": "Casablanca",
+    "hospital_group": "GHT-Atlantique",
+    "passages": 1,
+    "attente_moyenne": 8.5,
+    "prises_en_charge": 2
+  },
+  {
+    "window": {
+      "start": "2026-12-13 19:50:00",
+      "end": "2026-12-13 20:00:00"
+    },
+    "facility_id": "F-006",
+    "city": "Casablanca",
+    "hospital_group": "GHT-Atlantique",
+    "passages": 3,
+    "attente_moyenne": 13.0,
+    "prises_en_charge": 1
+  },
+  {
+    "window": {
+      "start": "2026-12-13 19:50:00",
+      "end": "2026-12-13 20:00:00"
+    },
+    "facility_id": "F-008",
+    "city": "Casablanca",
+    "hospital_group": "GHT-Atlantique",
+    "passages": 0,
+    "attente_moyenne": null,
+    "prises_en_charge": 0
+  },
+  {
+    "window": {
+      "start": "2026-12-13 19:50:00",
+      "end": "2026-12-13 20:00:00"
+    },
+    "facility_id": "F-009",
+    "city": "Casablanca",
+    "hospital_group": "GHT-Atlantique",
+    "passages": 1,
+    "attente_moyenne": null,
+    "prises_en_charge": 0
+  },
+  {
+    "window": {
+      "start": "2026-12-13 19:50:00",
+      "end": "2026-12-13 20:00:00"
+    },
+    "facility_id": "F-011",
+    "city": "Rabat",
+    "hospital_group": "GHT-Atlantique",
+    "passages": 0,
+    "attente_moyenne": null,
+    "prises_en_charge": 0
+  },
+  {
+    "window": {
+      "start": "2026-12-13 19:50:00",
+      "end": "2026-12-13 20:00:00"
+    },
+    "facility_id": "F-012",
+    "city": "Rabat",
+    "hospital_group": "GHT-Atlantique",
+    "passages": 3,
+    "attente_moyenne": 54.0,
+    "prises_en_charge": 1
+  },
+  {
+    "window": {
+      "start": "2026-12-13 19:50:00",
+      "end": "2026-12-13 20:00:00"
+    },
+    "facility_id": "F-013",
+    "city": "Rabat",
+    "hospital_group": "GHT-Atlantique",
+    "passages": 0,
+    "attente_moyenne": 58.0,
+    "prises_en_charge": 1
+  },
+  {
+    "window": {
+      "start": "2026-12-13 19:50:00",
+      "end": "2026-12-13 20:00:00"
+    },
+    "facility_id": "F-014",
+    "city": "Rabat",
+    "hospital_group": "GHT-Atlantique",
+    "passages": 1,
+    "attente_moyenne": 29.0,
+    "prises_en_charge": 2
+  },
+  {
+    "window": {
+      "start": "2026-12-13 19:50:00",
+      "end": "2026-12-13 20:00:00"
+    },
+    "facility_id": "F-015",
+    "city": "Rabat",
+    "hospital_group": "GHT-Atlantique",
+    "passages": 1,
+    "attente_moyenne": 55.0,
+    "prises_en_charge": 1
+  },
+  {
+    "window": {
+      "start": "2026-12-13 19:50:00",
+      "end": "2026-12-13 20:00:00"
+    },
+    "facility_id": "F-016",
+    "city": "Rabat",
+    "hospital_group": "GHT-Atlantique",
+    "passages": 2,
+    "attente_moyenne": null,
+    "prises_en_charge": 0
+  },
+  {
+    "window": {
+      "start": "2026-12-13 19:50:00",
+      "end": "2026-12-13 20:00:00"
+    },
+    "facility_id": "F-017",
+    "city": "Rabat",
+    "hospital_group": "GHT-Atlantique",
+    "passages": 1,
+    "attente_moyenne": null,
+    "prises_en_charge": 0
+  },
+  {
+    "window": {
+      "start": "2026-12-13 19:50:00",
+      "end": "2026-12-13 20:00:00"
+    },
+    "facility_id": "F-018",
+    "city": "Rabat",
+    "hospital_group": "GHT-Atlantique",
+    "passages": 0,
+    "attente_moyenne": 18.0,
+    "prises_en_charge": 2
+  },
+  {
+    "window": {
+      "start": "2026-12-13 19:50:00",
+      "end": "2026-12-13 20:00:00"
+    },
+    "facility_id": "F-020",
+    "city": "Rabat",
+    "hospital_group": "GHT-Atlantique",
+    "passages": 1,
+    "attente_moyenne": null,
+    "prises_en_charge": 0
+  },
+  {
+    "window": {
+      "start": "2026-12-13 19:50:00",
+      "end": "2026-12-13 20:00:00"
+    },
+    "facility_id": "F-021",
+    "city": "Marrakech",
+    "hospital_group": "GHT-Sud",
+    "passages": 3,
+    "attente_moyenne": 38.0,
+    "prises_en_charge": 1
+  },
+  {
+    "window": {
+      "start": "2026-12-13 19:50:00",
+      "end": "2026-12-13 20:00:00"
+    },
+    "facility_id": "F-023",
+    "city": "Marrakech",
+    "hospital_group": "GHT-Sud",
+    "passages": 1,
+    "attente_moyenne": 59.0,
+    "prises_en_charge": 1
+  },
+  {
+    "window": {
+      "start": "2026-12-13 19:50:00",
+      "end": "2026-12-13 20:00:00"
+    },
+    "facility_id": "F-024",
+    "city": "Marrakech",
+    "hospital_group": "GHT-Sud",
+    "passages": 0,
+    "attente_moyenne": 64.0,
+    "prises_en_charge": 1
+  },
+  {
+    "window": {
+      "start": "2026-12-13 19:50:00",
+      "end": "2026-12-13 20:00:00"
+    },
+    "facility_id": "F-027",
+    "city": "Marrakech",
+    "hospital_group": "GHT-Sud",
+    "passages": 0,
+    "attente_moyenne": null,
+    "prises_en_charge": 0
+  },
+  {
+    "window": {
+      "start": "2026-12-13 19:50:00",
+      "end": "2026-12-13 20:00:00"
+    },
+    "facility_id": "F-029",
+    "city": "Marrakech",
+    "hospital_group": "GHT-Sud",
+    "passages": 0,
+    "attente_moyenne": 15.5,
+    "prises_en_charge": 2
+  },
+  {
+    "window": {
+      "start": "2026-12-13 19:50:00",
+      "end": "2026-12-13 20:00:00"
+    },
+    "facility_id": "F-030",
+    "city": "Marrakech",
+    "hospital_group": "GHT-Sud",
+    "passages": 0,
+    "attente_moyenne": 22.0,
+    "prises_en_charge": 1
+  },
+  {
+    "window": {
+      "start": "2026-12-13 19:50:00",
+      "end": "2026-12-13 20:00:00"
+    },
+    "facility_id": "F-032",
+    "city": "Tanger",
+    "hospital_group": "GHT-Nord",
+    "passages": 1,
+    "attente_moyenne": 11.0,
+    "prises_en_charge": 1
+  },
+  {
+    "window": {
+      "start": "2026-12-13 19:50:00",
+      "end": "2026-12-13 20:00:00"
+    },
+    "facility_id": "F-033",
+    "city": "Tanger",
+    "hospital_group": "GHT-Nord",
+    "passages": 2,
+    "attente_moyenne": 4.0,
+    "prises_en_charge": 1
+  },
+  {
+    "window": {
+      "start": "2026-12-13 19:50:00",
+      "end": "2026-12-13 20:00:00"
+    },
+    "facility_id": "F-034",
+    "city": "Tanger",
+    "hospital_group": "GHT-Nord",
+    "passages": 0,
+    "attente_moyenne": 11.0,
+    "prises_en_charge": 1
+  },
+  {
+    "window": {
+      "start": "2026-12-13 19:50:00",
+      "end": "2026-12-13 20:00:00"
+    },
+    "facility_id": "F-035",
+    "city": "Tanger",
+    "hospital_group": "GHT-Nord",
+    "passages": 1,
+    "attente_moyenne": null,
+    "prises_en_charge": 0
+  },
+  {
+    "window": {
+      "start": "2026-12-13 19:50:00",
+      "end": "2026-12-13 20:00:00"
+    },
+    "facility_id": "F-036",
+    "city": "Tanger",
+    "hospital_group": "GHT-Nord",
+    "passages": 0,
+    "attente_moyenne": 39.0,
+    "prises_en_charge": 1
+  },
+  {
+    "window": {
+      "start": "2026-12-13 19:50:00",
+      "end": "2026-12-13 20:00:00"
+    },
+    "facility_id": "F-037",
+    "city": "Tanger",
+    "hospital_group": "GHT-Nord",
+    "passages": 1,
+    "attente_moyenne": 25.0,
+    "prises_en_charge": 1
+  },
+  {
+    "window": {
+      "start": "2026-12-13 19:50:00",
+      "end": "2026-12-13 20:00:00"
+    },
+    "facility_id": "F-039",
+    "city": "Tanger",
+    "hospital_group": "GHT-Nord",
+    "passages": 0,
+    "attente_moyenne": 69.0,
+    "prises_en_charge": 1
+  },
+  {
+    "window": {
+      "start": "2026-12-13 19:50:00",
+      "end": "2026-12-13 20:00:00"
+    },
+    "facility_id": "F-040",
+    "city": "Tanger",
+    "hospital_group": "GHT-Nord",
+    "passages": 0,
+    "attente_moyenne": 8.0,
+    "prises_en_charge": 1
+  },
+  {
+    "window": {
+      "start": "2026-12-13 20:00:00",
+      "end": "2026-12-13 20:10:00"
+    },
+    "facility_id": "F-001",
+    "city": "Casablanca",
+    "hospital_group": "GHT-Atlantique",
+    "passages": 1,
+    "attente_moyenne": null,
+    "prises_en_charge": 0
+  },
+  {
+    "window": {
+      "start": "2026-12-13 20:00:00",
+      "end": "2026-12-13 20:10:00"
+    },
+    "facility_id": "F-002",
+    "city": "Casablanca",
+    "hospital_group": "GHT-Atlantique",
+    "passages": 0,
+    "attente_moyenne": 16.0,
+    "prises_en_charge": 1
+  },
+  {
+    "window": {
+      "start": "2026-12-13 20:00:00",
+      "end": "2026-12-13 20:10:00"
+    },
+    "facility_id": "F-003",
+    "city": "Casablanca",
+    "hospital_group": "GHT-Atlantique",
+    "passages": 0,
+    "attente_moyenne": 41.0,
+    "prises_en_charge": 1
+  },
+  {
+    "window": {
+      "start": "2026-12-13 20:00:00",
+      "end": "2026-12-13 20:10:00"
+    },
+    "facility_id": "F-004",
+    "city": "Casablanca",
+    "hospital_group": "GHT-Atlantique",
+    "passages": 1,
+    "attente_moyenne": 31.0,
+    "prises_en_charge": 1
+  },
+  {
+    "window": {
+      "start": "2026-12-13 20:00:00",
+      "end": "2026-12-13 20:10:00"
+    },
+    "facility_id": "F-005",
+    "city": "Casablanca",
+    "hospital_group": "GHT-Atlantique",
+    "passages": 1,
+    "attente_moyenne": null,
+    "prises_en_charge": 0
+  }
+]

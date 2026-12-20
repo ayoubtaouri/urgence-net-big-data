@@ -1,0 +1,122 @@
+[
+  {
+    "id": "F-021",
+    "vertex_id": 21,
+    "hospital_group": "GHT-Sud",
+    "inDegree": 21,
+    "outDegree": 27,
+    "degree": 48,
+    "distinct_link_degree": 18,
+    "component": 21,
+    "pagerank_unweighted_graphx": 1.053144041660872,
+    "pagerank_weighted": 0.09238122628166097
+  },
+  {
+    "id": "F-022",
+    "vertex_id": 22,
+    "hospital_group": "GHT-Sud",
+    "inDegree": 25,
+    "outDegree": 28,
+    "degree": 53,
+    "distinct_link_degree": 18,
+    "component": 21,
+    "pagerank_unweighted_graphx": 1.053144041660872,
+    "pagerank_weighted": 0.10462301737623667
+  },
+  {
+    "id": "F-023",
+    "vertex_id": 23,
+    "hospital_group": "GHT-Sud",
+    "inDegree": 22,
+    "outDegree": 19,
+    "degree": 41,
+    "distinct_link_degree": 16,
+    "component": 21,
+    "pagerank_unweighted_graphx": 0.9505458137672399,
+    "pagerank_weighted": 0.08579899879832706
+  },
+  {
+    "id": "F-024",
+    "vertex_id": 24,
+    "hospital_group": "GHT-Sud",
+    "inDegree": 28,
+    "outDegree": 16,
+    "degree": 44,
+    "distinct_link_degree": 16,
+    "component": 21,
+    "pagerank_unweighted_graphx": 0.9418484491325491,
+    "pagerank_weighted": 0.10624912198857907
+  },
+  {
+    "id": "F-025",
+    "vertex_id": 25,
+    "hospital_group": "GHT-Sud",
+    "inDegree": 23,
+    "outDegree": 18,
+    "degree": 41,
+    "distinct_link_degree": 17,
+    "component": 21,
+    "pagerank_unweighted_graphx": 1.0419055612137624,
+    "pagerank_weighted": 0.09219014068358422
+  },
+  {
+    "id": "F-026",
+    "vertex_id": 26,
+    "hospital_group": "GHT-Sud",
+    "inDegree": 25,
+    "outDegree": 33,
+    "degree": 58,
+    "distinct_link_degree": 18,
+    "component": 21,
+    "pagerank_unweighted_graphx": 1.053144041660872,
+    "pagerank_weighted": 0.10254184787402651
+  },
+  {
+    "id": "F-027",
+    "vertex_id": 27,
+    "hospital_group": "GHT-Sud",
+    "inDegree": 28,
+    "outDegree": 28,
+    "degree": 56,
+    "distinct_link_degree": 17,
+    "component": 21,
+    "pagerank_unweighted_graphx": 0.9520066321357048,
+    "pagerank_weighted": 0.10498470480371772
+  },
+  {
+    "id": "F-028",
+    "vertex_id": 28,
+    "hospital_group": "GHT-Sud",
+    "inDegree": 27,
+    "outDegree": 27,
+    "degree": 54,
+    "distinct_link_degree": 17,
+    "component": 21,
+    "pagerank_unweighted_graphx": 0.9608872550354999,
+    "pagerank_weighted": 0.10700562399060992
+  },
+  {
+    "id": "F-029",
+    "vertex_id": 29,
+    "hospital_group": "GHT-Sud",
+    "inDegree": 24,
+    "outDegree": 23,
+    "degree": 47,
+    "distinct_link_degree": 16,
+    "component": 21,
+    "pagerank_unweighted_graphx": 0.9514686025188672,
+    "pagerank_weighted": 0.09598436797877095
+  },
+  {
+    "id": "F-030",
+    "vertex_id": 30,
+    "hospital_group": "GHT-Sud",
+    "inDegree": 26,
+    "outDegree": 30,
+    "degree": 56,
+    "distinct_link_degree": 17,
+    "component": 21,
+    "pagerank_unweighted_graphx": 1.0419055612137624,
+    "pagerank_weighted": 0.10824095022448682
+  }
+]
